@@ -1,0 +1,12 @@
+todo=10 kind=umap timeouts asset=20.0s umap=90.0s
+0	UMAP	90.2s	TIMEOUT	Island01\Mlv_Island01.umap
+1	UMAP	78.7s	OK	Island01\Sublevels\Slv_Landscape_x2y3.umap	names=432	imports=224	exports=1365	bytecode_exprs=0	ubulk=false
+2	UMAP	62.0s	OK	Island01\Sublevels\Slv_Landscape_x2y4.umap	names=493	imports=316	exports=977	bytecode_exprs=0	ubulk=false
+3	UMAP	50.5s	OK	Island01\Sublevels\Slv_Landscape_x4y4.umap	names=467	imports=280	exports=706	bytecode_exprs=0	ubulk=false
+4	UMAP	55.1s	OK	Island01\Sublevels\Slv_Landscape_x4y5.umap	names=383	imports=204	exports=1028	bytecode_exprs=0	ubulk=false
+5	UMAP	73.0s	OK	Island01\Sublevels\Slv_Landscape_x4y6.umap	names=355	imports=162	exports=1998	bytecode_exprs=0	ubulk=false
+6	UMAP	44.8s	OK	Island01\Sublevels\Slv_Med_Harbor_Deco.umap	names=1144	imports=162	exports=1937	bytecode_exprs=0	ubulk=false
+7	UMAP	80.6s	OK	Island01\Sublevels\Slv_Med_Mansion_Deco_01.umap	names=1450	imports=144	exports=2868	bytecode_exprs=0	ubulk=false
+8	UMAP	90.0s	TIMEOUT	Island01\Sublevels\Slv_Rome_City_LowerDistrict_Deco_01.umap
+9	UMAP	84.5s	OK	Island01\Sublevels\Slv_Rome_Deco_01.umap	names=1611	imports=351	exports=3029	bytecode_exprs=0	ubulk=false
+DONE ok=8 timeout=2 fail=0

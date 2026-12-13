@@ -1,0 +1,4 @@
+todo=2 kind=uasset timeouts asset=30.0s umap=30.0s
+0	ASSET	0.0s	FAIL	WBP_MatchReport_Rank.uasset	panic in asset parser (caught, skipped)
+1	ASSET	0.0s	FAIL	WBP_MatchReport_Result.uasset	panic in asset parser (caught, skipped)
+DONE ok=0 timeout=0 fail=2

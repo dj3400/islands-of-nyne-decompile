@@ -1,0 +1,20 @@
+   "ViewerURL" : "http://www.jsoneditoronline.org/",
+# https://curl.haxx.se/docs/http-cookies.html
+Detected negative delta time - on AMD systems please install http://files.aoaforums.com/I3199-setup.zip.html
+Detected negative delta time - on AMD systems please install http://files.aoaforums.com/I3199-setup.zip.html - DeltaTime:%f, bUseFixedFrameRate:%d, bTimeWasManipulatedDebug:%d, FixedFrameRate:%f
+Negative delta time! Please see https://udn.epicgames.com/lists/showpost.php?list=ue3bugs&id=4364
+You need to read the OpenSSL FAQ, http://www.openssl.org/support/faq.html
+http://
+http://master.islandsofnyne.com.s3.amazonaws.com/
+http://skins.islandsofnyne.com.s3.amazonaws.com/steam_icons/
+http://www.google.com
+http://www.unrealtournament3.com/
+https://
+https://%s
+https://matchmaking.islandsofnyne.com
+https://www.audiokinetic.com/library/?source=SDK&id=waapi.html
+https://www.google.com
+nDetected negative delta time - on AMD systems please install http://files.aoaforums.com/I3199-setup.zip.html
+nDetected negative delta time - on AMD systems please install http://files.aoaforums.com/I3199-setup.zip.html - DeltaTime:%f, bUseFixedFrameRate:%d, bTimeWasManipulatedDebug:%d, FixedFrameRate:%f
+nNegative delta time! Please see https://udn.epicgames.com/lists/showpost.php?list=ue3bugs&id=4364
+nhttps://datarouter.ol.epicgames.com/

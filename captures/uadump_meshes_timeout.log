@@ -1,0 +1,7 @@
+todo=5 kind=uasset timeouts asset=30.0s umap=30.0s
+0	ASSET	0.5s	OK	SM_MERGED_A1_house3.uasset	names=87	imports=20	exports=3	bytecode_exprs=0	ubulk=false
+1	ASSET	0.3s	OK	SM_MERGED_A2_House6.uasset	names=90	imports=22	exports=3	bytecode_exprs=0	ubulk=false
+2	ASSET	0.3s	OK	SM_MERGED_A3_House3.uasset	names=86	imports=18	exports=3	bytecode_exprs=0	ubulk=false
+3	ASSET	0.1s	OK	SM_MERGED_BP_Base_Arch_61.uasset	names=86	imports=16	exports=3	bytecode_exprs=0	ubulk=false
+4	ASSET	0.1s	OK	SM_MERGED_BP_Base_Arch_71.uasset	names=86	imports=16	exports=3	bytecode_exprs=0	ubulk=false
+DONE ok=5 timeout=0 fail=0

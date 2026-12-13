@@ -1,0 +1,62 @@
+INFO  Using log config file: jar:file:/C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1251 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Loaded 47 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3041 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-c-program-files-x86-901521fd\tools\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\dj340\AppData\Local\Temp\ionbranch_ghidra\IONBranchProj (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\dj340\AppData\Local\Temp\ionbranch_ghidra\IONBranchProj (HeadlessProject)  
+INFO  REPORT: Processing project file: /IONBranch.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: SkipAnalysisScript.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-c-program-files-x86-901521fd\tools\ghidra_scripts\SkipAnalysisScript.java (HeadlessAnalyzer)  
+INFO  SkipAnalysisScript.java> headless analysis disabled for this session (GhidraScript)  
+INFO  REPORT: Execute script: IonDecompileScript.java 'C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-c-program-files-x86-901521fd\native\decompiled' 'expand1' '300'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-c-program-files-x86-901521fd\tools\ghidra_scripts\IonDecompileScript.java (HeadlessAnalyzer)  
+INFO  IonDecompileScript.java> ION seed strings: 2325 (GhidraScript)  
+INFO  IonDecompileScript.java> functions referencing ION seeds: 1427 (GhidraScript)  
+INFO  IonDecompileScript.java> total functions: 114136 (GhidraScript)  
+INFO  IonDecompileScript.java> selected: 1427 (named ION=0, seed-ref=1427) (GhidraScript)  
+INFO  IonDecompileScript.java> expand1: 1427 -> 3523 (GhidraScript)  
+INFO  IonDecompileScript.java> progress ok=357 fail=43 (GhidraScript)  
+INFO  IonDecompileScript.java> progress ok=557 fail=43 (GhidraScript)  
+INFO  IonDecompileScript.java> progress ok=957 fail=43 (GhidraScript)  
+INFO  IonDecompileScript.java> progress ok=1357 fail=43 (GhidraScript)  
+INFO  IonDecompileScript.java> progress ok=1557 fail=43 (GhidraScript)  
+INFO  IonDecompileScript.java> progress ok=1756 fail=44 (GhidraScript)  
+INFO  IonDecompileScript.java> progress ok=2156 fail=44 (GhidraScript)  
+INFO  IonDecompileScript.java> progress ok=2356 fail=44 (GhidraScript)  
+INFO  IonDecompileScript.java> progress ok=2956 fail=44 (GhidraScript)  
+INFO  IonDecompileScript.java> progress ok=3356 fail=44 (GhidraScript)  
+INFO  IonDecompileScript.java> DONE selected=3523 ok=3479 fail=44 (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /IONBranch.exe (HeadlessAnalyzer)  

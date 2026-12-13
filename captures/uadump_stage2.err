@@ -1,0 +1,5 @@
+found 2082 packages
+
+thread 'main' (6908) panicked at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/alloc\src\raw_vec\mod.rs:29:5:
+capacity overflow
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

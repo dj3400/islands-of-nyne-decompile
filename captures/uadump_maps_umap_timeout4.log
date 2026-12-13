@@ -1,0 +1,4 @@
+todo=2 kind=umap timeouts asset=20.0s umap=240.0s
+0	UMAP	240.5s	TIMEOUT	Island01\Mlv_Island01.umap
+1	UMAP	97.5s	OK	Island01\Sublevels\Slv_Rome_City_LowerDistrict_Deco_01.umap	names=1875	imports=195	exports=3552	bytecode_exprs=0	ubulk=false
+DONE ok=1 timeout=1 fail=0

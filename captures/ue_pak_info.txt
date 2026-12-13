@@ -1,0 +1,540 @@
+mount point: ../../../Engine/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+1504 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Content/Paks/Engine.pak ===
+mount point: ../../../IONBranch/Content/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+3230 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/Content.pak ===
+mount point: ../../../IONBranch/Content/ION/Audio/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+630 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Audio.pak ===
+mount point: ../../../IONBranch/Content/ION/Character/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+1072 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Character.pak ===
+mount point: ../../../IONBranch/Content/ION/Core/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+140 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Core.pak ===
+mount point: ../../../IONBranch/Content/ION/Effects/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+743 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Effects.pak ===
+mount point: ../../../IONBranch/Content/ION/Env/Ambient/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+726 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Env/Ambient.pak ===
+mount point: ../../../IONBranch/Content/ION/Env/Architecture/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+6978 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Env/Architecture.pak ===
+mount point: ../../../IONBranch/Content/ION/Env/Blueprints/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+86 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Env/Blueprints.pak ===
+mount point: ../../../IONBranch/Content/ION/Env/Natural/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+3005 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Env/Natural.pak ===
+mount point: ../../../IONBranch/Content/ION/Env/Props/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+4505 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Env/Props.pak ===
+mount point: ../../../IONBranch/Content/ION/Gameplay/Rulesets/GunGame/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+2 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Gameplay.pak ===
+mount point: ../../../IONBranch/Content/ION/Items/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+504 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Items.pak ===
+mount point: ../../../IONBranch/Content/ION/Maps/Island01/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+1489 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Maps/Island01.pak ===
+mount point: ../../../IONBranch/Content/ION/Maps/MainMenu/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+13 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Maps/MainMenu.pak ===
+mount point: ../../../IONBranch/Content/ION/Maps/ShootingRange/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+430 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Maps/ShootingRange.pak ===
+mount point: ../../../IONBranch/Content/ION/MaterialLibrary/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+1179 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/MaterialLibrary.pak ===
+mount point: ../../../IONBranch/Content/ION/NEEDS_SORT/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+648 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/NEEDS_SORT.pak ===
+mount point: ../../../IONBranch/Content/ION/Placeables/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+170 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Placeables.pak ===
+mount point: ../../../IONBranch/Content/ION/Projectiles/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+14 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Projectiles.pak ===
+mount point: ../../../IONBranch/Content/ION/Skins/Armor/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+102 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Skins/Armor.pak ===
+mount point: ../../../IONBranch/Content/ION/Skins/Badges/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+24 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Skins/Badges.pak ===
+mount point: ../../../IONBranch/Content/ION/Skins/Bundles/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+40 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Skins/Bundles.pak ===
+mount point: ../../../IONBranch/Content/ION/Skins/Crates/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+136 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Skins/Crates.pak ===
+mount point: ../../../IONBranch/Content/ION/Skins/DropSuits/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+87 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Skins/DropSuits.pak ===
+mount point: ../../../IONBranch/Content/ION/Skins/Generators/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+10 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Skins/Generators.pak ===
+mount point: ../../../IONBranch/Content/ION/Skins/Heads/Textures/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+7 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Skins/Heads.pak ===
+mount point: ../../../IONBranch/Content/ION/Skins/Promotionals/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+50 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Skins/Promotionals.pak ===
+mount point: ../../../IONBranch/Content/ION/Skins/Tracker/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+2 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Skins/Tracker.pak ===
+mount point: ../../../IONBranch/Content/ION/Skins/Weapons/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+610 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Skins/Weapons.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+2 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Chat/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+2 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Chat.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Debug/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+8 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Debug.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/EliminationScreen/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+16 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/EliminationScreen.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Fonts/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+50 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Fonts.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/HUD/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+126 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/HUD.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Homescreen/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+54 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Homescreen.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/IngameMenu/Widgets/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+4 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/IngameMenu.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Input/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+2 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Input.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Inventory/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+128 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Inventory.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/InventoryScreen/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+54 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/InventoryScreen.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/KillConfirmed/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+2 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/KillConfirmed.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/KillFeed/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+12 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/KillFeed.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Leaderboards/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+4 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Leaderboards.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/LoadoutScreen/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+56 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/LoadoutScreen.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/MainMenu/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+112 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/MainMenu.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/MatchReport/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+26 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/MatchReport.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Materials/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+24 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Materials.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/RankIcons/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+26 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/RankIcons.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Settings/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+58 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Settings.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Sounds/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+4 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Sounds.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/StatusScreen/Textures/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+20 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/StatusScreen.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Textures/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+24 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Textures.pak ===
+mount point: ../../../IONBranch/Content/ION/UI/Widgets/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+22 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/UI/Widgets.pak ===
+mount point: ../../../IONBranch/Content/ION/Weapons/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+2354 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/ION/Weapons.pak ===
+mount point: ../../../IONBranch/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+15 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/IONBranch.pak ===
+mount point: ../../../IONBranch/Content/IONBranch/Character/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+229 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/IONBranch/Character.pak ===
+mount point: ../../../IONBranch/Content/IONBranch/Materials/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+64 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/IONBranch/Materials.pak ===
+mount point: ../../../IONBranch/Content/IONBranch/Meshes/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+22 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/IONBranch/Meshes.pak ===
+mount point: ../../../IONBranch/Content/IONBranch/PhysicalMaterials/
+version: V5
+version major: RelativeChunkOffsets
+encrypted index: false
+encrytion guid: None
+compression: None
+path hash seed: None
+34 file entries
+=== /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/IONBranch/Content/Paks/IONBranch/PhysicalMaterials.pak ===

@@ -1,0 +1,5 @@
+Exception in thread "main" ghidra.util.exception.InvalidInputException: Bad argument: -noanalyze
+	at ghidra.app.util.headless.AnalyzeHeadless.parseOptions(AnalyzeHeadless.java:442)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:189)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)

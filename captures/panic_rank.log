@@ -1,0 +1,28 @@
+found 1 packages
+
+thread 'main' (20536) panicked at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/alloc\src\raw_vec\mod.rs:29:5:
+capacity overflow
+stack backtrace:
+   0: std::panicking::panic_handler
+             at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src\panicking.rs:676
+   1: core::panicking::panic_fmt
+             at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core\src\panicking.rs:80
+   2: alloc::raw_vec::capacity_overflow
+             at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/alloc\src\raw_vec\mod.rs:29
+   3: alloc::raw_vec::handle_error
+             at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/alloc\src\raw_vec\mod.rs:928
+   4: <unreal_asset::properties::unknown_property::UnknownProperty>::new::<unreal_asset::Asset<core::io::cursor::Cursor<alloc::vec::Vec<u8>>>>
+   5: <unreal_asset::properties::Property>::from_type::<unreal_asset::Asset<core::io::cursor::Cursor<alloc::vec::Vec<u8>>>>
+   6: <unreal_asset::properties::Property>::new::<unreal_asset::Asset<core::io::cursor::Cursor<alloc::vec::Vec<u8>>>>
+   7: <unreal_asset::properties::struct_property::StructProperty>::custom_header::<unreal_asset::Asset<core::io::cursor::Cursor<alloc::vec::Vec<u8>>>>
+   8: <unreal_asset::properties::struct_property::StructProperty>::new::<unreal_asset::Asset<core::io::cursor::Cursor<alloc::vec::Vec<u8>>>>
+   9: <unreal_asset::properties::Property>::from_type::<unreal_asset::Asset<core::io::cursor::Cursor<alloc::vec::Vec<u8>>>>
+  10: <unreal_asset::properties::Property>::new::<unreal_asset::Asset<core::io::cursor::Cursor<alloc::vec::Vec<u8>>>>
+  11: <unreal_asset::exports::normal_export::NormalExport>::from_base::<unreal_asset::Asset<core::io::cursor::Cursor<alloc::vec::Vec<u8>>>>
+  12: <unreal_asset::Asset<core::io::cursor::Cursor<alloc::vec::Vec<u8>>> as unreal_asset::reader::archive_trait::ArchiveTrait>::seek
+  13: <unreal_asset::Asset<core::io::cursor::Cursor<alloc::vec::Vec<u8>>>>::new
+  14: __rustc::__rust_no_alloc_shim_is_unstable_v2
+  15: uadump::main
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+FAIL	WBP_MatchReport_Rank.uasset	panic in asset parser (caught, skipped)
+done ok=0 fail=1

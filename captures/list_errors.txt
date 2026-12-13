@@ -1,0 +1,928 @@
+Error: 
+trying version V11 failed: got 105, which is not a boolean
+trying version V10 failed: got 105, which is not a boolean
+trying version V9 failed: got 108, which is not a boolean
+trying version V8B failed: got 105, which is not a boolean
+trying version V8A failed: got 99, which is not a boolean
+trying version V7 failed: got 70, which is not a boolean
+trying version V6 failed: got 70, which is not a boolean
+trying version V5 failed: got 70, which is not a boolean
+trying version V4 failed: got 70, which is not a boolean
+trying version V3 failed: found magic of 0x6f746361 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x6f746361 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x6f746361 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x6f746361 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/cef.pak
+Error: 
+trying version V11 failed: got 6, which is not a boolean
+trying version V10 failed: got 6, which is not a boolean
+trying version V9 failed: got 91, which is not a boolean
+trying version V8B failed: got 6, which is not a boolean
+trying version V8A failed: got 96, which is not a boolean
+trying version V7 failed: got 8, which is not a boolean
+trying version V6 failed: got 8, which is not a boolean
+trying version V5 failed: got 8, which is not a boolean
+trying version V4 failed: got 8, which is not a boolean
+trying version V3 failed: found magic of 0x168dea10 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x168dea10 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x168dea10 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x168dea10 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/cef_100_percent.pak
+Error: 
+trying version V11 failed: got 65, which is not a boolean
+trying version V10 failed: got 65, which is not a boolean
+trying version V9 failed: got 68, which is not a boolean
+trying version V8B failed: got 65, which is not a boolean
+trying version V8A failed: got 136, which is not a boolean
+trying version V7 failed: got 82, which is not a boolean
+trying version V6 failed: got 82, which is not a boolean
+trying version V5 failed: got 82, which is not a boolean
+trying version V4 failed: got 82, which is not a boolean
+trying version V3 failed: found magic of 0x3b4d4743 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x3b4d4743 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x3b4d4743 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x3b4d4743 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/cef_200_percent.pak
+Error: 
+trying version V11 failed: got 114, which is not a boolean
+trying version V10 failed: got 114, which is not a boolean
+trying version V9 failed: got 71, which is not a boolean
+trying version V8B failed: got 114, which is not a boolean
+trying version V8A failed: got 114, which is not a boolean
+trying version V7 failed: got 44, which is not a boolean
+trying version V6 failed: got 44, which is not a boolean
+trying version V5 failed: got 44, which is not a boolean
+trying version V4 failed: got 44, which is not a boolean
+trying version V3 failed: found magic of 0x622c2966 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x622c2966 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x622c2966 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x622c2966 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/cef_extensions.pak
+Error: 
+trying version V11 failed: got 37, which is not a boolean
+trying version V10 failed: got 37, which is not a boolean
+trying version V9 failed: got 243, which is not a boolean
+trying version V8B failed: got 37, which is not a boolean
+trying version V8A failed: got 26, which is not a boolean
+trying version V7 failed: got 198, which is not a boolean
+trying version V6 failed: got 198, which is not a boolean
+trying version V5 failed: got 198, which is not a boolean
+trying version V4 failed: got 198, which is not a boolean
+trying version V3 failed: found magic of 0xc9ab0752 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xc9ab0752 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xc9ab0752 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xc9ab0752 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/devtools_resources.pak
+Error: 
+trying version V11 failed: got 225, which is not a boolean
+trying version V10 failed: got 225, which is not a boolean
+trying version V9 failed: got 189, which is not a boolean
+trying version V8B failed: got 225, which is not a boolean
+trying version V8A failed: got 225, which is not a boolean
+trying version V7 failed: got 138, which is not a boolean
+trying version V6 failed: got 138, which is not a boolean
+trying version V5 failed: got 138, which is not a boolean
+trying version V4 failed: got 138, which is not a boolean
+trying version V3 failed: found magic of 0x9b88e120 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x9b88e120 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x9b88e120 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x9b88e120 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/am.pak
+Error: 
+trying version V11 failed: got 137, which is not a boolean
+trying version V10 failed: got 137, which is not a boolean
+trying version V9 failed: got 217, which is not a boolean
+trying version V8B failed: got 137, which is not a boolean
+trying version V8A failed: got 180, which is not a boolean
+trying version V7 failed: got 132, which is not a boolean
+trying version V6 failed: got 132, which is not a boolean
+trying version V5 failed: got 132, which is not a boolean
+trying version V4 failed: got 132, which is not a boolean
+trying version V3 failed: found magic of 0xa7d8b8d8 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xa7d8b8d8 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xa7d8b8d8 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xa7d8b8d8 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ar.pak
+Error: 
+trying version V11 failed: got 186, which is not a boolean
+trying version V10 failed: got 186, which is not a boolean
+trying version V9 failed: got 208, which is not a boolean
+trying version V8B failed: got 186, which is not a boolean
+trying version V8A failed: got 208, which is not a boolean
+trying version V7 failed: got 184, which is not a boolean
+trying version V6 failed: got 184, which is not a boolean
+trying version V5 failed: got 184, which is not a boolean
+trying version V4 failed: got 184, which is not a boolean
+trying version V3 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/bg.pak
+Error: 
+trying version V11 failed: got 167, which is not a boolean
+trying version V10 failed: got 167, which is not a boolean
+trying version V9 failed: got 224, which is not a boolean
+trying version V8B failed: got 167, which is not a boolean
+trying version V8A failed: got 168, which is not a boolean
+trying version V7 failed: got 166, which is not a boolean
+trying version V6 failed: got 166, which is not a boolean
+trying version V5 failed: got 166, which is not a boolean
+trying version V4 failed: got 166, which is not a boolean
+trying version V3 failed: found magic of 0x8da7e0b0 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x8da7e0b0 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x8da7e0b0 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x8da7e0b0 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/bn.pak
+Error: 
+trying version V11 failed: got 105, which is not a boolean
+trying version V10 failed: got 105, which is not a boolean
+trying version V9 failed: got 116, which is not a boolean
+trying version V8B failed: got 105, which is not a boolean
+trying version V8A failed: got 116, which is not a boolean
+trying version V7 failed: got 108, which is not a boolean
+trying version V6 failed: got 108, which is not a boolean
+trying version V5 failed: got 108, which is not a boolean
+trying version V4 failed: got 108, which is not a boolean
+trying version V3 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ca.pak
+Error: 
+trying version V11 failed: got 161, which is not a boolean
+trying version V10 failed: got 161, which is not a boolean
+trying version V9 failed: got 195, which is not a boolean
+trying version V8B failed: got 161, which is not a boolean
+trying version V8A failed: got 111, which is not a boolean
+trying version V7 failed: got 110, which is not a boolean
+trying version V6 failed: got 110, which is not a boolean
+trying version V5 failed: got 110, which is not a boolean
+trying version V4 failed: got 110, which is not a boolean
+trying version V3 failed: found magic of 0x6420adc3 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x6420adc3 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x6420adc3 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x6420adc3 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/cs.pak
+Error: 
+trying version V11 failed: got 117, which is not a boolean
+trying version V10 failed: got 117, which is not a boolean
+trying version V9 failed: got 108, which is not a boolean
+trying version V8B failed: got 117, which is not a boolean
+trying version V8A failed: got 116, which is not a boolean
+trying version V7 failed: got 116, which is not a boolean
+trying version V6 failed: got 116, which is not a boolean
+trying version V5 failed: got 116, which is not a boolean
+trying version V4 failed: got 116, which is not a boolean
+trying version V3 failed: found magic of 0x206c6575 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x206c6575 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x206c6575 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x206c6575 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/da.pak
+Error: 
+trying version V11 failed: got 111, which is not a boolean
+trying version V10 failed: got 111, which is not a boolean
+trying version V9 failed: got 84, which is not a boolean
+trying version V8B failed: got 111, which is not a boolean
+trying version V8A failed: got 32, which is not a boolean
+trying version V7 failed: got 32, which is not a boolean
+trying version V6 failed: got 32, which is not a boolean
+trying version V5 failed: got 32, which is not a boolean
+trying version V4 failed: got 32, which is not a boolean
+trying version V3 failed: found magic of 0x646c6942 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x646c6942 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x646c6942 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x646c6942 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/de.pak
+Error: 
+trying version V11 failed: got 32, which is not a boolean
+trying version V10 failed: got 32, which is not a boolean
+trying version V9 failed: got 189, which is not a boolean
+trying version V8B failed: got 32, which is not a boolean
+trying version V8A failed: got 181, which is not a boolean
+trying version V7 failed: got 32, which is not a boolean
+trying version V6 failed: got 32, which is not a boolean
+trying version V5 failed: got 32, which is not a boolean
+trying version V4 failed: got 32, which is not a boolean
+trying version V3 failed: found magic of 0xb8cebfce instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xb8cebfce instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xb8cebfce instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xb8cebfce instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/el.pak
+Error: 
+trying version V11 failed: got 84, which is not a boolean
+trying version V10 failed: got 84, which is not a boolean
+trying version V9 failed: got 110, which is not a boolean
+trying version V8B failed: got 84, which is not a boolean
+trying version V8A failed: got 108, which is not a boolean
+trying version V7 failed: got 117, which is not a boolean
+trying version V6 failed: got 117, which is not a boolean
+trying version V5 failed: got 117, which is not a boolean
+trying version V4 failed: got 117, which is not a boolean
+trying version V3 failed: found magic of 0x64206c61 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x64206c61 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x64206c61 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x64206c61 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/en-GB.pak
+Error: 
+trying version V11 failed: got 84, which is not a boolean
+trying version V10 failed: got 84, which is not a boolean
+trying version V9 failed: got 110, which is not a boolean
+trying version V8B failed: got 84, which is not a boolean
+trying version V8A failed: got 108, which is not a boolean
+trying version V7 failed: got 117, which is not a boolean
+trying version V6 failed: got 117, which is not a boolean
+trying version V5 failed: got 117, which is not a boolean
+trying version V4 failed: got 117, which is not a boolean
+trying version V3 failed: found magic of 0x44206c61 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x44206c61 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x44206c61 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x44206c61 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/en-US.pak
+Error: 
+trying version V11 failed: got 99, which is not a boolean
+trying version V10 failed: got 99, which is not a boolean
+trying version V9 failed: got 115, which is not a boolean
+trying version V8B failed: got 99, which is not a boolean
+trying version V8A failed: got 101, which is not a boolean
+trying version V7 failed: got 117, which is not a boolean
+trying version V6 failed: got 117, which is not a boolean
+trying version V5 failed: got 117, which is not a boolean
+trying version V4 failed: got 117, which is not a boolean
+trying version V3 failed: found magic of 0x44206c61 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x44206c61 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x44206c61 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x44206c61 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/es-419.pak
+Error: 
+trying version V11 failed: got 99, which is not a boolean
+trying version V10 failed: got 99, which is not a boolean
+trying version V9 failed: got 97, which is not a boolean
+trying version V8B failed: got 99, which is not a boolean
+trying version V8A failed: got 108, which is not a boolean
+trying version V7 failed: got 108, which is not a boolean
+trying version V6 failed: got 108, which is not a boolean
+trying version V5 failed: got 108, which is not a boolean
+trying version V4 failed: got 108, which is not a boolean
+trying version V3 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/es.pak
+Error: 
+trying version V11 failed: got 115, which is not a boolean
+trying version V10 failed: got 115, which is not a boolean
+trying version V9 failed: got 107, which is not a boolean
+trying version V8B failed: got 115, which is not a boolean
+trying version V8A failed: got 101, which is not a boolean
+trying version V7 failed: got 97, which is not a boolean
+trying version V6 failed: got 97, which is not a boolean
+trying version V5 failed: got 97, which is not a boolean
+trying version V4 failed: got 97, which is not a boolean
+trying version V3 failed: found magic of 0x20656e6c instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x20656e6c instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x20656e6c instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x20656e6c instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/et.pak
+Error: 
+trying version V11 failed: got 134, which is not a boolean
+trying version V10 failed: got 134, which is not a boolean
+trying version V9 failed: got 217, which is not a boolean
+trying version V8B failed: got 134, which is not a boolean
+trying version V8A failed: got 134, which is not a boolean
+trying version V7 failed: got 32, which is not a boolean
+trying version V6 failed: got 32, which is not a boolean
+trying version V5 failed: got 32, which is not a boolean
+trying version V4 failed: got 32, which is not a boolean
+trying version V3 failed: found magic of 0xacd885d9 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xacd885d9 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xacd885d9 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xacd885d9 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fa.pak
+Error: 
+trying version V11 failed: got 69, which is not a boolean
+trying version V10 failed: got 69, which is not a boolean
+trying version V9 failed: got 32, which is not a boolean
+trying version V8B failed: got 69, which is not a boolean
+trying version V8A failed: got 97, which is not a boolean
+trying version V7 failed: got 97, which is not a boolean
+trying version V6 failed: got 97, which is not a boolean
+trying version V5 failed: got 97, which is not a boolean
+trying version V4 failed: got 97, which is not a boolean
+trying version V3 failed: found magic of 0xc36e696c instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xc36e696c instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xc36e696c instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xc36e696c instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fi.pak
+Error: 
+trying version V11 failed: got 110, which is not a boolean
+trying version V10 failed: got 110, which is not a boolean
+trying version V9 failed: got 97, which is not a boolean
+trying version V8B failed: got 110, which is not a boolean
+trying version V8A failed: got 97, which is not a boolean
+trying version V7 failed: got 32, which is not a boolean
+trying version V6 failed: got 32, which is not a boolean
+trying version V5 failed: got 32, which is not a boolean
+trying version V4 failed: got 32, which is not a boolean
+trying version V3 failed: found magic of 0x4420616e instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x4420616e instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x4420616e instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x4420616e instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fil.pak
+Error: 
+trying version V11 failed: got 117, which is not a boolean
+trying version V10 failed: got 117, which is not a boolean
+trying version V9 failed: got 115, which is not a boolean
+trying version V8B failed: got 117, which is not a boolean
+trying version V8A failed: got 116, which is not a boolean
+trying version V7 failed: got 97, which is not a boolean
+trying version V6 failed: got 97, which is not a boolean
+trying version V5 failed: got 97, which is not a boolean
+trying version V4 failed: got 97, which is not a boolean
+trying version V3 failed: found magic of 0x76206567 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x76206567 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x76206567 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x76206567 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fr.pak
+Error: 
+trying version V11 failed: got 182, which is not a boolean
+trying version V10 failed: got 182, which is not a boolean
+trying version V9 failed: got 170, which is not a boolean
+trying version V8B failed: got 182, which is not a boolean
+trying version V8A failed: got 130, which is not a boolean
+trying version V7 failed: got 170, which is not a boolean
+trying version V6 failed: got 170, which is not a boolean
+trying version V5 failed: got 170, which is not a boolean
+trying version V4 failed: got 170, which is not a boolean
+trying version V3 failed: found magic of 0x8dabe0aa instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x8dabe0aa instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x8dabe0aa instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x8dabe0aa instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/gu.pak
+Error: 
+trying version V11 failed: got 215, which is not a boolean
+trying version V10 failed: got 215, which is not a boolean
+trying version V9 failed: got 153, which is not a boolean
+trying version V8B failed: got 215, which is not a boolean
+trying version V8A failed: got 215, which is not a boolean
+trying version V7 failed: got 152, which is not a boolean
+trying version V6 failed: got 152, which is not a boolean
+trying version V5 failed: got 152, which is not a boolean
+trying version V4 failed: got 152, which is not a boolean
+trying version V3 failed: found magic of 0x90d795d7 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x90d795d7 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x90d795d7 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x90d795d7 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/he.pak
+Error: 
+trying version V11 failed: got 224, which is not a boolean
+trying version V10 failed: got 224, which is not a boolean
+trying version V9 failed: got 176, which is not a boolean
+trying version V8B failed: got 224, which is not a boolean
+trying version V8A failed: got 151, which is not a boolean
+trying version V7 failed: got 164, which is not a boolean
+trying version V6 failed: got 164, which is not a boolean
+trying version V5 failed: got 164, which is not a boolean
+trying version V4 failed: got 164, which is not a boolean
+trying version V3 failed: found magic of 0x8da5e0aa instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x8da5e0aa instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x8da5e0aa instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x8da5e0aa instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/hi.pak
+Error: 
+trying version V11 failed: got 105, which is not a boolean
+trying version V10 failed: got 105, which is not a boolean
+trying version V9 failed: got 108, which is not a boolean
+trying version V8B failed: got 105, which is not a boolean
+trying version V8A failed: got 97, which is not a boolean
+trying version V7 failed: got 97, which is not a boolean
+trying version V6 failed: got 97, which is not a boolean
+trying version V5 failed: got 97, which is not a boolean
+trying version V4 failed: got 97, which is not a boolean
+trying version V3 failed: found magic of 0x20696e6c instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x20696e6c instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x20696e6c instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x20696e6c instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/hr.pak
+Error: 
+trying version V11 failed: got 195, which is not a boolean
+trying version V10 failed: got 195, which is not a boolean
+trying version V9 failed: got 107, which is not a boolean
+trying version V8B failed: got 195, which is not a boolean
+trying version V8A failed: got 110, which is not a boolean
+trying version V7 failed: got 105, which is not a boolean
+trying version V6 failed: got 105, which is not a boolean
+trying version V5 failed: got 105, which is not a boolean
+trying version V4 failed: got 105, which is not a boolean
+trying version V3 failed: found magic of 0x696b2073 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x696b2073 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x696b2073 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x696b2073 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/hu.pak
+Error: 
+trying version V11 failed: got 101, which is not a boolean
+trying version V10 failed: got 101, which is not a boolean
+trying version V9 failed: got 107, which is not a boolean
+trying version V8B failed: got 101, which is not a boolean
+trying version V8A failed: got 75, which is not a boolean
+trying version V7 failed: got 108, which is not a boolean
+trying version V6 failed: got 108, which is not a boolean
+trying version V5 failed: got 108, which is not a boolean
+trying version V4 failed: got 108, which is not a boolean
+trying version V3 failed: found magic of 0x56206e61 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x56206e61 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x56206e61 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x56206e61 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/id.pak
+Error: 
+trying version V11 failed: got 32, which is not a boolean
+trying version V10 failed: got 32, which is not a boolean
+trying version V9 failed: got 101, which is not a boolean
+trying version V8B failed: got 32, which is not a boolean
+trying version V8A failed: got 108, which is not a boolean
+trying version V7 failed: got 97, which is not a boolean
+trying version V6 failed: got 97, which is not a boolean
+trying version V5 failed: got 97, which is not a boolean
+trying version V4 failed: got 97, which is not a boolean
+trying version V3 failed: found magic of 0x69762079 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x69762079 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x69762079 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x69762079 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/it.pak
+Error: 
+trying version V11 failed: got 227, which is not a boolean
+trying version V10 failed: got 227, which is not a boolean
+trying version V9 failed: got 151, which is not a boolean
+trying version V8B failed: got 227, which is not a boolean
+trying version V8A failed: got 151, which is not a boolean
+trying version V7 failed: got 130, which is not a boolean
+trying version V6 failed: got 130, which is not a boolean
+trying version V5 failed: got 130, which is not a boolean
+trying version V4 failed: got 130, which is not a boolean
+trying version V3 failed: found magic of 0x9783e3b9 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x9783e3b9 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x9783e3b9 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x9783e3b9 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ja.pak
+Error: 
+trying version V11 failed: got 224, which is not a boolean
+trying version V10 failed: got 224, which is not a boolean
+trying version V9 failed: got 170, which is not a boolean
+trying version V8B failed: got 224, which is not a boolean
+trying version V8A failed: got 134, which is not a boolean
+trying version V7 failed: got 178, which is not a boolean
+trying version V6 failed: got 178, which is not a boolean
+trying version V5 failed: got 178, which is not a boolean
+trying version V4 failed: got 178, which is not a boolean
+trying version V3 failed: found magic of 0x8db3e0b0 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x8db3e0b0 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x8db3e0b0 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x8db3e0b0 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/kn.pak
+Error: 
+trying version V11 failed: got 153, which is not a boolean
+trying version V10 failed: got 153, which is not a boolean
+trying version V9 failed: got 237, which is not a boolean
+trying version V8B failed: got 153, which is not a boolean
+trying version V8A failed: got 237, which is not a boolean
+trying version V7 failed: got 138, which is not a boolean
+trying version V6 failed: got 138, which is not a boolean
+trying version V5 failed: got 138, which is not a boolean
+trying version V4 failed: got 138, which is not a boolean
+trying version V3 failed: found magic of 0x8c94eda4 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x8c94eda4 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x8c94eda4 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x8c94eda4 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ko.pak
+Error: 
+trying version V11 failed: got 107, which is not a boolean
+trying version V10 failed: got 107, which is not a boolean
+trying version V9 failed: got 115, which is not a boolean
+trying version V8B failed: got 107, which is not a boolean
+trying version V8A failed: got 32, which is not a boolean
+trying version V7 failed: got 115, which is not a boolean
+trying version V6 failed: got 115, which is not a boolean
+trying version V5 failed: got 115, which is not a boolean
+trying version V4 failed: got 115, which is not a boolean
+trying version V3 failed: found magic of 0x65207369 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x65207369 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x65207369 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x65207369 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/lt.pak
+Error: 
+trying version V11 failed: got 105, which is not a boolean
+trying version V10 failed: got 105, which is not a boolean
+trying version V9 failed: got 108, which is not a boolean
+trying version V8B failed: got 105, which is not a boolean
+trying version V8A failed: got 32, which is not a boolean
+trying version V7 failed: got 105, which is not a boolean
+trying version V6 failed: got 105, which is not a boolean
+trying version V5 failed: got 105, which is not a boolean
+trying version V4 failed: got 105, which is not a boolean
+trying version V3 failed: found magic of 0x69642073 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x69642073 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x69642073 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x69642073 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/lv.pak
+Error: 
+trying version V11 failed: got 224, which is not a boolean
+trying version V10 failed: got 224, which is not a boolean
+trying version V9 failed: got 32, which is not a boolean
+trying version V8B failed: got 224, which is not a boolean
+trying version V8A failed: got 191, which is not a boolean
+trying version V7 failed: got 180, which is not a boolean
+trying version V6 failed: got 180, which is not a boolean
+trying version V5 failed: got 180, which is not a boolean
+trying version V4 failed: got 180, which is not a boolean
+trying version V3 failed: found magic of 0x8db5e0aa instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x8db5e0aa instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x8db5e0aa instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x8db5e0aa instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ml.pak
+Error: 
+trying version V11 failed: got 165, which is not a boolean
+trying version V10 failed: got 165, which is not a boolean
+trying version V9 failed: got 224, which is not a boolean
+trying version V8B failed: got 165, which is not a boolean
+trying version V8A failed: got 141, which is not a boolean
+trying version V7 failed: got 164, which is not a boolean
+trying version V6 failed: got 164, which is not a boolean
+trying version V5 failed: got 164, which is not a boolean
+trying version V4 failed: got 164, which is not a boolean
+trying version V3 failed: found magic of 0x8da5e0b0 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x8da5e0b0 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x8da5e0b0 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x8da5e0b0 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/mr.pak
+Error: 
+trying version V11 failed: got 107, which is not a boolean
+trying version V10 failed: got 107, which is not a boolean
+trying version V9 failed: got 117, which is not a boolean
+trying version V8B failed: got 107, which is not a boolean
+trying version V8A failed: got 115, which is not a boolean
+trying version V7 failed: got 97, which is not a boolean
+trying version V6 failed: got 97, which is not a boolean
+trying version V5 failed: got 97, which is not a boolean
+trying version V4 failed: got 97, which is not a boolean
+trying version V3 failed: found magic of 0x61726170 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x61726170 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x61726170 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x61726170 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ms.pak
+Error: 
+trying version V11 failed: got 114, which is not a boolean
+trying version V10 failed: got 114, which is not a boolean
+trying version V9 failed: got 98, which is not a boolean
+trying version V8B failed: got 114, which is not a boolean
+trying version V8A failed: got 32, which is not a boolean
+trying version V7 failed: got 117, which is not a boolean
+trying version V6 failed: got 117, which is not a boolean
+trying version V5 failed: got 117, which is not a boolean
+trying version V4 failed: got 117, which is not a boolean
+trying version V3 failed: found magic of 0x206c6c65 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x206c6c65 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x206c6c65 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x206c6c65 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/nb.pak
+Error: 
+trying version V11 failed: got 32, which is not a boolean
+trying version V10 failed: got 32, which is not a boolean
+trying version V9 failed: got 112, which is not a boolean
+trying version V8B failed: got 32, which is not a boolean
+trying version V8A failed: got 116, which is not a boolean
+trying version V7 failed: got 101, which is not a boolean
+trying version V6 failed: got 101, which is not a boolean
+trying version V5 failed: got 101, which is not a boolean
+trying version V4 failed: got 101, which is not a boolean
+trying version V3 failed: found magic of 0x64206c65 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x64206c65 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x64206c65 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x64206c65 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/nl.pak
+Error: 
+trying version V11 failed: got 107, which is not a boolean
+trying version V10 failed: got 107, which is not a boolean
+trying version V9 failed: got 101, which is not a boolean
+trying version V8B failed: got 107, which is not a boolean
+trying version V8A failed: got 115, which is not a boolean
+trying version V7 failed: got 121, which is not a boolean
+trying version V6 failed: got 121, which is not a boolean
+trying version V5 failed: got 121, which is not a boolean
+trying version V4 failed: got 121, which is not a boolean
+trying version V3 failed: found magic of 0x69779bc5 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x69779bc5 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x69779bc5 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x69779bc5 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/pl.pak
+Error: 
+trying version V11 failed: got 105, which is not a boolean
+trying version V10 failed: got 105, which is not a boolean
+trying version V9 failed: got 108, which is not a boolean
+trying version V8B failed: got 105, which is not a boolean
+trying version V8A failed: got 32, which is not a boolean
+trying version V7 failed: got 101, which is not a boolean
+trying version V6 failed: got 101, which is not a boolean
+trying version V5 failed: got 101, which is not a boolean
+trying version V4 failed: got 101, which is not a boolean
+trying version V3 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x7620616c instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/pt-BR.pak
+Error: 
+trying version V11 failed: got 108, which is not a boolean
+trying version V10 failed: got 108, which is not a boolean
+trying version V9 failed: got 97, which is not a boolean
+trying version V8B failed: got 108, which is not a boolean
+trying version V8A failed: got 32, which is not a boolean
+trying version V7 failed: got 114, which is not a boolean
+trying version V6 failed: got 114, which is not a boolean
+trying version V5 failed: got 114, which is not a boolean
+trying version V4 failed: got 114, which is not a boolean
+trying version V3 failed: found magic of 0x7620a3c3 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x7620a3c3 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x7620a3c3 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x7620a3c3 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/pt-PT.pak
+Error: 
+trying version V11 failed: got 101, which is not a boolean
+trying version V10 failed: got 101, which is not a boolean
+trying version V9 failed: got 114, which is not a boolean
+trying version V8B failed: got 101, which is not a boolean
+trying version V8A failed: got 97, which is not a boolean
+trying version V7 failed: got 101, which is not a boolean
+trying version V6 failed: got 101, which is not a boolean
+trying version V5 failed: got 101, which is not a boolean
+trying version V4 failed: got 101, which is not a boolean
+trying version V3 failed: found magic of 0x72697620 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x72697620 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x72697620 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x72697620 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ro.pak
+Error: 
+trying version V11 failed: got 208, which is not a boolean
+trying version V10 failed: got 208, which is not a boolean
+trying version V9 failed: got 157, which is not a boolean
+trying version V8B failed: got 208, which is not a boolean
+trying version V8A failed: got 177, which is not a boolean
+trying version V7 failed: got 184, which is not a boolean
+trying version V6 failed: got 184, which is not a boolean
+trying version V5 failed: got 184, which is not a boolean
+trying version V4 failed: got 184, which is not a boolean
+trying version V3 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ru.pak
+Error: 
+trying version V11 failed: got 101, which is not a boolean
+trying version V10 failed: got 101, which is not a boolean
+trying version V9 failed: got 118, which is not a boolean
+trying version V8B failed: got 101, which is not a boolean
+trying version V8A failed: got 114, which is not a boolean
+trying version V7 failed: got 97, which is not a boolean
+trying version V6 failed: got 97, which is not a boolean
+trying version V5 failed: got 97, which is not a boolean
+trying version V4 failed: got 97, which is not a boolean
+trying version V3 failed: found magic of 0x72626f20 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x72626f20 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x72626f20 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x72626f20 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sk.pak
+Error: 
+trying version V11 failed: got 32, which is not a boolean
+trying version V10 failed: got 32, which is not a boolean
+trying version V9 failed: got 44, which is not a boolean
+trying version V8B failed: got 32, which is not a boolean
+trying version V8A failed: got 122, which is not a boolean
+trying version V7 failed: got 101, which is not a boolean
+trying version V6 failed: got 101, which is not a boolean
+trying version V5 failed: got 101, which is not a boolean
+trying version V4 failed: got 101, which is not a boolean
+trying version V3 failed: found magic of 0x20696e7a instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x20696e7a instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x20696e7a instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x20696e7a instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sl.pak
+Error: 
+trying version V11 failed: got 176, which is not a boolean
+trying version V10 failed: got 176, which is not a boolean
+trying version V9 failed: got 208, which is not a boolean
+trying version V8B failed: got 176, which is not a boolean
+trying version V8A failed: got 181, which is not a boolean
+trying version V7 failed: got 32, which is not a boolean
+trying version V6 failed: got 32, which is not a boolean
+trying version V5 failed: got 32, which is not a boolean
+trying version V4 failed: got 32, which is not a boolean
+trying version V3 failed: found magic of 0xbad0b5d0 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xbad0b5d0 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xbad0b5d0 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xbad0b5d0 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sr.pak
+Error: 
+trying version V11 failed: got 182, which is not a boolean
+trying version V10 failed: got 182, which is not a boolean
+trying version V9 failed: got 195, which is not a boolean
+trying version V8B failed: got 182, which is not a boolean
+trying version V8A failed: got 105, which is not a boolean
+trying version V7 failed: got 117, which is not a boolean
+trying version V6 failed: got 117, which is not a boolean
+trying version V5 failed: got 117, which is not a boolean
+trying version V4 failed: got 117, which is not a boolean
+trying version V3 failed: found magic of 0x206c6c65 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x206c6c65 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x206c6c65 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x206c6c65 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sv.pak
+Error: 
+trying version V11 failed: got 115, which is not a boolean
+trying version V10 failed: got 115, which is not a boolean
+trying version V9 failed: got 105, which is not a boolean
+trying version V8B failed: got 115, which is not a boolean
+trying version V8A failed: got 103, which is not a boolean
+trying version V7 failed: got 110, which is not a boolean
+trying version V6 failed: got 110, which is not a boolean
+trying version V5 failed: got 110, which is not a boolean
+trying version V4 failed: got 110, which is not a boolean
+trying version V3 failed: found magic of 0x68736579 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x68736579 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x68736579 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x68736579 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sw.pak
+Error: 
+trying version V11 failed: got 224, which is not a boolean
+trying version V10 failed: got 224, which is not a boolean
+trying version V9 failed: got 164, which is not a boolean
+trying version V8B failed: got 224, which is not a boolean
+trying version V8A failed: got 174, which is not a boolean
+trying version V7 failed: got 174, which is not a boolean
+trying version V6 failed: got 174, which is not a boolean
+trying version V5 failed: got 174, which is not a boolean
+trying version V4 failed: got 174, which is not a boolean
+trying version V3 failed: found magic of 0x8dafe09f instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x8dafe09f instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x8dafe09f instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x8dafe09f instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ta.pak
+Error: 
+trying version V11 failed: got 224, which is not a boolean
+trying version V10 failed: got 224, which is not a boolean
+trying version V9 failed: got 170, which is not a boolean
+trying version V8B failed: got 224, which is not a boolean
+trying version V8A failed: got 134, which is not a boolean
+trying version V7 failed: got 176, which is not a boolean
+trying version V6 failed: got 176, which is not a boolean
+trying version V5 failed: got 176, which is not a boolean
+trying version V4 failed: got 176, which is not a boolean
+trying version V3 failed: found magic of 0x8db1e0aa instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x8db1e0aa instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x8db1e0aa instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x8db1e0aa instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/te.pak
+Error: 
+trying version V11 failed: got 224, which is not a boolean
+trying version V10 failed: got 224, which is not a boolean
+trying version V9 failed: got 181, which is not a boolean
+trying version V8B failed: got 224, which is not a boolean
+trying version V8A failed: got 185, which is not a boolean
+trying version V7 failed: got 184, which is not a boolean
+trying version V6 failed: got 184, which is not a boolean
+trying version V5 failed: got 184, which is not a boolean
+trying version V4 failed: got 184, which is not a boolean
+trying version V3 failed: found magic of 0xb7b8e0a1 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xb7b8e0a1 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xb7b8e0a1 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xb7b8e0a1 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/th.pak
+Error: 
+trying version V11 failed: got 32, which is not a boolean
+trying version V10 failed: got 32, which is not a boolean
+trying version V9 failed: got 97, which is not a boolean
+trying version V8B failed: got 32, which is not a boolean
+trying version V8A failed: got 32, which is not a boolean
+trying version V7 failed: got 32, which is not a boolean
+trying version V6 failed: got 32, which is not a boolean
+trying version V5 failed: got 32, which is not a boolean
+trying version V4 failed: got 32, which is not a boolean
+trying version V3 failed: found magic of 0x72b6c347 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x72b6c347 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x72b6c347 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x72b6c347 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/tr.pak
+Error: 
+trying version V11 failed: got 208, which is not a boolean
+trying version V10 failed: got 208, which is not a boolean
+trying version V9 failed: got 46, which is not a boolean
+trying version V8B failed: got 208, which is not a boolean
+trying version V8A failed: got 187, which is not a boolean
+trying version V7 failed: got 184, which is not a boolean
+trying version V6 failed: got 184, which is not a boolean
+trying version V5 failed: got 184, which is not a boolean
+trying version V4 failed: got 184, which is not a boolean
+trying version V3 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xbfd081d1 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/uk.pak
+Error: 
+trying version V11 failed: got 104, which is not a boolean
+trying version V10 failed: got 104, which is not a boolean
+trying version V9 failed: got 78, which is not a boolean
+trying version V8B failed: got 104, which is not a boolean
+trying version V8A failed: got 109, which is not a boolean
+trying version V7 failed: got 32, which is not a boolean
+trying version V6 failed: got 32, which is not a boolean
+trying version V5 failed: got 32, which is not a boolean
+trying version V4 failed: got 32, which is not a boolean
+trying version V3 failed: found magic of 0x6eacc368 instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0x6eacc368 instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0x6eacc368 instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0x6eacc368 instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/vi.pak
+Error: 
+trying version V11 failed: got 129, which is not a boolean
+trying version V10 failed: got 129, which is not a boolean
+trying version V9 failed: got 166, which is not a boolean
+trying version V8B failed: got 129, which is not a boolean
+trying version V8A failed: got 32, which is not a boolean
+trying version V7 failed: got 139, which is not a boolean
+trying version V6 failed: got 139, which is not a boolean
+trying version V5 failed: got 139, which is not a boolean
+trying version V4 failed: got 139, which is not a boolean
+trying version V3 failed: found magic of 0xbe98e69f instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xbe98e69f instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xbe98e69f instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xbe98e69f instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/zh-CN.pak
+Error: 
+trying version V11 failed: got 175, which is not a boolean
+trying version V10 failed: got 175, which is not a boolean
+trying version V9 failed: got 183, which is not a boolean
+trying version V8B failed: got 175, which is not a boolean
+trying version V8A failed: got 188, which is not a boolean
+trying version V7 failed: got 153, which is not a boolean
+trying version V6 failed: got 153, which is not a boolean
+trying version V5 failed: got 153, which is not a boolean
+trying version V4 failed: got 153, which is not a boolean
+trying version V3 failed: found magic of 0xac93e69b instead of 0x5a6f12e1
+trying version V2 failed: found magic of 0xac93e69b instead of 0x5a6f12e1
+trying version V1 failed: found magic of 0xac93e69b instead of 0x5a6f12e1
+trying version V0 failed: found magic of 0xac93e69b instead of 0x5a6f12e1
+version unsupported or is encrypted (possibly missing --aes-key?)
+FAIL /c/Program Files (x86)/Steam/steamapps/common/Islands of Nyne Battle Royale/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/zh-TW.pak

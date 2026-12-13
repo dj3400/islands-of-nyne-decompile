@@ -1,0 +1,10 @@
+[package]
+name = "uadump"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+unreal_asset = { path = "../vendor/unreal_asset" }
+
+[profile.release]
+debug = false
