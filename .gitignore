@@ -7,6 +7,7 @@ extracted_bulk/
 decompiled/
 decompiled_header/
 native/decompiled/
+native/decompiled_all/
 native/IONBranch.exe
 native/ghidra_project/
 
@@ -15,6 +16,7 @@ tools/uadump/target/
 tools/vendor/unreal_asset/target/
 test_fmt/
 test_panic/
+test_curve/
 _tmp_one/
 staging_full/
 release_assets/

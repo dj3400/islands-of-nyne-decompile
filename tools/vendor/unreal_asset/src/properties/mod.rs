@@ -1179,6 +1179,18 @@ impl Property {
                 duplication_index,
             )?
             .into(),
+            // Local patch: FrameNumber is listed in CUSTOM_SERIALIZATION but had
+            // no reader arm, so sequencer Times arrays desynced (UE4.20
+            // FFrameNumber is a single int32, cf. MovieSceneFloatChannel::new).
+            "FrameNumber" => IntProperty::new(
+                asset,
+                name,
+                ancestry,
+                include_header,
+                length,
+                duplication_index,
+            )?
+            .into(),
             "MovieSceneFloatValue" => MovieSceneFloatValueProperty::new(
                 asset,
                 name,

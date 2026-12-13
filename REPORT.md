@@ -93,7 +93,7 @@ The main level `Mlv_Island01.umap` (214 MB .uexp, 51,099 exports, 20,072 names)
 initially appeared hung: FName Debug prints the whole name map per property
 (quadratic). Fixed properly in the vendored crate (FName Debug prints
 indices only), after which the level dumps **with all property values** in
-~11 s (352 MB txt; 23,713 placed components with RelativeLocation values).
+~11 s (490 MB txt after un-truncation + resolving; 23,713 placed components with RelativeLocation values).
 A per-file-timeout runner (`tools/uadump_timeout.py`) was used for the Maps
 batch before that fix (364 umaps OK at 30 s, then 45/90/240 s retries).
 Final count: **13,046/13,046 packages full-dumped, 0 omitted values**
@@ -128,7 +128,7 @@ sights `BP_ACOG/BP_Holo → IONSight`. Function inventories:
 full-dumped set (`captures/datatables.txt` is empty) — tuning data lives in
 BP CDOs + native defaults/config.
 
-## 5. Native binary (`IONBranch.exe`) — Ghidra decompilation of ION code
+## 5. Native binary (`IONBranch.exe`) — Ghidra decompilation (all functions)
 
 Headless Ghidra 12.2 analysis of a copy of the exe (`native/IONBranch.exe`,
 SHA-256 verified identical to the Steam original; project in
@@ -136,25 +136,26 @@ SHA-256 verified identical to the Steam original; project in
 dot-prefixed components). Auto-analysis OOM'd twice (16 GB heap); fixed by
 disabling three analyzers in a pre-script (`tools/ghidra_scripts/`):
 `Create Address Tables` (the actual OOM stack), `Decompiler Switch Analysis`,
-and `Stack`. Results in `native/decompiled/` (37 MB):
+and `Stack`. Results in `native/decompiled/` (ION subset, 37 MB) and
+`native/decompiled_all/` (complete set, 216 MB, sharded by address prefix):
 - `_functions_all.tsv` — **all 114,136 functions** (address, name, size, signature)
-- **5,775 ION-related functions decompiled to C** (`<addr>_FUN_<addr>.c`):
-  every function referencing an ION string (2,325 seed strings: class names,
-  log/assert messages, source paths; 1,427 functions), plus 1-level callers
-  (+1,138) and callees (+3,273) of those — i.e. the `IONBranch` +
-  `IONLoadingScreen` module code and its immediate helpers. 5,774 are Ghidra
-  C output; one 87 KB mega-function (`FUN_1408ec200`, exceeds the decompiler's
-  response buffer even at 900 s) is included as a full disassembly listing
-  (13,622 instructions). The 63 manifest 'failures' are external imports
-  (WinAPI/CRT/SteamAPI, size 0 — nothing to decompile).
+- **Every one of the 114,136 functions has an output file** in
+  `decompiled_all/`: 114,131 Ghidra C decompilations (12-thread parallel run
+  `AllDecompileScript`, 60 s/function; the 7 timeouts retried at 600 s via
+  `RetryScript`, 2 more succeeded) and 5 disassembly-listing fallbacks for
+  mega-functions (135–299 KB) that exceed the decompiler's response buffer:
+  `140798f50`, `1407e20d0`, `140819ff0`, `140942b20`, `1408ec200`.
+- ION-focused subset (also in `native/decompiled/`): 5,775 functions
+  referencing ION strings (2,325 seeds) ±1 caller/callee level — i.e. the
+  `IONBranch` + `IONLoadingScreen` module code and its helpers. The 63
+  'failures' in those manifests are external imports (size 0).
 - Sample: class registration stubs such as
   `FUN_1408e0340(..., L"AIONCharacter", L"/Script/IONBranch", ...)`.
-The remaining ~110k functions are stock UE4.20 engine / PhysX / CRT /
-Steamworks code — indexed in `_functions_all.tsv` but not decompiled
-(public engine source; decompiling it would be ~8 h of compute for no
-game-specific information). Big level/async analyzers were disabled, so
-decompiled signatures are unprototyped (`undefined FUN_x(void)`); bodies,
-strings and call graphs are intact.
+So the binary is now covered completely at output level: the ~110k stock
+UE4.20 engine / PhysX / CRT / Steamworks functions are decompiled alongside
+the ION code. Big level/async analyzers were disabled, so decompiled
+signatures are unprototyped (`undefined FUN_x(void)`); bodies, strings and
+call graphs are intact.
 Static inventory in `captures/`:
 - `exe_strings_all.txt` — 101,071 unique strings (ASCII + UTF-16)
 - `exe_native_classes.txt` — **149 `ION*` native classes** (`AIONCharacter`,
@@ -189,17 +190,24 @@ Verified complete:
   pak catalogue entries extracted** to disk: `extracted_all/` (26,169:
   uasset/uexp/umap/config) + `extracted_rest/` (776: wem/bnk/png/res/fonts/
   misc) + `extracted_bulk/` (4,745 `.ubulk`, 15 GB).
-- **Native game code: 5,775 ION-related functions decompiled** (§5).
+- **Native binary: all 114,136 functions have output** — 114,131 Ghidra C
+  decompilations + 5 disassembly fallbacks (§5) — including the 5,775
+  ION-related subset.
+- **Un-truncated dumps**: the dumper's per-property cap was raised to
+  effectively unlimited and the 4,633 affected files re-dumped —
+  45,533 truncation markers → **0** (decompiled/ is now 1.7 GB), and
+  RawExport payloads (1,334 exports in 67 files) now include their full
+  bytes as hex.
 Documented exceptions (all verified present in some form):
-- (a) `WBP_MatchReport_Rank/Result`: one movie-scene curve subtree is recorded
-  as raw UnknownProperty bytes rather than decoded channel curves.
-- (b) `FUN_1408ec200` (87 KB): disassembly listing instead of C (decompiler
-  response-buffer limit).
+- (a) `WBP_MatchReport_Rank/Result`: movie-scene channel subtrees in the
+  RawExport section exports are preserved as hex rather than decoded curve
+  structs (UE4.20 float-channel framing desyncs the parser; all other
+  exports/properties/bytecode in those files decode normally).
+- (b) Five mega-functions (87–299 KB): disassembly listings instead of C
+  (decompiler response-buffer/timeout limits, retried at 600 s).
 - (c) `.ubulk` payloads are extracted raw (DXT texture mips / vertex buffers);
   they are not transcoded to PNG/GLTF — the describing headers/models are in
   the decompiled dumps. Raw audio `.wem/.bnk` are extracted as-is.
-- (d) ~110k stock-engine functions are indexed (`_functions_all.tsv`) but not
-  decompiled (§5).
 To rerun anything (resume/skip logic skips existing dumps; timeout runner for big umaps):
 
 ```bash
@@ -221,9 +229,8 @@ and `SkipAnalysisScript.java` + `IonDecompileScript.java` post-scripts
   (expressions were parsed, not executed). Native C decompilation is
   Ghidra's interpretation (unprototyped signatures, FUN_ names) — bodies and
   call/string references are verified against the binary, semantics are
-  inferred. ION-function selection (§5) may miss a few string-less virtual
-  overrides with no ION-calling callees; they remain findable via
-  `_functions_all.tsv` + the saved Ghidra project.
+  inferred. Every function in the binary now has a decompile output file
+  (§5), so no ION function can be missed by selection criteria any more.
 - **Unknown**: server/matchmaking backend behaviour (only client URLs/config
   observed); `.ubulk` pixel/vertex semantics beyond the decompiled headers.
 
@@ -243,11 +250,14 @@ decompiled/Engine/         FULL dumps: 326 packages
 decompiled_header/         header dumps: 5,077 IONBranch + 326 Engine packages
                            (superseded by decompiled/)
 native/IONBranch.exe       copy of the game exe used for Ghidra (hash-verified)
-native/decompiled/         Ghidra C output: 5,775 ION functions + _functions_all.tsv
+native/decompiled/         Ghidra subsets: 5,775 ION functions + _functions_all.tsv
                            (114,136 functions indexed) + manifests
+native/decompiled_all/     Ghidra C for ALL 114,136 functions (sharded) + manifest
 tools/uadump/              Rust full-dump tool (source + rebuilt exe)
-tools/vendor/unreal_asset/ vendored parser with FName-Debug + length-clamp patches
-tools/ghidra_scripts/      DisableAnalyzers / SkipAnalysis / IonDecompile / OneFunc
+tools/vendor/unreal_asset/ vendored parser (FName-Debug, length-clamp,
+                           FrameNumber reader, float-channel gate patches)
+tools/ghidra_scripts/      DisableAnalyzers / SkipAnalysis / IonDecompile /
+                           AllDecompile / Retry / OneFunc
 tools/header_dump.py       stdlib UE4.20 header parser (validated)
 tools/resolve_dump.py      inlines name/import/export refs in dumps
 tools/uadump_timeout.py    per-file-timeout runner for uadump (Maps batch)

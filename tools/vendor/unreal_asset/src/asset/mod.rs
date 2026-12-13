@@ -465,7 +465,14 @@ pub trait ExportReaderTrait: ArchiveReader + AssetTrait + Sized {
                 Ok(reduced)
             }
             Err(_e) => {
-                // todo: warning?
+                // Local patch: optional diagnostics for export parse failures
+                if std::env::var_os("UADUMP_UNKNOWN_LOG").is_some() {
+                    eprintln!(
+                        "EXPORT_PARSE_ERR {} {:?}",
+                        base_export.object_name.get_content(),
+                        _e
+                    );
+                }
                 self.seek(SeekFrom::Start(serial_offset))?;
                 Ok(RawExport::from_base(base_export, self)?.into())
             }

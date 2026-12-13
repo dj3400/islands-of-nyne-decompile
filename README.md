@@ -11,22 +11,25 @@ complete report and `notes.md` for the lab notebook.
 |---|---|
 | UE packages | **13,046 / 13,046** full text dumps — names, imports, exports, all properties incl. CDO defaults, and Kismet/Blueprint bytecode (263 files, 22,349 expressions) |
 | Pak contents | **31,690 / 31,690 entries** catalogued and extracted locally (raw payloads are *not* in this repo — see below) |
-| Native exe | **5,775 ION-related functions** decompiled to C with Ghidra (selection: functions referencing ION strings, ±1 caller/callee level); all 114,136 functions indexed |
+| Native exe | **All 114,136 functions** have Ghidra output — 114,131 decompiled to C + 5 disassembly fallbacks for mega-functions; the 5,775 ION-related subset (string-referencing ± callers/callees) is also packaged separately in v1.0 |
 
-Documented exceptions (see REPORT.md §7): one 87 KB native function is included
-as disassembly instead of C; one movie-scene curve subtree in two UMG widgets is
-recorded as raw bytes; `.ubulk` texture/vertex payloads are extracted raw but not
-transcoded to PNG/GLTF; stock UE4.20 engine functions are indexed but not
-decompiled.
+Documented exceptions (see REPORT.md §7): five mega-functions (87–299 KB) are
+included as disassembly listings instead of C (decompiler limits); movie-scene
+channel data in two UMG widgets' section exports is preserved as hex rather
+than decoded curve structs; `.ubulk` texture/vertex payloads are extracted raw
+but not transcoded to PNG/GLTF. Property values are un-truncated (0 truncation
+markers in the dumps).
 
 ## Release asset
 
-The release (`v1.0`) carries **`IslandsOfNyne-Decompile-v1.0.zip`** containing
-the bulk output that does not belong in git:
+Release `v1.1` carries two assets with the bulk output that does not belong
+in git (v1.0 remains available with the first ION-only native set):
 
-- `decompiled/` — the 13,046 package dumps (838 MB of text)
-- `native-decompiled/` — 5,775 Ghidra C files + function index + manifests
-- `REPORT.md`, `notes.md`
+- **`IslandsOfNyne-Decompile-v1.1.zip`** — `decompiled/` (all 13,046 package
+  dumps, un-truncated, 1.7 GB of text) + `captures/` + reports
+- **`IslandsOfNyne-Native-v1.1.zip`** — `native-decompiled-all/` (all 114,136
+  functions: Ghidra C + 5 disassembly fallbacks + manifests) +
+  `native-decompiled/` (the 5,775-function ION subset + full function index)
 
 ## Repo contents
 

@@ -47,10 +47,11 @@ impl UnknownProperty {
         // and reject implausible lengths instead of capacity-overflow panic.
         if std::env::var_os("UADUMP_UNKNOWN_LOG").is_some() {
             eprintln!(
-                "UNKNOWN_PROPERTY name={} type={} length={}",
+                "UNKNOWN_PROPERTY name={} type={} length={} ancestry={:?}",
                 name.get_content(),
                 serialized_type.get_content(),
-                length
+                length,
+                ancestry.ancestry.iter().map(|f| f.get_content()).collect::<Vec<_>>()
             );
         }
         if !(0..=64 * 1024 * 1024).contains(&length) {

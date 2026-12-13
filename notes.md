@@ -85,3 +85,24 @@ without a full dump (header dumps remain). Totals recomputed from dumps:
   all 114,136 functions. SkipAnalysisScript (enableHeadlessAnalysis(false))
   avoids 15-min re-analysis on -process reruns. FName/property dumps and
   Ghidra logs in captures/ghidra_*.log.
+
+## Follow-up: literal 100% (un-truncated + all native functions)
+- uadump trunc caps (6000/8000) raised to 1e9; deleted the 4,633 txts with
+  '[truncated' markers (captures/truncated_files_before.txt; 45,533 markers,
+  1,675 MB truncated) and batch re-dumped (SKIP logic): 0 markers remain,
+  decompiled/ 838 MB -> 1.7 GB. RawExport branch now emits full hex payload
+  (67 files / 1,334 exports re-dumped; captures/rawexport_files_before.txt).
+- Curve subtree root causes found in vendored crate: FrameNumber had no
+  reader arm despite being in CUSTOM_SERIALIZATION (added IntProperty arm;
+  UE4.20 FFrameNumber = int32), and the MovieSceneFloatChannel version gate
+  forced tagged reading for UE4.20 binary channel data (gate removed).
+  Remaining: section exports still fall back to RawExport (extrapolation
+  framing desync, byte 246) — bytes now preserved as hex in dumps.
+  Remaining unknowns are benign EaseIn/EaseOut InterfaceProperty (4-byte).
+- Native all-functions: AllDecompileScript.java (12 threads, ThreadLocal
+  DecompInterface, 60 s timeout) -> 114,129 OK / 7 timeout fails in ~12 min;
+  RetryScript.java at 600 s -> 2 more C (1404b45b0 90 s, 14101a650 51 s) and
+  5 asm fallbacks (140798f50 299 KB, 1407e20d0 229 KB, 140819ff0 137 KB,
+  140942b20 135 KB, 1408ec200 87 KB). decompiled_all/: 114,136 .c files
+  (216 MB), one per function in _functions_all.tsv. RetryScript arg bug:
+  headless splits comma args — script now takes addresses as all-but-last-2 args.

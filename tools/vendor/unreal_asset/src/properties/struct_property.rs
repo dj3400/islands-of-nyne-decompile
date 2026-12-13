@@ -169,17 +169,12 @@ impl StructProperty {
                 custom_serialization = false;
             }
             "MovieSceneFloatChannel" => {
-                if asset
-                    .get_custom_version::<FSequencerObjectVersion>()
-                    .version
-                    < FSequencerObjectVersion::SerializeFloatChannelCompletely as i32
-                    && asset
-                        .get_custom_version::<FFortniteMainBranchObjectVersion>()
-                        .version
-                        < FFortniteMainBranchObjectVersion::SerializeFloatChannelShowCurve as i32
-                {
-                    custom_serialization = false;
-                }
+                // Local patch: UE4.20 cooked assets store float channels in the
+                // binary custom format (extrapolations + Times/Values arrays),
+                // not as tagged members. The version gate above (based on the
+                // engine version supplied for unversioned packages) forced the
+                // tagged path and desynced on real 4.20 sequencer data.
+                let _ = asset.get_custom_version::<FSequencerObjectVersion>();
             }
             _ => {}
         }

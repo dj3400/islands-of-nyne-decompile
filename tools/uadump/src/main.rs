@@ -85,7 +85,7 @@ fn dump_bytecode(
             n = exprs.len();
             out.push_str(&format!("  script_bytecode_expressions={}\n", n));
             for (i, e) in exprs.iter().enumerate() {
-                out.push_str(&format!("    [{}] {}\n", i, trunc(dbg(e), 6000)));
+                out.push_str(&format!("    [{}] {}\n", i, trunc(dbg(e), 1_000_000_000)));
             }
         }
         None => {
@@ -203,7 +203,7 @@ fn dump_package(path: &Path, rel: &Path) -> (String, String) {
                             if cheap {
                                 out.push_str("    (loaded property omitted: large package)\n");
                             } else {
-                                out.push_str(&format!("    {}\n", trunc(dbg(p), 6000)));
+                                out.push_str(&format!("    {}\n", trunc(dbg(p), 1_000_000_000)));
                             }
                         }
                         total_bc += dump_bytecode(
@@ -229,7 +229,7 @@ fn dump_package(path: &Path, rel: &Path) -> (String, String) {
                             if cheap {
                                 out.push_str("    (loaded property omitted: large package)\n");
                             } else {
-                                out.push_str(&format!("    {}\n", trunc(dbg(p), 6000)));
+                                out.push_str(&format!("    {}\n", trunc(dbg(p), 1_000_000_000)));
                             }
                         }
                         total_bc += dump_bytecode(
@@ -247,17 +247,23 @@ fn dump_package(path: &Path, rel: &Path) -> (String, String) {
                                 out.push_str(&format!(
                                     "    {} = {}\n",
                                     p.get_name().get_content(),
-                                    trunc(dbg(p), 8000)
+                                    trunc(dbg(p), 1_000_000_000)
                                 ));
                             }
                         }
                     }
                     Export::EnumExport(_) => {
-                        out.push_str(&format!("  {}\n", trunc(dbg(e), 8000)));
+                        out.push_str(&format!("  {}\n", trunc(dbg(e), 1_000_000_000)));
                     }
                     Export::RawExport(_) => {
                         if let Export::RawExport(r) = e {
                             out.push_str(&format!("  raw_data_len={}\n", r.data.len()));
+                            out.push_str("  raw_data_hex_begin\n");
+                            for chunk in r.data.chunks(64) {
+                                let hex: String = chunk.iter().map(|b| format!("{:02x}", b)).collect();
+                                out.push_str(&format!("    {}\n", hex));
+                            }
+                            out.push_str("  raw_data_hex_end\n");
                         }
                     }
                     _ => {}
@@ -272,7 +278,7 @@ fn dump_package(path: &Path, rel: &Path) -> (String, String) {
                                 out.push_str(&format!(
                                     "    {} = {}\n",
                                     p.get_name().get_content(),
-                                    trunc(dbg(p), 8000)
+                                    trunc(dbg(p), 1_000_000_000)
                                 ));
                             }
                         }
