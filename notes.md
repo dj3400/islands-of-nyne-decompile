@@ -147,3 +147,40 @@ PE/strings: `tools/pe_strings.py` -> `captures/pe_summary_v12.tsv` +
 Policy unchanged: raw paks/assets/exes/DLLs/.ubulk payloads stay local
 (gitignored); GitHub gets dumps, C, inventories, hashes, tools, reports.
 Published as release **v1.2** (`tools/build_release_v12.py`).
+
+## v0.1 revival spike (2026-12-18): offline client runs
+
+Started Path A (keep stock UE4.20 client + Rust around it). Ran the installed
+client directly (`IONBranch\Binaries\Win64\IONBranch.exe`, no Steam process,
+no backend, no network connections):
+- Boots to the 1.9.3 "Twilight" main menu offline. Clicking TRAINING (WBP_MainMenu
+  calls `IONStatics::OpenShootingRange`) enters ShootingRange locally with a
+  `TEST SERVER - 0ms - ... ticks/s - 0 moves/s` HUD; targets and player input
+  work. PLAY MATCH needs the dead matchmaking backend.
+- Passing a map path on the command line is ignored, but overriding
+  `GameDefaultMap` in `%LOCALAPPDATA%\IONBranch\Saved\Config\WindowsClient\
+  Engine.ini` loads `Mlv_Island01` directly (~2.1 GB RAM), default Battle
+  Royale game mode, local TEST SERVER HUD, controls work, Esc opens pause menu.
+  Full BR match loop / bots / LAN not yet verified.
+- The client rewrites `Engine.ini` on startup (strips comments, normalizes
+  keys; a duplicated section after switching modes produced merged keys), so
+  the launcher removes managed keys (`GameDefaultMap`, `EditorStartupMap`,
+  `ServerDefaultMap`) and empty GameMapsSettings sections rather than relying
+  on comment markers.
+- Added `revival/` Rust workspace (std-only, offline build, 11 tests):
+  - `ion-launcher`: install discovery (ION_INSTALL_DIR / Steam
+    libraryfolders.vdf), reversible `Engine.ini` override for island / training
+    / menu, `restore`, `info`, dry-run, windowed/res passthrough. Verified
+    Island01 and Training direct launches against the real install and clean
+    restore.
+  - `ion-backend`: loopback HTTP stub with `/health`, `/`, request logging and
+    404 fallback, ready for redirecting dead hosts. Service hosts from strings:
+    `https://matchmaking.islandsofnyne.com`,
+    `http://master.islandsofnyne.com.s3.amazonaws.com/`,
+    `http://skins.islandsofnyne.com.s3.amazonaws.com/steam_icons/`.
+  - Docs/screenshots in `revival/docs/` and `revival/README.md`.
+- Native leads for next step: 13 IONMatchmaking functions in
+  `native/decompiled_all/14/` (e.g. `1404f64e0` IONMatchmaking::
+  ConnectPlayerSocket, `14050a880` InitializePlayer, `1404b45b0` skins URL,
+  `141da0300` master URL). `matchmaking.islandsofnyne.com` has no direct C
+  literal in current Ghidra output (needs string xref).

@@ -17,6 +17,7 @@ native/ghidra_project/
 # Build artifacts / scratch
 tools/uadump/target/
 tools/vendor/unreal_asset/target/
+revival/target/
 test_fmt/
 test_panic/
 test_curve/

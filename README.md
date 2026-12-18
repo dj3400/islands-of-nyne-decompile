@@ -38,9 +38,20 @@ in git (v1.1/v1.0 remain available):
   `native-decompiled/` (the 5,775-function ION subset + full function index) +
   `native-decompiled-cef/` (UnrealCEFSubProcess.exe: 10,590 functions)
 
+## Offline revival (in progress)
+
+[`revival/`](revival/README.md) contains a Rust launcher (`ion-launcher`) and
+local backend stub (`ion-backend`) for Path A offline play. Verified against
+the stock 1.9.3 client: it boots to the main menu without Steam/backend, the
+TRAINING button enters ShootingRange locally, and Island01 loads directly with
+the Battle Royale game mode via a reversible per-user `Engine.ini` override.
+No game files are modified or redistributed.
+
 ## Repo contents
 
 - `REPORT.md` / `notes.md` — report and lab notebook
+- `revival/` — Rust workspace for offline launcher / backend stub (see
+  [`revival/README.md`](revival/README.md))
 - `captures/` — pak catalogues (all 60 paks), exe string/class inventories,
   BP hierarchy/function lists, run logs
 - `tools/` — the tooling used: Rust UE4 package dumper (`uadump`, on a vendored

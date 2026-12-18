@@ -1,0 +1,12 @@
+[package]
+name = "ion-backend"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "ion_backend"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ion-backend"
+path = "src/main.rs"

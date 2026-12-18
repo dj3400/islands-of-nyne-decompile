@@ -1,0 +1,12 @@
+[package]
+name = "ion-launcher"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "ion_launcher"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ion-launcher"
+path = "src/main.rs"
