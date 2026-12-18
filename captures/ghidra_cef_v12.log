@@ -1,0 +1,311 @@
+INFO  Using log config file: jar:file:/C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1605 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Loaded 47 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3416 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-c-program-files-x86-901521fd\tools\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: C:\Users\dj340\AppData\Local\Temp\cef_ghidra\CEFProj (HeadlessAnalyzer)  
+INFO  Creating project: C:\Users\dj340\AppData\Local\Temp\cef_ghidra\CEFProj (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: C:\Users\dj340\AppData\Local\Temp\cef_ghidra\CEFProj (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-c-program-files-x86-901521fd/native/UnrealCEFSubProcess.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., C:\WINDOWS\SysWOW64, C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\jdk-25.0.5.1+2\bin, C:\WINDOWS\Sun\Java\bin, C:\WINDOWS\system32, C:\WINDOWS, C:\Users\dj340\.deepai-code\userdata\deepai\pi\deepai\bin, C:\Users\dj340\AppData\Local\Programs\deepai-code-desktop\resources\git\cmd, C:\Users\dj340\AppData\Local\Programs\deepai-code-desktop\resources\git\usr\bin, C:\WINDOWS\System32\Wbem, C:\WINDOWS\System32\WindowsPowerShell\v1.0, C:\WINDOWS\System32\OpenSSH, C:\Program Files\WSL, C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, C:\Program Files\GitHub CLI, C:\Program Files\nodejs, C:\Program Files\Git\cmd, C:\Users\dj340\.cargo\bin, C:\Users\dj340\AppData\Local\Programs\Python\Python312\Scripts, C:\Users\dj340\AppData\Local\Programs\Python\Python312, C:\Users\dj340\AppData\Local\Programs\Python\Launcher, C:\Users\dj340\AppData\Local\Microsoft\WindowsApps, C:\Users\dj340\.lmstudio\bin, C:\Users\dj340\AppData\Local\Microsoft\WinGet\Packages\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\dj340\.dotnet\tools, C:\Users\dj340\AppData\Local\Programs\Ollama, C:\Users\dj340\AppData\Roaming\npm, C:\Users\dj340\.deepai-code\scratch\2026-12-17-my-pc-keeps-crashing-same-1dd0e528\fix-tools\smartmontools\app\bin, C:\Users\dj340\AppData\Local\Programs\nodejs, C:\Users\dj340\AppData\Local\Volta\bin, C:\Users\dj340\AppData\Local\pnpm, C:\Users\dj340\.local\bin, C:\Users\dj340\.bun\bin, C:\Users\dj340\scoop\shims] (ProgramLoader)  
+INFO  TLS callbacks at 140259ff0 (TLSDirectory)  
+INFO  TLS callbacks at 1801bd870 (TLSDirectory)  
+WARN  Skipping DataDirectory 'IMAGE_DIRECTORY_ENTRY_SECURITY'. RVA outside of image (RVA: 0x2b000, Size: 0x2c40). Could be a file-only data directory. (SecurityDataDirectory)  
+INFO  TLS callbacks at 1800e48a8 (TLSDirectory)  
+INFO  TLS callbacks at 18065f638 (TLSDirectory)  
+WARN  Invalid or missing function at 18074c58c (ExportDataDirectory)  
+WARN  Invalid or missing function at 1800d6b8c (ExportDataDirectory)  
+INFO  Additional info:
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-c-program-files-x86-901521fd/native/UnrealCEFSubProcess.exe?MD5=7ace09c4e1a3abe6cdd4a4fc65aef81b...
+------------------------------------------------
+
+Searching 29 paths for library ADVAPI32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/advapi32.dll
+Loading file:///C:/Windows/System32/advapi32.dll?MD5=2e1e355da14015556da1d51254647d82...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\advapi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library API-MS-WIN-CRT-CONVERT-L1-1-0.DLL...
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/api-ms-win-crt-convert-l1-1-0.dll?MD5=3560176d0cdbe2f5d33f543348e0a027...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-convert-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library API-MS-WIN-CRT-ENVIRONMENT-L1-1-0.DLL...
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/api-ms-win-crt-environment-l1-1-0.dll?MD5=e93c7f013493b12ad40229b19db02ce6...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-environment-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library API-MS-WIN-CRT-HEAP-L1-1-0.DLL...
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/api-ms-win-crt-heap-l1-1-0.dll?MD5=527bbbfded529ea77ee798d94ce0f243...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-heap-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library API-MS-WIN-CRT-LOCALE-L1-1-0.DLL...
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/api-ms-win-crt-locale-l1-1-0.dll?MD5=09796dab12cbbd920f632aeb89820193...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-locale-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library API-MS-WIN-CRT-MATH-L1-1-0.DLL...
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/api-ms-win-crt-math-l1-1-0.dll?MD5=aa9624cb27cc50a3fbbd3b223a617b1c...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-math-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL...
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/api-ms-win-crt-runtime-l1-1-0.dll?MD5=bbaa58e9e1abdf7d8c4c69652d29d789...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-runtime-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library API-MS-WIN-CRT-STDIO-L1-1-0.DLL...
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/api-ms-win-crt-stdio-l1-1-0.dll?MD5=ef37235fc43157a4c93241d5e49e304b...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-stdio-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library API-MS-WIN-CRT-STRING-L1-1-0.DLL...
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/api-ms-win-crt-string-l1-1-0.dll?MD5=639b1fb35cb61ba633eb1791b750631f...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-string-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library API-MS-WIN-CRT-TIME-L1-1-0.DLL...
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/api-ms-win-crt-time-l1-1-0.dll?MD5=fccce207a34c947f01d3f23a7dd09569...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-time-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library API-MS-WIN-CRT-UTILITY-L1-1-0.DLL...
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/api-ms-win-crt-utility-l1-1-0.dll?MD5=708a5bc205384633a7b6674eecc7f0f0...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-utility-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library DBGHELP.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/dbghelp.dll
+Loading file:///C:/Windows/System32/dbghelp.dll?MD5=06065ea4db44a6aa67bd7dd6337901e5...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\dbghelp.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library GDI32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/gdi32.dll
+Loading file:///C:/Windows/System32/gdi32.dll?MD5=15928ba7f26cf88a9ce75d713a45ce24...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\gdi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library KERNEL32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/kernel32.dll
+Loading file:///C:/Windows/System32/kernel32.dll?MD5=f736df2b3020ba72a5ee42044ee1b6e2...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\kernel32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library LIBCEF.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 29 paths for library MSVCP140.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/msvcp140.dll
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/msvcp140.dll?MD5=72f3d84384e888bf0d38852eb863026b...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\msvcp140.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library OLE32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/ole32.dll
+Loading file:///C:/Windows/System32/ole32.dll?MD5=af26f38357b89cbe05511f2f6f3e6a34...
+[ole32.dll]: failed to create WEVTResource at 180183740: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\ole32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library SHELL32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/shell32.dll
+Loading file:///C:/Windows/System32/shell32.dll?MD5=fbb4566416b541f4b5af24a8b7112512...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\shell32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library USER32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/user32.dll
+Loading file:///C:/Windows/System32/user32.dll?MD5=567f6f29f532852f4c48d7104528eb11...
+[user32.dll]: failed to create WEVTResource at 1800f7a70: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\user32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 29 paths for library VCRUNTIME140.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/vcruntime140.dll
+Loading file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-g-program-files-x86-6efe1c6b/work/tools/jdk-25.0.5.1+2/bin/vcruntime140.dll?MD5=caf9edded91c1f6c0022b278c16679aa...
+Using existing exports file: C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vcruntime140.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\dbghelp.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\kernel32.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\user32.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\gdi32.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\advapi32.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\shell32.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\ole32.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\msvcp140.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vcruntime140.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-runtime-l1-1-0.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-utility-l1-1-0.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-string-l1-1-0.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-stdio-l1-1-0.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-heap-l1-1-0.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-convert-l1-1-0.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-math-l1-1-0.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-environment-l1-1-0.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-time-l1-1-0.exports
+Applying C:\Users\dj340\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-locale-l1-1-0.exports
+Linking the External Programs of 'UnrealCEFSubProcess.exe' to imported libraries...
+  [DBGHELP.DLL] -> not found in project
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [OLE32.DLL] -> not found in project
+  [MSVCP140.DLL] -> not found in project
+  [VCRUNTIME140.DLL] -> not found in project
+  [API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-UTILITY-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-STRING-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-STDIO-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-HEAP-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-CONVERT-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-MATH-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-ENVIRONMENT-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-TIME-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-LOCALE-L1-1-0.DLL] -> not found in project
+  [LIBCEF.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-c-program-files-x86-901521fd/native/UnrealCEFSubProcess.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-g-program-files-x86-6efe1c6b\work\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Skipping PDB processing: failed to locate PDB file in configured locations (PdbUniversalAnalyzer)  
+INFO  Use a script to set the PDB file location. I.e.,
+    PdbAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb")); or
+    PdbUniversalAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb"));
+Or set the symbol server search configuration using:    PdbPlugin.saveSymbolServerServiceConfig(...);
+ This must be done using a pre-script (prior to analysis). (PdbUniversalAnalyzer)  
+INFO  Packed database cache: C:\Users\dj340\AppData\Local\ghidra\packed-db-cache (PackedDatabaseCache)  
+INFO  hit non-returning function, restarting decompiler switch analyzer later (DecompilerSwitchAnalyzer)  
+INFO  Applied data type archive: windows_vs12_64 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_64 (ApplyDataArchiveAnalyzer)  
+ERROR Could not create Data at address 140249b00 (DemangledVariable)  
+ERROR Could not create Data at address 14024e350 (DemangledVariable)  
+ERROR Could not create Data at address 14024e690 (DemangledVariable)  
+ERROR Could not create Data at address 1402504b0 (DemangledVariable)  
+ERROR Could not create Data at address 140252810 (DemangledVariable)  
+ERROR Could not create Data at address 140252810 (DemangledVariable)  
+INFO  Applied data type archive: windows_vs12_64 (ApplyDataArchiveAnalyzer)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.953 secs
+    Apply Data Archives                        0.350 secs
+    Call Convention ID                         0.098 secs
+    Call-Fixup Installer                       0.202 secs
+    Create Address Tables                      0.671 secs
+    Create Address Tables - One Time           1.465 secs
+    Create Function                            0.198 secs
+    DWARF                                      0.004 secs
+    Data Reference                             1.471 secs
+    Decompiler Switch Analysis                 7.673 secs
+    Decompiler Switch Analysis - One Time      9.129 secs
+    Demangler Microsoft                        0.296 secs
+    Disassemble                                0.012 secs
+    Disassemble Entry Points                  14.297 secs
+    Embedded Media                             0.040 secs
+    External Entry References                  0.000 secs
+    Function ID                               20.636 secs
+    Function Start Search                      0.189 secs
+    Non-Returning Functions - Discovered       2.031 secs
+    Non-Returning Functions - Known            0.052 secs
+    PDB Universal                              0.020 secs
+    Reference                                  1.434 secs
+    Scalar Operand References                  5.853 secs
+    Shared Return Calls                        1.066 secs
+    Source Language Support                    0.031 secs
+    Stack                                     22.628 secs
+    Subroutine References                      0.745 secs
+    Subroutine References - One Time           0.035 secs
+    Variadic Function Signature Override       1.465 secs
+    Windows x86 PE Exception Handling          4.162 secs
+    Windows x86 PE RTTI Analyzer               8.768 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.016 secs
+    WindowsResourceReference                   0.905 secs
+    x86 Constant Reference Analyzer           12.683 secs
+-----------------------------------------------------
+     Total Time   119 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-c-program-files-x86-901521fd/native/UnrealCEFSubProcess.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: AllDecompileScript 'C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-c-program-files-x86-901521fd\native\decompiled_cef' '8' '120'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\dj340\.deepai-code\scratch\2026-12-12-decompile-c-program-files-x86-901521fd\tools\ghidra_scripts\AllDecompileScript.java (HeadlessAnalyzer)  
+INFO  AllDecompileScript.java> ALLDECOMP total functions=10590 threads=8 timeout=120 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP external skipped=0 todo=10590 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP progress done=1000 ok=1000 skip=0 fail=0 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP progress done=2000 ok=2000 skip=0 fail=0 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP progress done=3000 ok=3000 skip=0 fail=0 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP progress done=4000 ok=4000 skip=0 fail=0 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP progress done=5000 ok=5000 skip=0 fail=0 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP progress done=6000 ok=6000 skip=0 fail=0 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP progress done=7000 ok=7000 skip=0 fail=0 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP progress done=8000 ok=8000 skip=0 fail=0 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP progress done=9000 ok=9000 skip=0 fail=0 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP progress done=10000 ok=10000 skip=0 fail=0 (GhidraScript)  
+INFO  AllDecompileScript.java> ALLDECOMP DONE done=10590 ok=10590 skip=0 fail=0 external=0 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-c-program-files-x86-901521fd/native/UnrealCEFSubProcess.exe (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///C:/Users/dj340/.deepai-code/scratch/2026-12-12-decompile-c-program-files-x86-901521fd/native/UnrealCEFSubProcess.exe (HeadlessAnalyzer)  
+INFO  /UnrealCEFSubProcess.exe: file created (dj340) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /UnrealCEFSubProcess.exe (CEFProj:/UnrealCEFSubProcess.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

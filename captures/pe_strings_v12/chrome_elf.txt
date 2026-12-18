@@ -1,0 +1,1842 @@
+                          
+         (((((                  H
+      (                          
+      <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
+    </requestedPrivileges>
+    <requestedPrivileges>
+  </security>
+  <security>
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ ( ) / _ 
+ (%d = %3.1f%%)
+ (0x%X)
+ (flags = 0x%x)
+ A_A\_
+ A_A]A\_]
+ A_A^A\
+ A_A^A\_^
+ A_A^A]
+ A_A^A]A\^
+ A_A^A]A\_
+ A_A^A]A\_^]
+ A_A^]
+ A_A^_
+ Base Class Array'
+ Base Class Descriptor at (
+ Class Hierarchy Descriptor'
+ Complete Object Locator'
+ H3E H3E
+ Type Descriptor'
+ delete
+ delete[]
+ expected to start with 
+ new[]
+ tQD8c:u0M
+ {%3.1f%%}
+!,X< w
+!T$(H!T$ 
+!This program cannot be run in DOS mode.
+!_is_double
+"""""""
+"e?<<<<<<l?
+${client_name}
+${documents}
+${global_app_data}
+${local_app_data}
+${machine_name}
+${profile}
+${program_files}
+${roaming_app_data}
+${session_name}
+${user_name}
+${windows}
+%08x-%04hx-%04hx-%02hhx%02hhx-%02hhx%02hhx%02hhx%02hhx%02hhx%02hhx
+%08x-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x
+%GoU?*
+%hs( %ls directory conflicts with an existing file. )
+%hs( %ls directory exists )
+%s-%Iu
+%s:%d: %s
+&?PPPPPPP?
+'D8l$@
+(A^^][
+(A_A^A]A\_^][
+(A_A^A]]
+(A__^]
+(T?j?Y
+(null)
+)>6{1n
+)|B?d!
+*StO9>T
++f)>0'
++fD9"u
+, mean = %.1f
+, observed 
+--initial-client-data=
+--max-db-age=
+--max-db-size=
+--max-uploads=
+--monitor-self
+--monitor-self-annotation=ptype=
+--monitor-self-argument=
+--no-rate-limit
+--type
+--type=
+.00cfg
+.>PJ;I:qE>
+.?AU_Crt_new_delete@std@@
+.?AUctype_base@std@@
+.?AV?$_Iosb@H@std@@
+.?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ios@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@
+.?AV?$codecvt@DDU_Mbstatet@@@std@@
+.?AV?$ctype@D@std@@
+.?AV?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+.?AV?$numpunct@D@std@@
+.?AV_Facet_base@std@@
+.?AV_Generic_error_category@std@@
+.?AV_Iostream_error_category@std@@
+.?AV_Locimp@locale@std@@
+.?AV_System_error@std@@
+.?AVbad_alloc@std@@
+.?AVbad_array_new_length@std@@
+.?AVbad_cast@std@@
+.?AVbad_exception@std@@
+.?AVcodecvt_base@std@@
+.?AVerror_category@std@@
+.?AVexception@std@@
+.?AVfacet@locale@std@@
+.?AVfailure@ios_base@std@@
+.?AVios_base@std@@
+.?AVlength_error@std@@
+.?AVlogic_error@std@@
+.?AVout_of_range@std@@
+.?AVruntime_error@std@@
+.?AVsystem_error@std@@
+.?AVtype_info@@
+.CRT$XCA
+.CRT$XCC
+.CRT$XCL
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIC
+.CRT$XIZ
+.CRT$XLA
+.CRT$XLB
+.CRT$XLZ
+.CRT$XPA
+.CRT$XPX
+.CRT$XPXA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.crthunk
+.data$r
+.didat$2
+.didat$3
+.didat$4
+.didat$5
+.didat$6
+.didat$7
+.edata
+.gfids
+.gfids$y
+.i?0@I
+.idata$2
+.idata$3
+.idata$4
+.idata$5
+.idata$6
+.oldntmap
+.pdata
+.rdata
+.rdata$T
+.rdata$r
+.rdata$zzzdbg
+.rsrc$01
+.rsrc$02
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.tls$ZZZ
+.xJ>Hf
+.xdata
+.xdata$x
+/2GG>!B
+/>58d%
+/prefetch:7
+0123456789abcdefghijklmnopqrstuvwxyz
+040904b0
+0< r=<
+0><[cZUg^>
+0A^A]A\_[
+0A_A\^
+0A_A\_
+0A_A^A\
+0A_A^A\_^
+0A_A^A]
+0A_A^A]A\_
+0A_A^A]A\_^[
+0A_A^A]A\_^]
+0A_A^[
+0A_A^_
+0A_A^_^]
+0X8b?~
+0x%x,0x%x,0x%x,0x%x,0x%x,0x%I64x,0x%I64x,0x%I64x
+1#QNAN
+1#SNAN
+3.3071.1611.g4a19305
+3>N;kU
+3f9t$ u
+4CfD9>
+4FfD9>
+4VfD9.uX
+59.0.3071.15
+8-uOI;
+831859f384b111ed8d61d02ed3619e2ec5f1e8de
+89spu/H
+8A_A^A]A\_^][
+8A_A^_[
+949ba8b6a9.dll
+9>powf
+9D$ uN
+9t$P~58
+: not a directory
+::DeleteProcThreadAttributeList
+::GetUserNameW
+::InitializeCriticalSectionEx
+::InitializeProcThreadAttributeList
+::SHGetSpecialFolderPathW
+::UpdateProcThreadAttribute
+::WTSFreeMemory
+::WTSQuerySessionInformationW
+:>t6k'
+;H9>&X
+;Q8u9D;A<u3H
+</PRE>
+</trustInfo></assembly>
+<>:"/\|?*
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<htr<jtb<lt6<tt&<wt
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+=1U!St
+=9kpu(H
+=imb;D
+>ffffff
+>jtm}S
+?!5WOo
+?49HoKC
+?7zQ6$
+?8bunz8
+?@En[vP
+?Cu0f9w
+?E=$% B
+?TY,>5
+?UUUUUU
+?kxG2)
+@.crthunk@
+@.data
+@.reloc
+@80u#H
+@8l$8t
+@8qHuDE
+@8|$ uC
+@8|$Pt
+@8|$PtN
+@8|$PtP
+@8|$^t
+@@H9(t%I
+@@H90t%I
+@A_A\_
+@A_A^A\
+@A_A^A\_^
+@A_A^A\_^[]
+@A_A^A]A\_
+@A_A^_
+@HcC(H
+@SAVAWH
+@SUVAVAWH
+@SUVAVH
+@SUVWATAUAVAWH
+@SUVWATAVAWH
+@SUVWAUAWH
+@SUWATAUAWH
+@SUWAUAWH
+@SVAVH
+@SVWATAUAVAWH
+@SVWATAVAWH
+@SVWATAWH
+@SWATAUAVH
+@SWATAWH
+@SWAVAWH
+@UATAUAVAWH
+@UATAVH
+@UAUAVAWH
+@UAUAVH
+@UAVAWH
+@USATAUAWH
+@USAWH
+@USVATAVH
+@USVWATAUAVAWH
+@USVWATAUAVH
+@USVWATAVAWH
+@USVWAUAVAWH
+@USVWAVH
+@UVAUH
+@UVAVAWH
+@UVAVH
+@UVWAWH
+@VWAVH
+@WATAWH
+@WAVAWH
+@b;zO]
+A H9C ~
+A03>A|
+A81t@@8r
+A86taH
+A9y s<I
+A9y }<I
+A;y s<I
+A;y }<I
+A@H98t%H
+A@L9 t0H
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+ADVAPI32.dll
+ATAVAWH
+AUAVAWH
+A^A\^[]
+A^A]A\_]
+A^A]A\_^[]H
+A^_^[]
+A_A]A\[]
+A_A]_^][
+A_A^A\
+A_A^A\_]
+A_A^A\_^
+A_A^A\_^[
+A_A^A\_^[]
+A_A^A\_^][
+A_A^A]A\]
+A_A^A]A\_
+A_A^A]A\_^[]
+A_A^A]A\_^]
+A_A^A]_]
+A_A^A]_^[]
+A_A^_[
+A_A^_^]
+AcquireSRWLockExclusive
+AddDllToBlacklist
+AppName
+AppPolicyGetProcessTerminationMethod
+April
+AreFileApisANSI
+August
+AuthenticAMD
+B(I9A(
+BC?>6t9^
+BOOLEAN_HISTOGRAM
+BREAKPAD_DUMP_LOCATION
+C H9E ~ H
+C H9G 
+C H9G ~YH
+C I9F 
+C I9F ~ H
+C(H+C H
+C,, <Zw
+C@H90t%H
+C@L90t%H
+CA< t(<#t
+CHROME_CRASHPAD_PIPE_NAME
+CHROME_CRASHPAD_SERVER_URL
+CLSID
+CONOUT$
+CPADinfo
+CPADinfo0
+CUSTOM_HISTOGRAM
+CWD>~3
+CXHc8H
+Chromium
+Chromium HTML Document
+ChromiumHTM
+Classes
+Classes\CLSID
+Classes\DirectShow
+Classes\Interface
+Classes\Media Type
+Classes\MediaFoundation
+ClearCrashKeyValueImpl
+Clients
+CloseHandle
+CloseHandle process
+CloseHandle thread
+CloseThreadpoolTimer
+CloseThreadpoolWait
+CloseThreadpoolWork
+CompanyName
+CompanyShortName
+CompareStringEx
+Copyright (c) by P.J. Plauger, licensed by Dinkumware, Ltd. ALL RIGHTS RESERVED.
+Copyright 2016 The Chromium Authors. All rights reserved.
+CorExitProcess
+Corruption detected in shared-memory segment.
+CrashForException
+Crashpad.CrashReportPending
+Crashpad.CrashReportSize
+Crashpad.CrashUpload.AttemptSuccessful
+Crashpad.CrashUpload.Skipped
+CreateDirectory 
+CreateDirectoryW
+CreateEventExW
+CreateEventW
+CreateFile
+CreateFile 
+CreateFileW
+CreateNamedPipeW
+CreateProcess
+CreateProcessW
+CreateRemoteThread
+CreateSemaphoreExW
+CreateSemaphoreW
+CreateSymbolicLinkW
+CreateThread
+CreateThreadpoolTimer
+CreateThreadpoolWait
+CreateThreadpoolWork
+D W?{W
+D$ =E3
+D$ sdPCH
+D$0H9A
+D$0H9J
+D$0H;C
+D$0HcH
+D$<vT2
+D$@H9J
+D$@H;C
+D$@L!|$8L!|$0
+D$@L;D$Hu
+D$DDtQH
+D$H@8xXt
+D$LvT2
+D$PL;D$Xu
+D$XD8p
+D$XD90}
+D$`HcX H
+D(8Ht}
+D8&t4H
+D82u&H
+D88Htm
+D8Y:uEH
+D8a:uDH
+D8d$8t
+D8d$Ht
+D8d$Xt
+D8d$ht
+D8l$@t
+D8t$8t
+D8t$Ht
+D8|$Pt
+D98Ht;H
+December
+DecodePointer
+DeleteCriticalSection
+DeleteFile 
+DeleteFileW
+DirectShow
+DumpProcessWithoutCrash
+E H9G ~
+E(L9s@t
+E:\dev\CEF3_3071\d_x64\chromium\src\out\Release_GN_x64\chrome_elf.dll.pdb
+EncodePointer
+EnterCriticalSection
+EnumSystemLocalesEx
+EnumSystemLocalesW
+Error (0x%X) while retrieving error. (0x%X)
+ExitProcess
+ExternalHandler
+F H9C ~
+F H9C ~DH
+F H9E ~ H
+F0H+F(H
+F>qUxv
+Failed to create directory %ls, last error is %d
+Failed to create one of the parent directories
+February
+FileDescription
+FileVersion
+FindClose
+FindFirstFileExA
+FindNextFileA
+FlsAlloc
+FlsFree
+FlsGetValue
+FlsSetValue
+FlushFileBuffers
+FlushProcessWriteBuffers
+FormatMessageA
+FreeEnvironmentStringsW
+FreeLibrary
+FreeLibraryWhenCallbackReturns
+Friday
+G H9C ~
+G H9F ~
+G I9F ~ H
+G0I+G H
+GetACP
+GetBlacklistIndex
+GetCPInfo
+GetCommandLineA
+GetCommandLineW
+GetComputerNameExW
+GetConsoleCP
+GetConsoleMode
+GetCrashKeyCountImpl
+GetCrashKeyImpl
+GetCrashReportsImpl
+GetCurrentDirectoryW
+GetCurrentPackageId
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentProcessorNumber
+GetCurrentThreadId
+GetDateFormatEx
+GetDriveTypeW
+GetEnvironmentStringsW
+GetEnvironmentVariableW
+GetFileAttributes 
+GetFileAttributesW
+GetFileInformationByHandleEx
+GetFileSizeEx
+GetFileType
+GetFullPathNameW
+GetHandleVerifier
+GetInstallDetailsPayload
+GetLastError
+GetLocalTime
+GetLocaleInfoEx
+GetLocaleInfoW
+GetModuleFileNameA
+GetModuleFileNameW
+GetModuleHandleExW
+GetModuleHandleW
+GetNativeSystemInfo
+GetOEMCP
+GetProcAddress
+GetProcessId
+GetStartupInfoW
+GetStdHandle
+GetStringTypeW
+GetSystemInfo
+GetSystemTimeAsFileTime
+GetSystemTimePreciseAsFileTime
+GetTempPathW
+GetTickCount
+GetTickCount64
+GetTimeFormatEx
+GetUserDataDirectoryThunk
+GetUserDefaultLCID
+GetUserDefaultLocaleName
+GetVersion
+H SVWH
+H!T$0D
+H!t$0E3
+H!t$@3
+H!|$XH
+H+L$(H+
+H92u0A
+H98t%H
+H9:u0A
+H9B s&f
+H9D$Ps
+H9J ~#Ik
+H9L$Ht?H
+H9|$Xu
+H;G ~"H
+H;\$8u
+H;xXu9
+H;|80u
+HA]A\^[
+HA_A\_[
+HA_A]A\_][
+HA_A]A\_^[
+HA_^][
+HH:mm:ss
+HISTOGRAM
+H[><y5
+HeapAlloc
+HeapCreate
+HeapDestroy
+HeapFree
+HeapReAlloc
+HeapSize
+Histogram.InconsistentCountHigh
+Histogram.InconsistentCountLow
+Histogram: %s recorded %d samples
+I I91u
+I9G8tdI+G8I
+I9y s<I
+I9}(t9H
+I;y s<I
+IND)ind)
+Il?333333c?
+InitOnceExecuteOnce
+InitializeConditionVariable
+InitializeCriticalSection
+InitializeCriticalSectionAndSpinCount
+InitializeCriticalSectionEx
+InitializeProcThreadAttributeList
+InitializeProcThreadAttributeList (size)
+InitializeProcThreadAttributeList (size) succeeded, expected failure
+InitializeSListHead
+InitializeSRWLock
+InjectDumpForHangDebugging
+InjectDumpForHungInput
+InjectDumpForHungInputNoCrashKeys
+InjectDumpProcessWithoutCrash
+Interface
+InterlockedFlushSList
+InternalName
+Invalid file handle
+IsBlacklistInitialized
+IsDebuggerPresent
+IsProcessorFeaturePresent
+IsSandboxedProcess
+IsValidCodePage
+IsValidLocale
+IsValidLocaleName
+IsWow64Process
+J;D10t
+January
+K&>.yC
+KERNEL32.DLL
+KERNEL32.dll
+K~Je#>!
+L!t$@H
+L!|$(I+
+L!|$(L!
+L!|$0M
+L$ SUVWH
+L$ SVATAUH
+L$ VWAVH
+L$&@8t$&t0@8q
+L$0H;K
+L$@;L$T
+L$P+L$8
+L$P+L$H
+L90u H
+L98u&H
+L9L$(L
+L9`8tA
+L9t$@t
+L;8u7A
+L;l$xs
+L?UUUUUUU?
+LCIDToLocaleName
+LCMapStringEx
+LCMapStringW
+LC_ALL
+LC_COLLATE
+LC_CTYPE
+LC_MONETARY
+LC_NUMERIC
+LC_TIME
+LINEAR_HISTOGRAM
+LOCALAPPDATA
+LOG_FATAL
+LastChange
+LcA<E3
+LeaveCriticalSection
+LegalCopyright
+LoadLibraryExA
+LoadLibraryExW
+LoadLibraryW
+LocaleNameToLCID
+LockFileEx
+M9Ohu"I
+MM/dd/yy
+March
+MaxDatabaseAgeInDays
+MaxDatabaseSizeInMb
+MaxUploadsPerDay
+Media Type
+MediaFoundation
+Microsoft\COM3
+Microsoft\CTF\SystemShared
+Microsoft\CTF\TIP
+Microsoft\Cryptography\Calais\Current
+Microsoft\Cryptography\Calais\Readers
+Microsoft\Cryptography\Services
+Microsoft\DFS
+Microsoft\Driver Signing
+Microsoft\EnterpriseCertificates
+Microsoft\EventSystem
+Microsoft\MSMQ
+Microsoft\Non-Driver Signing
+Microsoft\Notepad\DefaultFonts
+Microsoft\OLE
+Microsoft\RAS
+Microsoft\RPC
+Microsoft\SOFTWARE\Microsoft\Shared Tools\MSInfo
+Microsoft\SystemCertificates
+Microsoft\TermServLicensing
+Microsoft\Transaction Server
+Microsoft\Windows NT\CurrentVersion\Console
+Microsoft\Windows NT\CurrentVersion\FontDpi
+Microsoft\Windows NT\CurrentVersion\FontLink
+Microsoft\Windows NT\CurrentVersion\FontMapper
+Microsoft\Windows NT\CurrentVersion\FontSubstitutes
+Microsoft\Windows NT\CurrentVersion\Fonts
+Microsoft\Windows NT\CurrentVersion\Gre_Initialize
+Microsoft\Windows NT\CurrentVersion\Image File Execution Options
+Microsoft\Windows NT\CurrentVersion\LanguagePack
+Microsoft\Windows NT\CurrentVersion\NetworkCards
+Microsoft\Windows NT\CurrentVersion\Perflib
+Microsoft\Windows NT\CurrentVersion\Ports
+Microsoft\Windows NT\CurrentVersion\Print
+Microsoft\Windows NT\CurrentVersion\ProfileList
+Microsoft\Windows NT\CurrentVersion\Time Zones
+Microsoft\Windows\CurrentVersion\App Paths
+Microsoft\Windows\CurrentVersion\Control Panel\Cursors\Schemes
+Microsoft\Windows\CurrentVersion\Explorer\AutoplayHandlers
+Microsoft\Windows\CurrentVersion\Explorer\DriveIcons
+Microsoft\Windows\CurrentVersion\Explorer\KindMap
+Microsoft\Windows\CurrentVersion\Group Policy
+Microsoft\Windows\CurrentVersion\Policies
+Microsoft\Windows\CurrentVersion\PreviewHandlers
+Microsoft\Windows\CurrentVersion\Setup
+Microsoft\Windows\CurrentVersion\Telephony\Locations
+Monday
+MultiByteToWideChar
+N>O=I9
+NAN(IND)
+NAN(SNAN)
+Ndebug.log
+November
+NtClose
+NtCreateKey
+NtDeleteKey
+NtMapViewOfSection
+NtOpenKeyEx
+NtQuerySection
+NtQueryValueKey
+NtQueryVirtualMemory
+NtSetValueKey
+NtUnmapViewOfSection
+October
+Official Build
+OpenProcess
+OriginalFilename
+OutputDebugStringW
+P H9D$hs
+P>q_Y~
+PA_A\_^[
+PA_A]_][
+PA_A^A\_^][
+PA_A^^][
+PA_A^_^]
+PROGRAMFILES
+PROGRAMFILES(X86)
+PROGRAMW6432
+PlatformFile.UnknownErrors.Windows
+Policies
+ProductName
+ProductShortName
+ProductVersion
+Q5rHg,>
+Qkkbal
+QueryPerformanceCounter
+QueryPerformanceFrequency
+R0@8t$@
+R@@8t$@
+REGISTRY\USER\
+RH@8t$@
+RaiseException
+RateLimitEnabled
+ReadConsoleW
+ReadExactly: expected 
+ReadFile
+ReadProcessMemory
+RecursiveDirectoryCreate
+RegisterNonABICompliantCodeRange
+RegisteredApplications
+ReleaseSRWLockExclusive
+RequestSingleCrashUploadImpl
+ResetEvent
+RtlAddFunctionTable
+RtlCaptureContext
+RtlCaptureStackBackTrace
+RtlDeleteFunctionTable
+RtlFormatCurrentUserKeyPath
+RtlFreeUnicodeString
+RtlInitUnicodeString
+RtlLookupFunctionEntry
+RtlPcToFileHeader
+RtlUnwindEx
+RtlVirtualUnwind
+S,, <Zw
+S;\$0tH
+S>$hkDh$h>[2
+SOFTWARE
+SOFTWARE\Classes
+SOFTWARE\Policies\
+SPARSE_HISTOGRAM
+SUVAWH
+SUVWATAUAVAWH
+SVWATAUAVAWH
+SVWATAUAWH
+Saturday
+September
+ServerURL
+SetConsoleCtrlHandler
+SetCrashKeyValueImpl
+SetEndOfFile
+SetEnvironmentVariableW
+SetEvent
+SetFileInformationByHandle
+SetFilePointerEx
+SetLastError
+SetMetricsClientId
+SetNamedPipeHandleState
+SetStdHandle
+SetThreadpoolTimer
+SetThreadpoolWait
+SetUnhandledExceptionFilter
+SetUploadConsentImpl
+Settings magic is not 
+Settings version is not 
+SignalChromeElf
+SignalInitializeCrashReporting
+SleepConditionVariableCS
+SleepConditionVariableSRW
+SleepEx
+Software\
+StringFileInfo
+SubmitThreadpoolWork
+SuccessfullyBlocked
+Sunday
+SystemFunction036
+T$0fff
+T$@I;H
+T$`L9D$pL
+TUUUUUU
+TerminateProcess
+The Chromium Authors
+Thursday
+TlsAlloc
+TlsFree
+TlsGetValue
+TlsSetValue
+TransactNamedPipe
+TransactNamedPipe: expected 
+Translation
+TryAcquireSRWLockExclusive
+Tuesday
+UA>N0Wl
+UATAUAVAWH
+UAVAWH
+UMA.CreatePersistentHistogram.Result
+UMA.NegativeSamples.Reason
+UNKNOWN
+USVWAVH
+UTF-16LEUNICODE
+UTF-8
+UUUUUU
+UVWATAUAVAW
+UVWATAUAVAWH
+UVWAVAWH
+UWATAUAVH
+UWATAUAWH
+UWATAVAWH
+UnhandledExceptionFilter
+Unknown exception
+UnlockFileEx
+UnregisterNonABICompliantCodeRange
+UpdateProcThreadAttribute
+User Data
+UserDataDir
+V6E>`"(5
+VATAUAVAWH
+VERBOSE
+VS_VERSION_INFO
+VWATAVAW
+VWATAVAWH
+VarFileInfo
+VerSetConditionMask
+VerifyVersionInfoW
+VirtualProtect
+VirtualProtectEx
+VirtualQuery
+W(I+W H
+WARNING
+WATAUAVAWH
+WATAWH
+WAVAWH
+WD8l$@t
+WINMM.dll
+WOW6432Node\
+WaitForSingleObject
+WaitForSingleObjectEx
+WaitForThreadpoolTimerCallbacks
+WaitNamedPipe
+WaitNamedPipeW
+WakeAllConditionVariable
+WakeConditionVariable
+Wednesday
+WideCharToMultiByte
+WriteConsoleW
+WriteFile
+WriteProcessMemory
+Y>kX>M
+Zod(^?
+[*ncd>0
+[Config]
+[CrashKeys]
+[aOni*{
+\$ AVH
+\$ UVAWH
+\$ UVWATAUAVAWH
+\$ UVWAVAWH
+\$ UVWH
+\$ UWATAVAWH
+\$ VATAWH
+\$0HcH
+\$@@8=
+\$hH9{
+\Application
+\BLBeacon
+\Crashpad
+\Registry\Machine\
+\WOW6432Node
+\\.\pipe\crashpad_%d_
+\crashpad_handler.exe
+])6M>&
+^fD9+t
+__based(
+__cdecl
+__clrcall
+__crt_strtox::floating_point_value::as_double
+__crt_strtox::floating_point_value::as_float
+__eabi
+__fastcall
+__pascal
+__ptr64
+__restrict
+__stdcall
+__thiscall
+__unaligned
+__vectorcall
+_hypot
+_is_double
+_nextafter
+_oD>Kg
+` UAVAWH
+`.oldntma
+`.rdata
+`A_A^A]A\_^]
+`A_A^_^]
+`copy constructor closure'
+`default constructor closure'
+`dynamic atexit destructor for '
+`dynamic initializer for '
+`eh vector constructor iterator'
+`eh vector copy constructor iterator'
+`eh vector destructor iterator'
+`eh vector vbase constructor iterator'
+`eh vector vbase copy constructor iterator'
+`h````
+`h`hhh
+`local static guard'
+`local static thread guard'
+`local vftable constructor closure'
+`local vftable'
+`managed vector constructor iterator'
+`managed vector copy constructor iterator'
+`managed vector destructor iterator'
+`omni callsig'
+`placement delete closure'
+`placement delete[] closure'
+`scalar deleting destructor'
+`string'
+`typeof'
+`udt returning'
+`vbase destructor'
+`vbtable'
+`vcall'
+`vector constructor iterator'
+`vector copy constructor iterator'
+`vector deleting destructor'
+`vector destructor iterator'
+`vector vbase constructor iterator'
+`vector vbase copy constructor iterator'
+`vftable'
+`virtual displacement map'
+abcdefghijklmnopqrstuvwxyz
+aci_wrong_sp_extension_id
+activedetect32.dll
+activedetect64.dll
+address family not supported
+address in use
+address not available
+advapi32
+advapi32.dll
+af-ZA
+af-za
+already connected
+america
+american
+american english
+american-english
+annotation
+api-ms-
+api-ms-win-appmodel-runtime-l1-1-2
+api-ms-win-core-datetime-l1-1-1
+api-ms-win-core-fibers-l1-1-1
+api-ms-win-core-localization-l1-2-1
+api-ms-win-core-localization-obsolete-l1-2-0
+api-ms-win-core-processthreads-l1-1-2
+api-ms-win-core-string-l1-1-0
+api-ms-win-core-synch-l1-2-0
+api-ms-win-core-sysinfo-l1-2-1
+api-ms-win-core-winrt-l1-1-0
+api-ms-win-core-xstate-l2-1-0
+api-ms-win-rtcore-ntuser-window-l1-1-0
+api-ms-win-security-systemfunctions-l1-1-0
+ar-AE
+ar-BH
+ar-DZ
+ar-EG
+ar-IQ
+ar-JO
+ar-KW
+ar-LB
+ar-LY
+ar-MA
+ar-OM
+ar-QA
+ar-SA
+ar-SY
+ar-TN
+ar-YE
+ar-ae
+ar-bh
+ar-dz
+ar-eg
+ar-iq
+ar-jo
+ar-kw
+ar-lb
+ar-ly
+ar-ma
+ar-om
+ar-qa
+ar-sa
+ar-sy
+ar-tn
+ar-ye
+argument list too long
+argument out of domain
+australian
+az-AZ-Cyrl
+az-AZ-Latn
+az-az-cyrl
+az-az-latn
+bad address
+bad allocation
+bad array new length
+bad cast
+bad exception
+bad file descriptor
+bad locale name
+bad message
+bad string table
+bad_message_reason
+be-BY
+be-by
+belgian
+bg-BG
+bg-bg
+bitguard.dll
+bn-IN
+bn-in
+bp(=>?g
+britain
+broken pipe
+browser
+browser-unpin-trace
+bs-BA-Latn
+bs-ba-latn
+bsvc.dll
+bucket_count
+bug-464926-info
+c [1>H'
+c?FA@s}
+ca-ES
+ca-es
+canadian
+channel
+china
+chinese
+chinese-hongkong
+chinese-simplified
+chinese-singapore
+chinese-traditional
+chrmxtn.dll
+chrome_elf.dll
+chrome_elf_dll
+cohort-name
+commit_frame_id
+commit_main_render_frame_id
+commit_proxy_id
+commit_view_id
+connection aborted
+connection already in progress
+connection refused
+connection reset
+cplushook.dll
+crash server did not respond, self-terminating
+crash server failed to launch, no dump captured
+crash server failed to launch, self-terminating
+crash_reporter.cfg
+crashpad-handler
+crdli.dll
+crdli64.dll
+cross device link
+cs-CZ
+cs-cz
+cy-GB
+cy-gb
+czech
+d$PfD9#u
+d$PfD9e
+d$pH;>u7I
+d$pH;>u<I
+d?000000`?
+da-DK
+da-dk
+database
+datamngr.dll
+dddd, MMMM dd, yyyy
+de-AT
+de-CH
+de-DE
+de-LI
+de-LU
+de-at
+de-ch
+de-de
+de-li
+de-lu
+destination address required
+device or resource busy
+directory not empty
+discardable-memory-allocated
+discardable-memory-free
+div-MV
+div-mv
+dpinterface32.dll
+dumped for hang debugging
+dutch-belgian
+e0A_A^A]A\]
+e0A_A^]
+e:\dev\cef3_3071\d_x64\chromium\src\base\metrics\persistent_memory_allocator.cc
+e:\dev\cef3_3071\d_x64\chromium\src\components\crash\content\app\crashpad_win.cc
+e:\dev\cef3_3071\d_x64\chromium\src\third_party\crashpad\crashpad\client\crash_report_database_win.cc
+e:\dev\cef3_3071\d_x64\chromium\src\third_party\crashpad\crashpad\client\crashpad_client_win.cc
+e:\dev\cef3_3071\d_x64\chromium\src\third_party\crashpad\crashpad\client\settings.cc
+e:\dev\cef3_3071\d_x64\chromium\src\third_party\crashpad\crashpad\util\file\file_io.cc
+e:\dev\cef3_3071\d_x64\chromium\src\third_party\crashpad\crashpad\util\file\file_io_win.cc
+e:\dev\cef3_3071\d_x64\chromium\src\third_party\crashpad\crashpad\util\win\critical_section_with_debug_info.cc
+e:\dev\cef3_3071\d_x64\chromium\src\third_party\crashpad\crashpad\util\win\registration_protocol_win.cc
+effffff
+el-GR
+el-gr
+en-AU
+en-BZ
+en-CA
+en-CB
+en-GB
+en-IE
+en-JM
+en-NZ
+en-PH
+en-TT
+en-US
+en-ZA
+en-ZW
+en-au
+en-bz
+en-ca
+en-cb
+en-gb
+en-ie
+en-jm
+en-nz
+en-ph
+en-tt
+en-us
+en-za
+en-zw
+engine1_params
+engine2_params
+engine_params
+england
+english-american
+english-aus
+english-belize
+english-can
+english-caribbean
+english-ire
+english-jamaica
+english-nz
+english-south africa
+english-trinidad y tobago
+english-uk
+english-us
+english-usa
+es-AR
+es-BO
+es-CL
+es-CO
+es-CR
+es-DO
+es-EC
+es-ES
+es-GT
+es-HN
+es-MX
+es-NI
+es-PA
+es-PE
+es-PR
+es-PY
+es-SV
+es-UY
+es-VE
+es-ar
+es-bo
+es-cl
+es-co
+es-cr
+es-do
+es-ec
+es-es
+es-gt
+es-hn
+es-mx
+es-ni
+es-pa
+es-pe
+es-pr
+es-py
+es-sv
+es-uy
+es-ve
+et-EE
+et-ee
+eu-ES
+eu-es
+executable format error
+explorerex.dll
+ext-ms-
+ext-ms-win-ntuser-dialogbox-l1-1-0
+ext-ms-win-ntuser-windowstation-l1-1-0
+f9)u H
+f9)uTH
+f9+uJH
+f9\$@u
+f9t$bu
+fA9,Au
+fA9<@u
+fA9<\u
+fA;0t)fA98t
+fA;8utI
+fB9,Nu
+fB94@u
+fB94Bu
+fB94Cu
+fB94Ou
+fB9<@u
+fB9<Bu
+fB9<Hu
+fD9 tMH
+fD9$Hu
+fD9+u.H
+fD9,Au
+fD94Bu
+fD94Fu
+fD94_u
+fD9<Au
+fD9<Ku$H
+fD9<Xu
+fD9?t&
+fD9t$b
+fE98t'
+fF9$@u
+fF9$Cu
+fF9$Ju
+fF9,Cu
+fF94@u
+fF94Bu
+fF9<qu
+fG9$Ou
+fa-IR
+fa-ir
+failed to read header
+failed to read records
+failed to rewind to read
+failed to rewind to write
+failed to truncate
+failed to write header
+failed to write records
+failed to write string table
+failed_count
+ffffff
+fffffff
+fi-FI
+fi-fi
+file exists
+file too large
+filename too long
+fo-FO
+fo-fo
+font_key_name
+fr-BE
+fr-CA
+fr-CH
+fr-FR
+fr-LU
+fr-MC
+fr-be
+fr-ca
+fr-ch
+fr-fr
+fr-lu
+fr-mc
+french-belgian
+french-canadian
+french-luxembourg
+french-swiss
+function not supported
+german-austrian
+german-lichtenstein
+german-luxembourg
+german-swiss
+gfffffffH
+gfffffffH+
+gfffffffH+K
+gfffffffI
+gfffffffI+
+gfffffffL
+gfffffffL+
+gl-ES
+gl-es
+gpu-devid
+gpu-driver
+gpu-psver
+gpu-venid
+gpu-vsver
+great britain
+gu-IN
+gu-in
+h VATAVH
+hA_A^A]A\_^[]
+he-IL
+he-il
+hi-IN
+hi-in
+hk.dll
+holland
+hong-kong
+host unreachable
+hr-BA
+hr-HR
+hr-ba
+hr-hr
+http://
+https://
+hu-HU
+hu-hu
+hung-last-event-type
+hung-outstanding-acks
+hung-outstanding-event-type
+hung-reason
+hy-AM
+hy-am
+id-ID
+id-id
+identifier removed
+illegal byte sequence
+inappropriate io control operation
+initrf_frame_id
+initrf_main_frame_id
+initrf_parent_is_in_same_site_instance
+initrf_parent_process_is_live
+initrf_parent_proxy_exists
+initrf_proxy_id
+initrf_render_view_is_live
+initrf_root_is_in_same_site_instance
+initrf_root_is_in_same_site_instance_as_parent
+initrf_root_process_is_live
+initrf_root_proxy_is_live
+initrf_view_id
+initrf_view_is_live
+input-event-filter-send-failure
+interrupted
+invalid argument
+invalid seek
+invalid string position
+invalid string table index
+io error
+ios_base::badbit set
+ios_base::eofbit set
+ios_base::failbit set
+iostream
+iostream stream error
+irish-english
+is a directory
+is-IS
+is-enterprise-managed
+is-is
+it-CH
+it-IT
+it-ch
+it-it
+italian-swiss
+j>>A?1
+ja-JP
+ja-jp
+kE>fvw
+ka-GE
+ka-ge
+kernel32
+kernel32.dll
+kk-KZ
+kk-kz
+kn-IN
+kn-in
+ko-KR
+ko-kr
+kok-IN
+kok-in
+ky-KG
+ky-kg
+l$ ATAVAWH
+l$ AVH
+l$ VWATAVAWH
+l$ VWAVH
+l$ WAVAWH
+l$(LcI
+l$0HcH
+l$8HcH
+l$hHcH
+libapi2hook.dll
+libinject.dll
+libinject2.dll
+libredir2.dll
+libsvn_tsvn32.dll
+libwinhook.dll
+list<T> too long
+lmrn.dll
+lt-LT
+lt-lt
+lv-LV
+lv-lv
+map/set<T> too long
+medium
+message size
+metadata
+metrics-dir
+metrics_client_id
+mi-NZ
+mi-nz
+minisp.dll
+minisp32.dll
+minkernel\crts\ucrt\inc\corecrt_internal_strtox.h
+mk-MK
+mk-mk
+ml-IN
+ml-in
+mn-MN
+mn-mn
+mojo-message-error
+mr-IN
+mr-in
+ms-BN
+ms-MY
+ms-bn
+ms-my
+mscoree.dll
+mt-MT
+mt-mt
+n03>Pu
+nan(ind)
+nan(snan)
+nb-NO
+nb-no
+network down
+network reset
+network unreachable
+new-zealand
+newframe_oopifs_possible
+newframe_opener_id
+newframe_parent_id
+newframe_proxy_id
+newframe_replicated_origin
+newframe_routing_id
+newframe_widget_hidden
+newframe_widget_id
+newproxy_opener_id
+newproxy_parent_id
+newproxy_proxy_id
+newproxy_view_id
+nl-BE
+nl-NL
+nl-be
+nl-nl
+nn-NO
+nn-no
+no buffer space
+no child process
+no link
+no lock available
+no message
+no message available
+no protocol option
+no space on device
+no stream resources
+no such device
+no such device or address
+no such file or directory
+no such process
+norwegian
+norwegian-bokmal
+norwegian-nynorsk
+not a directory
+not a socket
+not a stream
+not connected
+not enough memory
+not supported
+ns-ZA
+ns-za
+ntdll
+ntdll.dll
+num-experiments
+num-extensions
+num-switches
+offerswizarddll.dll
+operation canceled
+operation in progress
+operation not permitted
+operation not supported
+operation would block
+operator
+operator "" 
+origin_mismatch_origin
+origin_mismatch_redirects
+origin_mismatch_same_page
+origin_mismatch_transition
+origin_mismatch_url
+owner dead
+pA^_^[]
+pA_A^A\_]
+pA_A^A]A\_^[
+pA_A^A]A\_^]
+pA_A^_^]
+pa-IN
+pa-in
+permission denied
+pl-PL
+pl-pl
+platform
+portuguese-brazilian
+ppapi_path
+pr china
+pr-china
+product
+protocol error
+protocol not supported
+pt-BR
+pt-PT
+pt-br
+pt-pt
+puerto-rico
+q0@80u
+qS>g?h3
+quz-BO
+quz-EC
+quz-PE
+quz-bo
+quz-ec
+quz-pe
+r 9_ t
+r\H9+t
+read only file system
+record size out of range
+reports
+resource deadlock would occur
+resource unavailable try again
+restrict(
+result out of range
+ri9V vdH
+ro-RO
+ro-ro
+ru-RU
+ru-ru
+rvinit_main_frame_id
+rvinit_proxy_id
+rvinit_view_id
+s WATAUAVAWH
+s WAVAWH
+s!fD9M
+s(H!s0H!s8H!s@
+s4+sP+
+sa-IN
+sa-in
+safetynut.dll
+se-FI
+se-NO
+se-SE
+se-fi
+se-no
+se-se
+settings.dat
+shell32.dll
+shutdown-type
+sk-SK
+sk-sk
+sl-SI
+sl-si
+slovak
+sma-NO
+sma-SE
+sma-no
+sma-se
+smdmf.dll
+smj-NO
+smj-SE
+smj-no
+smj-se
+smn-FI
+smn-fi
+sms-FI
+sms-fi
+south africa
+south korea
+south-africa
+south-korea
+spanish-argentina
+spanish-bolivia
+spanish-chile
+spanish-colombia
+spanish-costa rica
+spanish-dominican republic
+spanish-ecuador
+spanish-el salvador
+spanish-guatemala
+spanish-honduras
+spanish-mexican
+spanish-modern
+spanish-nicaragua
+spanish-panama
+spanish-paraguay
+spanish-peru
+spanish-puerto rico
+spanish-uruguay
+spanish-venezuela
+spappsv32.dll
+special
+sq-AL
+sq-al
+sr-BA-Cyrl
+sr-BA-Latn
+sr-SP-Cyrl
+sr-SP-Latn
+sr-ba-cyrl
+sr-ba-latn
+sr-sp-cyrl
+sr-sp-latn
+state
+state not recoverable
+stream timeout
+string too long
+subresource_url
+sv-FI
+sv-SE
+sv-fi
+sv-se
+sw-KE
+sw-ke
+swapout_frame_id
+swapout_proxy_id
+swapout_view_id
+swdh_set_hosted_version_host_pid
+swdh_set_hosted_version_is_new_process
+swdh_set_hosted_version_restart_count
+swdh_set_hosted_version_worker_pid
+swedish-finland
+swiss
+switch-%Iu
+syr-SY
+syr-sy
+systemk.dll
+t$ AVH
+t$ AWH
+t$ UAVAWH
+t$ UWATAVAWH
+t$ UWATH
+t$ UWAUAVAWH
+t$ UWAVH
+t$ WATAUAVAWH
+t$ WATAWH
+t$ WAVAW
+t$ WAVAWH
+t$(f9t$Pu
+t$0LcI
+t$@A_A^A]A\_
+t$PfD92u
+t$PfD9u
+t$`@8u
+t$fD93u
+t$pHcH
+t$pI9/t
+t)D8l$@t
+t*HcG<
+t;f93u
+t;fD9+u
+tI@8{:t
+tK@8{:t
+tQfD9 tK
+tSf91tNH
+tVf91tQH
+ta-IN
+ta-in
+te-IN
+te-in
+teH9Khu
+text file busy
+tf@8>tZ
+th-TH
+th-th
+third-party-modules-loaded
+third-party-modules-not-loaded
+timeGetTime
+timed out
+tn-ZA
+tn-za
+too many files open
+too many files open in system
+too many links
+too many symbolic link levels
+total-discardable-memory-allocated
+tpH91uk
+tr-TR
+tr-tr
+trinidad & tobago
+tt-RU
+tt-ru
+tyfD9 tsH
+u f9=5d
+u&fD;U
+u,E8|$qt"H
+u.H9>uBA
+u1!D$0H
+u3HcH<H
+uf!T$(H!T$ 
+uk-UA
+uk-ua
+unexpected header
+united-kingdom
+united-states
+unknown
+unknown error
+unknown exception
+ur-PK
+ur-pk
+url-chunk
+user-data-dir
+user32
+uz-UZ-Cyrl
+uz-UZ-Latn
+uz-uz-cyrl
+uz-uz-latn
+uzKs@>
+v2!L.2
+v8-ignition
+value too large
+variations
+vector<T> too long
+version
+vi-VN
+vi-vn
+view-count
+virtualcamera.ax
+vntsrv.dll
+w'HcH<
+w*s0I+
+w-H+9H;A
+w>H+;H
+wAH+3H
+wFH+;H
+wajam_goblin.dll
+wajam_goblin_64.dll
+windowsapihookdll32.dll
+windowsapihookdll64.dll
+wjH+;H
+wrong protocol type
+wtsapi32.dll
+x ATAVAWH
+x AUAVAWH
+x HcT$HH
+x UATAUAVAWH
+x UAVAWH
+xA_A^^]
+xh-ZA
+xh-za
+xpxxxx
+xwpwpp
+y\PD>!
+ycwebcamerasource.ax
+yntdll.dll
+zY;>u:m
+zero-encode-details
+zh-CHS
+zh-CHT
+zh-CN
+zh-HK
+zh-MO
+zh-SG
+zh-TW
+zh-chs
+zh-cht
+zh-cn
+zh-hk
+zh-mo
+zh-sg
+zh-tw
+zu-ZA
+zu-za
+{7D2B3E1D-D096-4594-9D8F-A6667F12E0AC}
+{A2DF06F9-A21A-44A8-8A99-8B9C84F29160}
+|$ ATAVAWH
+|$ AUAVAWH
+|$ AVH
+|$ UATAUAVAWH
+|$":us
+|$@HcH
+|$XH;Y
+|b=})>
+}'f98u
+}hDAPC
+~ $s%r

@@ -1,0 +1,3301 @@
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ A]_^][
+ A^A\_
+ A^A]_^[
+ A^^]H
+ A^_^H
+ A_A]_^]
+ A_A^A\
+ A_A^A\^]
+ A_A^A\_^
+ A_A^A\_^H
+ A_A^A]A\^
+ A_A^A]A\_
+ A_A^A]A\_^]
+ A_A^]
+ A_A^^
+ A_A^_
+ A_A^_][
+ A__^H
+ C[L!Bb
+ C_L!B
+ H3E H3E
+ Precise sweep doesn't support MTD. Perform MTD with default sweep
+ Precise sweep doesn't support inflation, inflation will be overwritten to be zero
+ eMTD cannot be used in conjunction with eASSUME_NO_INITIAL_OVERLAP. eASSUME_NO_INITIAL_OVERLAP will be ignored
+ t$fA#
+!CXL!B
+!This program cannot be run in DOS mode.
+"C[L!Bb
+#CXL!BRichYL!B
+$$<$u0
+$$<$u1
+$CWL!Bb
+%CQL!B
+%s failed.
+%s has no effect. Mirror already exists.
+%s has no effect. Mirror doesn't exist.
+%s is only allowed to be called if the particle system is in device exclusive mode. Please refer to PxParticleDeviceExclusive::enable and PxParticleDeviceExclusive::isEnabled.
+%s not assigned to scene or assigned to another scene. Call will be ignored!
+%s, GPU implementation not available.
+%s: PxHeightField material indices reference more materials than provided!
+%s: PxTriangleMesh material indices reference more materials than provided!
+%s: multiple materials defined for single material geometry!
+(/iC(/iC(/iC(/iC
+(A\_^[
+(A^A\^[
+(A^A]A\^
+(A^A]A\^I
+(A^_^[
+(A_A^A\_
+(A_A^A\_^]
+(A_A^A][
+(A_A^^]
+(D$0fA
+(L$ fA
+(L9Q0t
+(L9a0t
+(d$ E3
+(d$ tKA
+(l$@fA
+(t$ fE
+(t$`v;
+(|$Pt?A
+(|$pf;
+)<$fff
+)D$ E3
+)D$ H;
+)D$0M;
+)D$0fD
+)D$@vZ
+)D$pfff
+)L$ I;
+)L$ fD
+)L$pH;
+)L$pI;
+)T$@D;u
+)T$P8O
+)T$PI;
+)T$Pt/H
+)\$ fD
+)\$0M;
+)\$@fD
+)\$PfD
+)d$@E;
+)d$pL+
+)l$ E2
+)l$0H;
+)l$@A;
+)l$@H;
+)l$@fE
+)l$pfE
+)t$ f#
+)t$0E3
+)t$0H;
+)t$@fE
+)t$PfA
+)t$pfff
+)|$0fA
+)|$0ff
+)|$@fA
+)|$pf;
++ #x#
+.?ATConstraintOrContactManager@IG@physx@@
+.?AU?$Block@E$0BAA@@Scene@Sc@physx@@
+.?AU?$Block@E$0BIA@@Scene@Sc@physx@@
+.?AU?$Block@E$0IA@@Scene@Sc@physx@@
+.?AU?$Block@PEAX$07@Scene@Sc@physx@@
+.?AU?$Block@PEAX$0BA@@Scene@Sc@physx@@
+.?AU?$Block@PEAX$0CA@@Scene@Sc@physx@@
+.?AUAABBOverlap@Bp@physx@@
+.?AUAABBTreeIndices@Sq@physx@@
+.?AUAggPair@Bp@physx@@
+.?AUArticulationLink@Dy@physx@@
+.?AUArticulationSolverDesc@Dy@physx@@
+.?AUBlock@?$PxsCCDBlockArray@UPxsCCDBody@physx@@$0IA@@physx@@
+.?AUBlock@?$PxsCCDBlockArray@UPxsCCDOverlap@physx@@$0IA@@physx@@
+.?AUBlock@?$PxsCCDBlockArray@UPxsCCDPair@physx@@$0IA@@physx@@
+.?AUBlock@?$PxsCCDBlockArray@UPxsCCDShape@physx@@$0IA@@physx@@
+.?AUBlockInfo@?$PxsCCDBlockArray@UPxsCCDBody@physx@@$0IA@@physx@@
+.?AUBlockInfo@?$PxsCCDBlockArray@UPxsCCDOverlap@physx@@$0IA@@physx@@
+.?AUBlockInfo@?$PxsCCDBlockArray@UPxsCCDPair@physx@@$0IA@@physx@@
+.?AUBlockInfo@?$PxsCCDBlockArray@UPxsCCDShape@physx@@$0IA@@physx@@
+.?AUBody2World@BodyTransformVault@Pt@physx@@
+.?AUBroadPhasePairReport@Bp@physx@@
+.?AUCache@Gu@physx@@
+.?AUClothListElement@NPhaseCore@Sc@physx@@
+.?AUCompoundContactManager@Dy@physx@@
+.?AUConstraintGroupNode@Sc@physx@@
+.?AUContact@Sc@physx@@
+.?AUCpuClothSimulationTask@SwSolver@cloth@physx@@
+.?AUEdge@IG@physx@@
+.?AUEdgeInstance@IG@physx@@
+.?AUFilterPair@Sc@physx@@
+.?AUHalfedge@HalfedgeMesh@?A0x4649217b@Vd@physx@@
+.?AUIncrementalAABBTreeNodePair@Sq@physx@@
+.?AUIsland@IG@physx@@
+.?AUMBPEntry@@
+.?AUMBP_Object@@
+.?AUMat33V@aos@shdfnd@physx@@
+.?AUMeshMirror@NpPhysicsGpu@physx@@
+.?AUNewTreeFixup@AABBPruner@Sq@physx@@
+.?AUNpDelListenerEntry@NpPhysics@physx@@
+.?AUPvdMetaDataBindingData@Vd@physx@@
+.?AUPvdOverlap@Vd@physx@@
+.?AUPvdRaycast@Vd@physx@@
+.?AUPvdSqHit@Vd@physx@@
+.?AUPvdSweep@Vd@physx@@
+.?AUPxActiveTransform@physx@@
+.?AUPxActorShape@physx@@
+.?AUPxClothCollisionPlane@physx@@
+.?AUPxClothCollisionSphere@physx@@
+.?AUPxClothCollisionTriangle@physx@@
+.?AUPxClothFabricPhase@physx@@
+.?AUPxClothParticle@physx@@
+.?AUPxClothParticleMotionConstraint@physx@@
+.?AUPxClothParticleSeparationConstraint@physx@@
+.?AUPxConstraintBatchHeader@physx@@
+.?AUPxContactPairHeader@physx@@
+.?AUPxDebugLine@physx@@
+.?AUPxDebugPoint@physx@@
+.?AUPxDebugText@physx@@
+.?AUPxDebugTriangle@physx@@
+.?AUPxFilterData@physx@@
+.?AUPxFilterInfo@physx@@
+.?AUPxHeightFieldSample@physx@@
+.?AUPxOverlapHit@physx@@
+.?AUPxRaycastHit@physx@@
+.?AUPxSolverBody@physx@@
+.?AUPxSolverBodyData@physx@@
+.?AUPxSolverConstraintDesc@physx@@
+.?AUPxSweepHit@physx@@
+.?AUPxTaskDepTableRow@physx@@
+.?AUPxTriggerPair@physx@@
+.?AUPxsContactManagerOutput@physx@@
+.?AUPxsIndexedContactManager@physx@@
+.?AUPxvContactManagerTouchEvent@physx@@
+.?AUQueueElement@IG@physx@@
+.?AURegionData@@
+.?AURemovedShape@Scb@physx@@
+.?AUSIMD_AABB@Bp@physx@@
+.?AUSListImpl@shdfnd@physx@@
+.?AUSimStateData@Sc@physx@@
+.?AUSimpleBodyPair@Scene@Sc@physx@@
+.?AUSlab@NodeAllocator@Sq@physx@@
+.?AUSpatialVectorV@Cm@physx@@
+.?AUSwInterCollisionData@cloth@physx@@
+.?AUTraversalState@IG@physx@@
+.?AUTriggerPairExtraData@Sc@physx@@
+.?AUVolumeData@Bp@physx@@
+.?AUW2STransformTemp@Pt@physx@@
+.?AV?$BitMapBase@VNonTrackingAllocator@shdfnd@physx@@@Cm@physx@@
+.?AV?$DelegateTask@VScene@Sc@physx@@$1?ccdBroadPhase@123@AEAAXPEAVPxBaseTask@3@@Z@Cm@physx@@
+.?AV?$DelegateTask@VScene@Sc@physx@@$1?ccdBroadPhaseAABB@123@AEAAXPEAVPxBaseTask@3@@Z@Cm@physx@@
+.?AV?$DelegateTask@VScene@Sc@physx@@$1?postCCDPass@123@AEAAXPEAVPxBaseTask@3@@Z@Cm@physx@@
+.?AV?$DelegateTask@VScene@Sc@physx@@$1?updateCCDSinglePass@123@AEAAXPEAVPxBaseTask@3@@Z@Cm@physx@@
+.?AV?$DelegateTask@VScene@Sc@physx@@$1?updateCCDSinglePassStage2@123@AEAAXPEAVPxBaseTask@3@@Z@Cm@physx@@
+.?AV?$DelegateTask@VScene@Sc@physx@@$1?updateCCDSinglePassStage3@123@AEAAXPEAVPxBaseTask@3@@Z@Cm@physx@@
+.?AV?$Pool@USimStateData@Sc@physx@@V?$ReflectionAllocator@USimStateData@Sc@physx@@@shdfnd@3@@shdfnd@physx@@
+.?AV?$Pool@VConstraintInteraction@Sc@physx@@V?$ReflectionAllocator@VConstraintInteraction@Sc@physx@@@shdfnd@3@@shdfnd@physx@@
+.?AV?$Pool@VConstraintSim@Sc@physx@@V?$ReflectionAllocator@VConstraintSim@Sc@physx@@@shdfnd@3@@shdfnd@physx@@
+.?AV?$PreallocatingPool@VBodySim@Sc@physx@@@Cm@physx@@
+.?AV?$PreallocatingPool@VShapeSim@Sc@physx@@@Cm@physx@@
+.?AV?$PreallocatingPool@VStaticSim@Sc@physx@@@Cm@physx@@
+.?AV?$PtrBlock@$03@NpPtrTableStorageManager@physx@@
+.?AV?$PtrBlock@$0BA@@NpPtrTableStorageManager@physx@@
+.?AV?$PtrBlock@$0EA@@NpPtrTableStorageManager@physx@@
+.?AV?$PxFlags@W4Enum@PxClientBehaviorFlag@physx@@E@physx@@
+.?AVAABBPruner@Sq@physx@@
+.?AVAABBTree@Sq@physx@@
+.?AVAABBTreeBuildNode@Sq@physx@@
+.?AVAABBTreeRuntimeNode@Sq@physx@@
+.?AVActorElementPair@Sc@physx@@
+.?AVActorPair@Sc@physx@@
+.?AVActorPairContactReportData@Sc@physx@@
+.?AVActorPairReport@Sc@physx@@
+.?AVAggregate@Bp@physx@@
+.?AVArticulationJointSim@Sc@physx@@
+.?AVArticulationSim@Sc@physx@@
+.?AVBatcher@Pt@physx@@
+.?AVBodyRank@Sc@physx@@
+.?AVBodyTransformVault@Pt@physx@@
+.?AVBoundsArray@Bp@physx@@
+.?AVBroadPhaseMBP@Bp@physx@@
+.?AVBroadPhaseSap@Bp@physx@@
+.?AVBucketPruner@Sq@physx@@
+.?AVClient@Sc@physx@@
+.?AVClothSim@Sc@physx@@
+.?AVConstraintInteraction@Sc@physx@@
+.?AVConstraintProjectionManager@Sc@physx@@
+.?AVConstraintSim@Sc@physx@@
+.?AVContextCpu@Pt@physx@@
+.?AVElementInteractionMarker@Sc@physx@@
+.?AVFIFOStack@Sq@physx@@
+.?AVFilterPairManager@Sc@physx@@
+.?AVIncrementalAABBTree@Sq@physx@@
+.?AVLLArticulationPool@Sc@physx@@
+.?AVLargePersistentContactManifold@Gu@physx@@
+.?AVMBP@@
+.?AVMaterialEvent@Scb@physx@@
+.?AVMatrix34@Cm@physx@@
+.?AVMutexImpl@shdfnd@physx@@
+.?AVNPhaseCore@Sc@physx@@
+.?AVNode@IG@physx@@
+.?AVNodeIndex@IG@physx@@
+.?AVNpAggregate@physx@@
+.?AVNpArticulation@physx@@
+.?AVNpArticulationJoint@physx@@
+.?AVNpArticulationLink@physx@@
+.?AVNpBatchQuery@physx@@
+.?AVNpCloth@physx@@
+.?AVNpClothFabric@physx@@
+.?AVNpConnector@physx@@
+.?AVNpConnectorArray@physx@@
+.?AVNpConstraint@physx@@
+.?AVNpFactory@physx@@
+.?AVNpMaterial@physx@@
+.?AVNpParticleFluid@physx@@
+.?AVNpParticleFluidReadData@physx@@
+.?AVNpParticleSystem@physx@@
+.?AVNpPhysics@physx@@
+.?AVNpPtrTableStorageManager@physx@@
+.?AVNpRigidDynamic@physx@@
+.?AVNpRigidStatic@physx@@
+.?AVNpScene@physx@@
+.?AVNpShape@physx@@
+.?AVNpSpatialIndex@physx@@
+.?AVNpVolumeCache@physx@@
+.?AVObjectIDTracker@Sc@physx@@
+.?AVParticleData@Pt@physx@@
+.?AVParticleElementRbElementInteraction@Sc@physx@@
+.?AVParticlePacketShape@Sc@physx@@
+.?AVParticleShapeCpu@Pt@physx@@
+.?AVParticleSystemSim@Sc@physx@@
+.?AVParticleSystemSimCpu@Pt@physx@@
+.?AVPersistentActorAggregatePair@Bp@physx@@
+.?AVPersistentAggregateAggregatePair@Bp@physx@@
+.?AVPersistentSelfCollisionPairs@Bp@physx@@
+.?AVPreallocatingRegion@Cm@physx@@
+.?AVPruningStructure@Sq@physx@@
+.?AVPvdPhysicsClient@Vd@physx@@
+.?AVPxBounds3@physx@@
+.?AVPxGeometryHolder@physx@@
+.?AVPxPlane@physx@@
+.?AVPxTaskMgr@physx@@
+.?AVPxTaskTableRow@physx@@
+.?AVPxTransform@physx@@
+.?AVPxVec3@physx@@
+.?AVPxVec4@physx@@
+.?AVPxcNpThreadContext@physx@@
+.?AVPxsContactManager@physx@@
+.?AVPxsContext@physx@@
+.?AVRegion@@
+.?AVRigidBodyAccessGpu@Pt@physx@@
+.?AVSceneRendererClient@?A0xc02e11dc@@
+.?AVShapeInteraction@Sc@physx@@
+.?AVSimStats@Sc@physx@@
+.?AVSimpleAABBManager@Bp@physx@@
+.?AVSpatialVector@Cm@physx@@
+.?AVSpherePersistentContactManifold@Gu@physx@@
+.?AVSqBoundsManager@Sc@physx@@
+.?AVStaticCore@Sc@physx@@
+.?AVSyncImpl@shdfnd@physx@@
+.?AVThreadContext@Dy@physx@@
+.?AVTriggerInteraction@Sc@physx@@
+.?AVtype_info@@
+.?AW4Enum@PxClothFabricPhaseType@physx@@
+.PEAUContactPatch@Dy@physx@@
+.PEAUPartitionEdge@physx@@
+.PEAUPxcNpMemBlock@physx@@
+.PEAUPxsBodyCore@physx@@
+.PEAUPxsCCDBody@physx@@
+.PEAUPxsCCDPair@physx@@
+.PEAVAABBTreeBuildNode@Sq@physx@@
+.PEAVActor@Scb@physx@@
+.PEAVActorPairReport@Sc@physx@@
+.PEAVAggregate@Bp@physx@@
+.PEAVArticulation@Dy@physx@@
+.PEAVArticulationJointSim@Sc@physx@@
+.PEAVBodyCore@Sc@physx@@
+.PEAVBodySim@Sc@physx@@
+.PEAVClient@Sc@physx@@
+.PEAVConstraintCore@Sc@physx@@
+.PEAVElementInteractionMarker@Sc@physx@@
+.PEAVIncrementalAABBTreeNode@Sq@physx@@
+.PEAVInteraction@Sc@physx@@
+.PEAVNpArticulationLink@physx@@
+.PEAVNpBatchQuery@physx@@
+.PEAVNpClothFabric@physx@@
+.PEAVNpScene@physx@@
+.PEAVNpVolumeCache@physx@@
+.PEAVOverlapFilterTask@@
+.PEAVParticlePacketShape@Sc@physx@@
+.PEAVParticleSystemSim@Sc@physx@@
+.PEAVPxActor@physx@@
+.PEAVPxAggregate@physx@@
+.PEAVPxArticulation@physx@@
+.PEAVPxArticulationLink@physx@@
+.PEAVPxBaseTask@physx@@
+.PEAVPxClothFabric@physx@@
+.PEAVPxConstraint@physx@@
+.PEAVPxConvexMesh@physx@@
+.PEAVPxHeightField@physx@@
+.PEAVPxMaterial@physx@@
+.PEAVPxRigidActor@physx@@
+.PEAVPxShape@physx@@
+.PEAVPxTriangleMesh@physx@@
+.PEAVPxsContactManager@physx@@
+.PEAVPxsRigidBody@physx@@
+.PEAVShape@Scb@physx@@
+.PEAVShapeInteraction@Sc@physx@@
+.PEAVShapeSim@Sc@physx@@
+.PEAVVirtualAllocatorCallback@shdfnd@physx@@
+.PEBUPxsCCDBody@physx@@
+.PEBUPxsIndexedContactManager@physx@@
+.PEBVAABBTreeRuntimeNode@Sq@physx@@
+.PEBVIncrementalAABBTreeNode@Sq@physx@@
+.PEBVPxRigidBody@physx@@
+.PEBVShapeCore@Sc@physx@@
+.PEBVShapeSim@Sc@physx@@
+.P|thH
+.P|tsH
+.pdata
+/B,v8A
+/\$ wiD
+/\$tw{
+/d$xwh
+/i,scA
+/l$|wUL
+/v8wGD
+/v8w{H
+040904b0
+0A]A\]
+0A^_^][
+0A_A\_
+0A_A]A\H
+0A_A]A\^]
+0A_A]A\_[
+0A_A]A\_]
+0A_A]A\_^][
+0A_A]_][
+0A_A^A\
+0A_A^A\][
+0A_A^A\_^
+0A_A^A\_^H
+0A_A^A]A\_
+0A_A^A]A\_H
+0A_A^A]A\_^]
+0A_A^A]A\_^]H
+0A_A^A]^[
+0A_A^A]^[H
+0A_A^A]_^][
+0A_A^[
+0A_A^^
+0A_A^_
+0A_A^_H
+0A_A^_][H
+0D;A4r
+0D;|$@
+3.4.0.0
+5D8Z@u/L9ZHt)D9ZPu
+8A]A\^]
+8A]_][
+8A]_][I
+8A^A]A\]
+8A^A]A\_^[H
+8A^^][
+8A_A^A\_^[
+8A_A^H
+8_`u*L
+9CLt\H
+9C|}LD
+9Y v<H
+9Y vzH
+9Y0v&H
+9Y@v:H
+9Y@vIH
+9\$8v%ff
+9\$HvRL
+9^4vNH
+9^4vZH
+9^4v_H
+9_ v f
+9q0vuH
+9s4vsD
+9s4v|D
+9w vcfff
+9y0vdH
+9{8vXH
+9|$PfD
+9}0v:H
+9~4vjH
+;9w v#f
+;C s/I
+;D$@sl9
+;D$DskA9
+;y0twH
+</assembly>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<allocation names disabled>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+??0CmModuleUpdateLoader@Cm@physx@@QEAA@PEBD@Z
+??0FPUGuard@shdfnd@physx@@QEAA@XZ
+??0GuMeshFactory@physx@@QEAA@XZ
+??0MultiplePersistentContactManifold@Gu@physx@@QEAA@XZ
+??0MutexImpl@shdfnd@physx@@QEAA@XZ
+??0NbBroadPhaseAddsProperty@physx@@QEAA@XZ
+??0NbBroadPhaseRemovesProperty@physx@@QEAA@XZ
+??0NbCCDPairsProperty@physx@@QEAA@XZ
+??0NbDiscreteContactPairsProperty@physx@@QEAA@XZ
+??0NbModifiedContactPairsProperty@physx@@QEAA@XZ
+??0NbShapesProperty@physx@@QEAA@XZ
+??0NbTriggerPairsProperty@physx@@QEAA@XZ
+??0ProjectionPlaneProperty@physx@@QEAA@XZ
+??0PtrTable@Cm@physx@@QEAA@XZ
+??0PxActorGeneratedInfo@physx@@QEAA@XZ
+??0PxActorGeneratedValues@physx@@QEAA@PEBVPxActor@1@@Z
+??0PxAggregateGeneratedInfo@physx@@QEAA@XZ
+??0PxAggregateGeneratedValues@physx@@QEAA@PEBVPxAggregate@1@@Z
+??0PxArticulationGeneratedInfo@physx@@QEAA@XZ
+??0PxArticulationGeneratedValues@physx@@QEAA@PEBVPxArticulation@1@@Z
+??0PxArticulationJointGeneratedInfo@physx@@QEAA@XZ
+??0PxArticulationJointGeneratedValues@physx@@QEAA@PEBVPxArticulationJoint@1@@Z
+??0PxArticulationLinkGeneratedInfo@physx@@QEAA@XZ
+??0PxArticulationLinkGeneratedValues@physx@@QEAA@PEBVPxArticulationLink@1@@Z
+??0PxBoxGeometryGeneratedInfo@physx@@QEAA@XZ
+??0PxBoxGeometryGeneratedValues@physx@@QEAA@PEBVPxBoxGeometry@1@@Z
+??0PxCapsuleGeometryGeneratedInfo@physx@@QEAA@XZ
+??0PxCapsuleGeometryGeneratedValues@physx@@QEAA@PEBVPxCapsuleGeometry@1@@Z
+??0PxClothFabricGeneratedInfo@physx@@QEAA@XZ
+??0PxClothFabricGeneratedValues@physx@@QEAA@PEBVPxClothFabric@1@@Z
+??0PxClothFabricPhaseGeneratedInfo@physx@@QEAA@XZ
+??0PxClothFabricPhaseGeneratedValues@physx@@QEAA@PEBUPxClothFabricPhase@1@@Z
+??0PxClothGeneratedInfo@physx@@QEAA@XZ
+??0PxClothGeneratedValues@physx@@QEAA@PEBVPxCloth@1@@Z
+??0PxClothMotionConstraintConfigGeneratedInfo@physx@@QEAA@XZ
+??0PxClothMotionConstraintConfigGeneratedValues@physx@@QEAA@PEBUPxClothMotionConstraintConfig@1@@Z
+??0PxClothParticleDataGeneratedInfo@physx@@QEAA@XZ
+??0PxClothParticleDataGeneratedValues@physx@@QEAA@PEBVPxClothParticleData@1@@Z
+??0PxClothParticleGeneratedInfo@physx@@QEAA@XZ
+??0PxClothParticleGeneratedValues@physx@@QEAA@PEBUPxClothParticle@1@@Z
+??0PxClothStretchConfigGeneratedInfo@physx@@QEAA@XZ
+??0PxClothStretchConfigGeneratedValues@physx@@QEAA@PEBUPxClothStretchConfig@1@@Z
+??0PxClothTetherConfigGeneratedInfo@physx@@QEAA@XZ
+??0PxClothTetherConfigGeneratedValues@physx@@QEAA@PEBUPxClothTetherConfig@1@@Z
+??0PxConstraintGeneratedInfo@physx@@QEAA@XZ
+??0PxConstraintGeneratedValues@physx@@QEAA@PEBVPxConstraint@1@@Z
+??0PxConvexMeshGeometryGeneratedInfo@physx@@QEAA@XZ
+??0PxConvexMeshGeometryGeneratedValues@physx@@QEAA@PEBVPxConvexMeshGeometry@1@@Z
+??0PxGeometryGeneratedInfo@physx@@QEAA@XZ
+??0PxGeometryGeneratedValues@physx@@QEAA@PEBVPxGeometry@1@@Z
+??0PxHeightFieldDescGeneratedInfo@physx@@QEAA@XZ
+??0PxHeightFieldDescGeneratedValues@physx@@QEAA@PEBVPxHeightFieldDesc@1@@Z
+??0PxHeightFieldGeometryGeneratedInfo@physx@@QEAA@XZ
+??0PxHeightFieldGeometryGeneratedValues@physx@@QEAA@PEBVPxHeightFieldGeometry@1@@Z
+??0PxLockedDataGeneratedInfo@physx@@QEAA@XZ
+??0PxLockedDataGeneratedValues@physx@@QEAA@PEBVPxLockedData@1@@Z
+??0PxMaterialGeneratedInfo@physx@@QEAA@XZ
+??0PxMaterialGeneratedValues@physx@@QEAA@PEBVPxMaterial@1@@Z
+??0PxMeshScaleGeneratedInfo@physx@@QEAA@XZ
+??0PxMeshScaleGeneratedValues@physx@@QEAA@PEBVPxMeshScale@1@@Z
+??0PxParticleBaseGeneratedInfo@physx@@QEAA@XZ
+??0PxParticleBaseGeneratedValues@physx@@QEAA@PEBVPxParticleBase@1@@Z
+??0PxParticleFluidGeneratedInfo@physx@@QEAA@XZ
+??0PxParticleFluidGeneratedValues@physx@@QEAA@PEBVPxParticleFluid@1@@Z
+??0PxParticleReadDataGeneratedInfo@physx@@QEAA@XZ
+??0PxParticleReadDataGeneratedValues@physx@@QEAA@PEBVPxParticleReadData@1@@Z
+??0PxParticleSystemGeneratedInfo@physx@@QEAA@XZ
+??0PxParticleSystemGeneratedValues@physx@@QEAA@PEBVPxParticleSystem@1@@Z
+??0PxPhysicsGeneratedInfo@physx@@QEAA@XZ
+??0PxPhysicsGeneratedValues@physx@@QEAA@PEBVPxPhysics@1@@Z
+??0PxPlaneGeometryGeneratedInfo@physx@@QEAA@XZ
+??0PxPlaneGeometryGeneratedValues@physx@@QEAA@PEBVPxPlaneGeometry@1@@Z
+??0PxPruningStructureGeneratedInfo@physx@@QEAA@XZ
+??0PxPruningStructureGeneratedValues@physx@@QEAA@PEBVPxPruningStructure@1@@Z
+??0PxRigidActorGeneratedInfo@physx@@QEAA@XZ
+??0PxRigidActorGeneratedValues@physx@@QEAA@PEBVPxRigidActor@1@@Z
+??0PxRigidBodyGeneratedInfo@physx@@QEAA@XZ
+??0PxRigidBodyGeneratedValues@physx@@QEAA@PEBVPxRigidBody@1@@Z
+??0PxRigidDynamicGeneratedInfo@physx@@QEAA@XZ
+??0PxRigidDynamicGeneratedValues@physx@@QEAA@PEBVPxRigidDynamic@1@@Z
+??0PxRigidStaticGeneratedInfo@physx@@QEAA@XZ
+??0PxRigidStaticGeneratedValues@physx@@QEAA@PEBVPxRigidStatic@1@@Z
+??0PxSceneDescGeneratedInfo@physx@@QEAA@XZ
+??0PxSceneDescGeneratedValues@physx@@QEAA@PEBVPxSceneDesc@1@@Z
+??0PxSceneGeneratedInfo@physx@@QEAA@XZ
+??0PxSceneGeneratedValues@physx@@QEAA@PEBVPxScene@1@@Z
+??0PxSceneLimitsGeneratedInfo@physx@@QEAA@XZ
+??0PxSceneLimitsGeneratedValues@physx@@QEAA@PEBVPxSceneLimits@1@@Z
+??0PxShapeGeneratedInfo@physx@@QEAA@XZ
+??0PxShapeGeneratedValues@physx@@QEAA@PEBVPxShape@1@@Z
+??0PxSimulationStatisticsGeneratedInfo@physx@@QEAA@XZ
+??0PxSimulationStatisticsGeneratedValues@physx@@QEAA@PEBVPxSimulationStatistics@1@@Z
+??0PxSphereGeometryGeneratedInfo@physx@@QEAA@XZ
+??0PxSphereGeometryGeneratedValues@physx@@QEAA@PEBVPxSphereGeometry@1@@Z
+??0PxTolerancesScaleGeneratedInfo@physx@@QEAA@XZ
+??0PxTolerancesScaleGeneratedValues@physx@@QEAA@PEBVPxTolerancesScale@1@@Z
+??0PxTriangleMeshGeometryGeneratedInfo@physx@@QEAA@XZ
+??0PxTriangleMeshGeometryGeneratedValues@physx@@QEAA@PEBVPxTriangleMeshGeometry@1@@Z
+??0PxgDynamicsMemoryConfigGeneratedInfo@physx@@QEAA@XZ
+??0PxgDynamicsMemoryConfigGeneratedValues@physx@@QEAA@PEBUPxgDynamicsMemoryConfig@1@@Z
+??0RadixSortBuffered@Cm@physx@@QEAA@XZ
+??0ReadWriteLock@shdfnd@physx@@QEAA@XZ
+??0RenderOutput@Cm@physx@@QEAA@AEAVRenderBuffer@12@@Z
+??0RestvaluesProperty@physx@@QEAA@XZ
+??0SListImpl@shdfnd@physx@@QEAA@XZ
+??0ShapeData@Gu@physx@@QEAA@AEBVPxGeometry@2@AEBVPxTransform@2@M@Z
+??0SimulationStatisticsProperty@physx@@QEAA@XZ
+??0SyncImpl@shdfnd@physx@@QEAA@XZ
+??1CmModuleUpdateLoader@Cm@physx@@QEAA@XZ
+??1FPUGuard@shdfnd@physx@@QEAA@XZ
+??1GuMeshFactory@physx@@MEAA@XZ
+??1MutexImpl@shdfnd@physx@@QEAA@XZ
+??1PtrTable@Cm@physx@@QEAA@XZ
+??1RadixSortBuffered@Cm@physx@@UEAA@XZ
+??1ReadWriteLock@shdfnd@physx@@QEAA@XZ
+??1SListImpl@shdfnd@physx@@QEAA@XZ
+??1SyncImpl@shdfnd@physx@@QEAA@XZ
+??6Cm@physx@@YAAEAVRenderOutput@01@AEAV201@AEBUDebugArrow@01@@Z
+??6Cm@physx@@YAAEAVRenderOutput@01@AEAV201@AEBUDebugBasis@01@@Z
+??6Cm@physx@@YAAEAVRenderOutput@01@AEAV201@AEBUDebugBox@01@@Z
+??6Cm@physx@@YAAEAVRenderOutput@01@AEAV201@AEBUDebugCircle@01@@Z
+??6RenderOutput@Cm@physx@@QEAAAEAV012@AEBVPxMat44@2@@Z
+??6RenderOutput@Cm@physx@@QEAAAEAV012@AEBVPxTransform@2@@Z
+??6RenderOutput@Cm@physx@@QEAAAEAV012@I@Z
+??6RenderOutput@Cm@physx@@QEAAAEAV012@VPxVec3@2@@Z
+??6RenderOutput@Cm@physx@@QEAAAEAV012@W4Primitive@012@@Z
+?LoadModule@CmModuleUpdateLoader@Cm@physx@@QEAAPEAUHINSTANCE__@@PEBD0@Z
+?PxCreateSpatialIndex@physx@@YAPEAVPxSpatialIndex@1@XZ
+?PxTransformFromPlaneEquation@physx@@YA?AVPxTransform@1@AEBVPxPlane@1@@Z
+?Sort@RadixSortBuffered@Cm@physx@@QEAAAEAV123@PEBIIW4RadixHint@23@@Z
+?Sort@RadixSortBuffered@Cm@physx@@QEAAAEAV123@PEBMI@Z
+?SweepEstimateAnyShapeHeightfield@Gu@physx@@YAMAEBUCCDShape@12@0AEBVPxTransform@2@111MM@Z
+?SweepEstimateAnyShapeMesh@Gu@physx@@YAMAEBUCCDShape@12@0AEBVPxTransform@2@111MM@Z
+?SweepShapeShape@Gu@physx@@YAMAEBUCCDShape@12@0AEBVPxTransform@2@111MAEAVPxVec3@2@2MAEAIM@Z
+?TlsAlloc@shdfnd@physx@@YAIXZ
+?TlsFree@shdfnd@physx@@YAXI@Z
+?TlsGet@shdfnd@physx@@YAPEAXI@Z
+?TlsSet@shdfnd@physx@@YAIIPEAX@Z
+?add@PtrTable@Cm@physx@@QEAAXPEAXAEAVPtrTableStorageManager@23@@Z
+?addConvexMesh@GuMeshFactory@physx@@QEAAXPEAVConvexMesh@Gu@2@_N@Z
+?addFactoryListener@GuMeshFactory@physx@@QEAAXAEAVGuMeshFactoryListener@2@@Z
+?addHeightField@GuMeshFactory@physx@@QEAAXPEAVHeightField@Gu@2@_N@Z
+?addLaunchTaskDependent@PxParticleDeviceExclusive@physx@@SAXAEAVPxParticleBase@2@AEAVPxBaseTask@2@@Z
+?addTriangleMesh@GuMeshFactory@physx@@QEAAXPEAVTriangleMesh@Gu@2@_N@Z
+?allocate@MaterialIndicesStruct@physx@@QEAAXG@Z
+?allocate@TempAllocator@shdfnd@physx@@QEAAPEAX_KPEBDH@Z
+?atomicAdd@shdfnd@physx@@YAHPECHH@Z
+?atomicCompareExchange@shdfnd@physx@@YAHPECHHH@Z
+?atomicDecrement@shdfnd@physx@@YAHPECH@Z
+?atomicExchange@shdfnd@physx@@YAHPECHH@Z
+?atomicIncrement@shdfnd@physx@@YAHPECH@Z
+?atomicMax@shdfnd@physx@@YAHPECHH@Z
+?checkOverlapAABB_heightFieldGeom@Gu@physx@@YA_NAEBVPxGeometry@2@AEBVPxTransform@2@AEBVPxBounds3@2@@Z
+?checkOverlapAABB_triangleGeom@Gu@physx@@YA_NAEBVPxGeometry@2@AEBVPxTransform@2@AEBVPxBounds3@2@@Z
+?clear@PtrTable@Cm@physx@@QEAAXAEAVPtrTableStorageManager@23@@Z
+?computeBounds@Gu@physx@@YAXAEAVPxBounds3@2@AEBVPxGeometry@2@AEBVPxTransform@2@MPEIBVCenterExtentsPadded@12@M_N@Z
+?computeBoundsWithCCDThreshold@Gu@physx@@YAMAEAVVec3p@12@0AEBVPxGeometry@2@AEBVPxTransform@2@PEIBVCenterExtentsPadded@12@@Z
+?contactBoxBox@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactBoxConvex@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactBoxHeightfield@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactBoxMesh@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactCapsuleBox@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactCapsuleCapsule@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactCapsuleConvex@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactCapsuleHeightfield@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactCapsuleMesh@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactConvexConvex@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactConvexHeightfield@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactConvexMesh@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactPlaneBox@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactPlaneCapsule@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactPlaneConvex@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactSphereBox@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactSphereCapsule@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactSphereHeightfield@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactSphereMesh@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactSpherePlane@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?contactSphereSphere@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?create@PvdDataStream@pvdsdk@physx@@SAPEAV123@PEAVPxPvd@3@@Z
+?create@PvdUserRenderer@pvdsdk@physx@@SAPEAV123@I@Z
+?createConvexMesh@GuMeshFactory@physx@@QEAAPEAVPxConvexMesh@2@AEAVPxInputStream@2@@Z
+?createConvexMesh@GuMeshFactory@physx@@QEAAPEAVPxConvexMesh@2@PEAX@Z
+?createConvexMeshMirror@PxParticleGpu@physx@@SA_NAEBVPxConvexMesh@2@AEAVPxCudaContextManager@2@@Z
+?createHeightField@GuMeshFactory@physx@@QEAAPEAVPxHeightField@2@AEAVPxInputStream@2@@Z
+?createHeightField@GuMeshFactory@physx@@QEAAPEAVPxHeightField@2@PEAX@Z
+?createHeightFieldMirror@PxParticleGpu@physx@@SA_NAEBVPxHeightField@2@AEAVPxCudaContextManager@2@@Z
+?createLink@PxArticulationLinkCollectionPropHelper@physx@@QEBAPEAVPxArticulationLink@2@PEAVPxArticulation@2@PEAV32@AEBVPxTransform@2@@Z
+?createObject@BV4TriangleMesh@Gu@physx@@SAPEAVTriangleMesh@23@AEAPEAEAEAVPxDeserializationContext@3@@Z
+?createObject@ConvexMesh@Gu@physx@@SAPEAV123@AEAPEAEAEAVPxDeserializationContext@3@@Z
+?createObject@HeightField@Gu@physx@@SAPEAV123@AEAPEAEAEAVPxDeserializationContext@3@@Z
+?createObject@RTreeTriangleMesh@Gu@physx@@SAPEAVTriangleMesh@23@AEAPEAEAEAVPxDeserializationContext@3@@Z
+?createShape@PxRigidActorShapeCollectionHelper@physx@@QEBAPEAVPxShape@2@PEAVPxRigidActor@2@AEBVPxGeometry@2@AEAVPxMaterial@2@V?$PxFlags@W4Enum@PxShapeFlag@physx@@E@2@@Z
+?createShape@PxRigidActorShapeCollectionHelper@physx@@QEBAPEAVPxShape@2@PEAVPxRigidActor@2@AEBVPxGeometry@2@PEBQEAVPxMaterial@2@GV?$PxFlags@W4Enum@PxShapeFlag@physx@@E@2@@Z
+?createTriangleMesh@GuMeshFactory@physx@@QEAAPEAVPxTriangleMesh@2@AEAVPxInputStream@2@@Z
+?createTriangleMesh@GuMeshFactory@physx@@QEAAPEAVPxTriangleMesh@2@PEAX@Z
+?createTriangleMeshMirror@PxParticleGpu@physx@@SA_NAEBVPxTriangleMesh@2@AEAVPxCudaContextManager@2@@Z
+?deallocate@MaterialIndicesStruct@physx@@QEAAXXZ
+?deallocate@TempAllocator@shdfnd@physx@@QEAAXPEAX@Z
+?decRefCount@Foundation@shdfnd@physx@@SAXXZ
+?deregisterAllocationListener@Foundation@shdfnd@physx@@QEAAXAEAVAllocationListener@23@@Z
+?deregisterErrorCallback@Foundation@shdfnd@physx@@QEAAXAEAVPxErrorCallback@3@@Z
+?enable@PxParticleDeviceExclusive@physx@@SAXAEAVPxParticleBase@2@@Z
+?error@Foundation@shdfnd@physx@@QEAAXW4Enum@PxErrorCode@3@PEBDH1ZZ
+?exportExtraData@PtrTable@Cm@physx@@QEAAXAEAVPxSerializationContext@3@@Z
+?find@PtrTable@Cm@physx@@QEBAIPEBX@Z
+?findOverlapHeightField@PxMeshQuery@physx@@SAIAEBVPxGeometry@2@AEBVPxTransform@2@AEBVPxHeightFieldGeometry@2@1PEAIIIAEA_N@Z
+?flush@SListImpl@shdfnd@physx@@QEAAPEAVSListEntry@23@XZ
+?fromBuffer@MultiplePersistentContactManifold@Gu@physx@@QEAAXPEIAE@Z
+?getAllocator@shdfnd@physx@@YAAEAVPxAllocatorCallback@2@XZ
+?getBinaryMetaData@BV4TriangleMesh@Gu@physx@@SAXAEAVPxOutputStream@3@@Z
+?getBinaryMetaData@ConvexMesh@Gu@physx@@SAXAEAVPxOutputStream@3@@Z
+?getBinaryMetaData@GeometryUnion@Gu@physx@@SAXAEAVPxOutputStream@3@@Z
+?getBinaryMetaData@HeightField@Gu@physx@@SAXAEAVPxOutputStream@3@@Z
+?getBinaryMetaData@MaterialIndicesStruct@physx@@SAXAEAVPxOutputStream@2@@Z
+?getBinaryMetaData@PtrTable@Cm@physx@@SAXAEAVPxOutputStream@3@@Z
+?getBinaryMetaData@RTreeTriangleMesh@Gu@physx@@SAXAEAVPxOutputStream@3@@Z
+?getBinaryMetaData@TriangleMesh@Gu@physx@@SAXAEAVPxOutputStream@3@@Z
+?getConvexMeshes@GuMeshFactory@physx@@QEBAIPEAPEAVPxConvexMesh@2@II@Z
+?getCudaStream@PxParticleDeviceExclusive@physx@@SAPEAUCUstream_st@@AEAVPxParticleBase@2@@Z
+?getGeometry@PxShapeGeometryPropertyHelper@physx@@QEBA_NPEBVPxShape@2@AEAVPxBoxGeometry@2@@Z
+?getGeometry@PxShapeGeometryPropertyHelper@physx@@QEBA_NPEBVPxShape@2@AEAVPxCapsuleGeometry@2@@Z
+?getGeometry@PxShapeGeometryPropertyHelper@physx@@QEBA_NPEBVPxShape@2@AEAVPxConvexMeshGeometry@2@@Z
+?getGeometry@PxShapeGeometryPropertyHelper@physx@@QEBA_NPEBVPxShape@2@AEAVPxHeightFieldGeometry@2@@Z
+?getGeometry@PxShapeGeometryPropertyHelper@physx@@QEBA_NPEBVPxShape@2@AEAVPxPlaneGeometry@2@@Z
+?getGeometry@PxShapeGeometryPropertyHelper@physx@@QEBA_NPEBVPxShape@2@AEAVPxSphereGeometry@2@@Z
+?getGeometry@PxShapeGeometryPropertyHelper@physx@@QEBA_NPEBVPxShape@2@AEAVPxTriangleMeshGeometry@2@@Z
+?getGeometryType@PxShapeGeometryPropertyHelper@physx@@QEBA?AW4Enum@PxGeometryType@2@PEBVPxShape@2@@Z
+?getHeightFields@GuMeshFactory@physx@@QEBAIPEAPEAVPxHeightField@2@II@Z
+?getId@ThreadImpl@shdfnd@physx@@SA_KXZ
+?getInstance@Foundation@shdfnd@physx@@SAAEAV123@XZ
+?getLaunchTask@PxParticleDeviceExclusive@physx@@SAPEAVPxBaseTask@2@AEAVPxParticleBase@2@@Z
+?getNbConvexMeshes@GuMeshFactory@physx@@QEBAIXZ
+?getNbHeightFields@GuMeshFactory@physx@@QEBAIXZ
+?getNbTriangleMeshes@GuMeshFactory@physx@@QEBAIXZ
+?getOverlapFuncTable@Gu@physx@@YAPEAY06Q6A_NAEBVPxGeometry@2@AEBVPxTransform@2@01PEAUTriggerCache@12@@ZXZ
+?getRaycastFuncTable@Gu@physx@@YAAEAY06Q6AIAEBVPxGeometry@2@AEBVPxTransform@2@AEBVPxVec3@2@2MV?$PxFlags@W4Enum@PxHitFlag@physx@@G@2@IPEIAUPxRaycastHit@2@@ZXZ
+?getReadWriteCudaBuffers@PxParticleDeviceExclusive@physx@@SAXAEAVPxParticleBase@2@AEAUPxCudaReadWriteParticleBuffers@2@@Z
+?getSize@MutexImpl@shdfnd@physx@@SAAEBIXZ
+?getSize@SListImpl@shdfnd@physx@@SAAEBIXZ
+?getSize@SyncImpl@shdfnd@physx@@SAAEBIXZ
+?getSweepFuncTable@Gu@physx@@YAAEBUGeomSweepFuncs@12@XZ
+?getTriangle@PxMeshQuery@physx@@SAXAEBVPxHeightFieldGeometry@2@AEBVPxTransform@2@IAEAVPxTriangle@2@PEAI3@Z
+?getTriangleMeshCacheStatistics@PxParticleGpu@physx@@SA?AUPxTriangleMeshCacheStatistics@2@AEBVPxScene@2@@Z
+?getTriangleMeshes@GuMeshFactory@physx@@QEBAIPEAPEAVPxTriangleMesh@2@II@Z
+?importExtraData@PtrTable@Cm@physx@@QEAAXAEAVPxDeserializationContext@3@@Z
+?incRefCount@Foundation@shdfnd@physx@@SAXXZ
+?intersectBoxVsMesh_BV4@Gu@physx@@YA_NAEBVBox@12@AEBVTriangleMesh@12@AEBVPxTransform@2@AEBVPxMeshScale@2@PEAULimitedResults@12@@Z
+?intersectBoxVsMesh_RTREE@Gu@physx@@YA_NAEBVBox@12@AEBVTriangleMesh@12@AEBVPxTransform@2@AEBVPxMeshScale@2@PEAULimitedResults@12@@Z
+?intersectCapsuleVsMesh_BV4@Gu@physx@@YA_NAEBVCapsule@12@AEBVTriangleMesh@12@AEBVPxTransform@2@AEBVPxMeshScale@2@PEAULimitedResults@12@@Z
+?intersectCapsuleVsMesh_RTREE@Gu@physx@@YA_NAEBVCapsule@12@AEBVTriangleMesh@12@AEBVPxTransform@2@AEBVPxMeshScale@2@PEAULimitedResults@12@@Z
+?intersectOBB_BV4@Gu@physx@@YAXPEBVTriangleMesh@12@AEBVBox@12@AEAU?$MeshHitCallback@UPxRaycastHit@physx@@@12@_N3@Z
+?intersectOBB_Particles@Gu@physx@@YAXPEBVTriangleMesh@12@AEBVBox@12@AEAU?$MeshHitCallback@UPxRaycastHit@physx@@@12@_N3@Z
+?intersectOBB_RTREE@Gu@physx@@YAXPEBVTriangleMesh@12@AEBVBox@12@AEAU?$MeshHitCallback@UPxRaycastHit@physx@@@12@_N3@Z
+?intersectRayAABB2@Gu@physx@@YA_NAEBVPxVec3@2@000MAEAM1@Z
+?intersectSphereVsMesh_BV4@Gu@physx@@YA_NAEBVSphere@12@AEBVTriangleMesh@12@AEBVPxTransform@2@AEBVPxMeshScale@2@PEAULimitedResults@12@@Z
+?intersectSphereVsMesh_RTREE@Gu@physx@@YA_NAEBVSphere@12@AEBVTriangleMesh@12@AEBVPxTransform@2@AEBVPxMeshScale@2@PEAULimitedResults@12@@Z
+?intersectTriangleBox_ReferenceCode@Gu@physx@@YAHAEBVPxVec3@2@0000@Z
+?isEnabled@PxParticleDeviceExclusive@physx@@SA_NAEAVPxParticleBase@2@@Z
+?legacyContactBoxHeightfield@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?legacyContactCapsuleHeightfield@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?legacyContactConvexHeightfield@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?legacyContactSphereHeightfield@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?lock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?lockReader@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?lockWriter@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?outputCapsule@RenderOutput@Cm@physx@@QEAAAEAV123@MMAEBVPxMat44@3@@Z
+?overlap@PxGeometryQuery@physx@@SA_NAEBVPxGeometry@2@AEBVPxTransform@2@01@Z
+?pcmContactBoxBox@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactBoxConvex@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactBoxHeightField@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactBoxMesh@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactCapsuleBox@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactCapsuleCapsule@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactCapsuleConvex@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactCapsuleHeightField@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactCapsuleMesh@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactConvexConvex@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactConvexHeightField@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactConvexMesh@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactPlaneBox@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactPlaneCapsule@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactPlaneConvex@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactSphereBox@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactSphereCapsule@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactSphereConvex@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactSphereHeightField@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactSphereMesh@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactSpherePlane@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pcmContactSphereSphere@Gu@physx@@YA_NAEBVGeometryUnion@12@0AEBVPxTransform@2@1AEBUNarrowPhaseParams@12@AEAUCache@12@AEAVContactBuffer@12@PEAVRenderOutput@Cm@2@@Z
+?pop@SListImpl@shdfnd@physx@@QEAAPEAVSListEntry@23@XZ
+?push@SListImpl@shdfnd@physx@@QEAAXPEAVSListEntry@23@@Z
+?raycast@PxGeometryQuery@physx@@SAIAEBVPxVec3@2@0AEBVPxGeometry@2@AEBVPxTransform@2@MV?$PxFlags@W4Enum@PxHitFlag@physx@@G@2@IPEIAUPxRaycastHit@2@@Z
+?raycast_triangleMesh_BV4@Gu@physx@@YAIPEBVTriangleMesh@12@AEBVPxTriangleMeshGeometry@2@AEBVPxTransform@2@AEBVPxVec3@2@3MV?$PxFlags@W4Enum@PxHitFlag@physx@@G@2@IPEIAUPxRaycastHit@2@@Z
+?raycast_triangleMesh_RTREE@Gu@physx@@YAIPEBVTriangleMesh@12@AEBVPxTriangleMeshGeometry@2@AEBVPxTransform@2@AEBVPxVec3@2@3MV?$PxFlags@W4Enum@PxHitFlag@physx@@G@2@IPEIAUPxRaycastHit@2@@Z
+?registerAllocationListener@Foundation@shdfnd@physx@@QEAAXAEAVAllocationListener@23@@Z
+?registerErrorCallback@Foundation@shdfnd@physx@@QEAAXAEAVPxErrorCallback@3@@Z
+?registerHeightFields@Gu@physx@@YAXXZ
+?registerPhysXIndicatorGpuClient@PxPhysXIndicatorDeviceExclusive@physx@@SAXAEAVPxPhysics@2@@Z
+?release@GuMeshFactory@physx@@QEAAXXZ
+?releaseConvexMeshMirror@PxParticleGpu@physx@@SAXAEBVPxConvexMesh@2@PEAVPxCudaContextManager@2@@Z
+?releaseHeightFieldMirror@PxParticleGpu@physx@@SAXAEBVPxHeightField@2@PEAVPxCudaContextManager@2@@Z
+?releaseTriangleMeshMirror@PxParticleGpu@physx@@SAXAEBVPxTriangleMesh@2@PEAVPxCudaContextManager@2@@Z
+?removeFactoryListener@GuMeshFactory@physx@@QEAAXAEAVGuMeshFactoryListener@2@@Z
+?replaceWithLast@PtrTable@Cm@physx@@QEAAXIAEAVPtrTableStorageManager@23@@Z
+?reset@SyncImpl@shdfnd@physx@@QEAAXXZ
+?set@GeometryUnion@Gu@physx@@QEAAXAEBVPxGeometry@3@@Z
+?set@SyncImpl@shdfnd@physx@@QEAAXXZ
+?setExplicitCudaFlushCountHint@PxParticleGpu@physx@@SAXAEBVPxScene@2@I@Z
+?setFlags@PxParticleDeviceExclusive@physx@@SAXAEAVPxParticleBase@2@V?$PxFlags@W4Enum@PxParticleDeviceExclusiveFlag@physx@@I@2@@Z
+?setMaterials@PxShapeMaterialsPropertyHelper@physx@@QEBAXPEAVPxShape@2@PEBQEAVPxMaterial@2@G@Z
+?setTriangleMeshCacheSizeHint@PxParticleGpu@physx@@SA_NAEBVPxScene@2@I@Z
+?setValidParticleRange@PxParticleDeviceExclusive@physx@@SAXAEAVPxParticleBase@2@I@Z
+?slerp@shdfnd@physx@@YA?AVPxQuat@2@MAEBV32@0@Z
+?snprintf@shdfnd@physx@@YAHPEAD_KPEBDZZ
+?sweep@PxGeometryQuery@physx@@SA_NAEBVPxVec3@2@MAEBVPxGeometry@2@AEBVPxTransform@2@12AEAUPxSweepHit@2@V?$PxFlags@W4Enum@PxHitFlag@physx@@G@2@M@Z
+?sweepBox_MeshGeom_BV4@Gu@physx@@YA_NPEBVTriangleMesh@12@AEBVPxTriangleMeshGeometry@2@AEBVPxTransform@2@AEBVBox@12@AEBVPxVec3@2@MAEAUPxSweepHit@2@V?$PxFlags@W4Enum@PxHitFlag@physx@@G@2@M@Z
+?sweepBox_MeshGeom_RTREE@Gu@physx@@YA_NPEBVTriangleMesh@12@AEBVPxTriangleMeshGeometry@2@AEBVPxTransform@2@AEBVBox@12@AEBVPxVec3@2@MAEAUPxSweepHit@2@V?$PxFlags@W4Enum@PxHitFlag@physx@@G@2@M@Z
+?sweepCapsule_MeshGeom_BV4@Gu@physx@@YA_NPEBVTriangleMesh@12@AEBVPxTriangleMeshGeometry@2@AEBVPxTransform@2@AEBVCapsule@12@AEBVPxVec3@2@MAEAUPxSweepHit@2@V?$PxFlags@W4Enum@PxHitFlag@physx@@G@2@M@Z
+?sweepCapsule_MeshGeom_RTREE@Gu@physx@@YA_NPEBVTriangleMesh@12@AEBVPxTriangleMeshGeometry@2@AEBVPxTransform@2@AEBVCapsule@12@AEBVPxVec3@2@MAEAUPxSweepHit@2@V?$PxFlags@W4Enum@PxHitFlag@physx@@G@2@M@Z
+?sweepConvex_MeshGeom_BV4@Gu@physx@@YAXPEBVTriangleMesh@12@AEBVBox@12@AEBVPxVec3@2@MAEAUSweepConvexMeshHitCallback@12@_N@Z
+?sweepConvex_MeshGeom_RTREE@Gu@physx@@YAXPEBVTriangleMesh@12@AEBVBox@12@AEBVPxVec3@2@MAEAUSweepConvexMeshHitCallback@12@_N@Z
+?toBuffer@MultiplePersistentContactManifold@Gu@physx@@QEAAXPEIAE@Z
+?unlock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?unlockReader@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?unlockWriter@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?unregisterPhysXIndicatorGpuClient@PxPhysXIndicatorDeviceExclusive@physx@@SAXAEAVPxPhysics@2@@Z
+?visualizeAngularLimit@Cm@physx@@YAXAEAVRenderOutput@12@MAEBVPxTransform@2@MM_N@Z
+?visualizeDoubleCone@Cm@physx@@YAXAEAVRenderOutput@12@MAEBVPxTransform@2@M_N@Z
+?visualizeJointFrames@Cm@physx@@YAXAEAVRenderOutput@12@MAEBVPxTransform@2@1@Z
+?visualizeLimitCone@Cm@physx@@YAXAEAVRenderOutput@12@MAEBVPxTransform@2@MM_N@Z
+?visualizeLinearLimit@Cm@physx@@YAXAEAVRenderOutput@12@MAEBVPxTransform@2@1M_N@Z
+?wait@SyncImpl@shdfnd@physx@@QEAA_NI@Z
+?yield@ThreadImpl@shdfnd@physx@@SAXXZ
+@%@t%H
+@, tPH
+@.00cfg
+@.data
+@.gfids
+@.idata
+@.reloc
+@.rsrc
+@8l$Xu
+@8l$`u
+@8u8uZH
+@8|$@t
+@8|$`t<Hi
+@@HcXH
+@A\_^][
+@A]A\^][
+@A]_^][
+@A^A]A\^]
+@A^_^][
+@A_A\_^]
+@A_A^A\
+@A_A^A\_^
+@A_A^A]A\^
+@A_A^A]A\_
+@A_A^A]A\_^]
+@A_A^A]A\_^]H
+@A_A^A]_]
+@A_A^[
+@A_A^]
+@A_A^_
+@A_A^_[]H
+@A_A^_^]
+@NfA9BNs
+@P9APs
+@P9BPs
+@SATAUH
+@SAUAVAWH
+@SAVAWH
+@SUATAVAWH
+@SUAVH
+@SUVATAUAVAWH
+@SUVATAUH
+@SUVAVH
+@SUVWATAUAVAWH
+@SUVWATAUH
+@SUVWAVH
+@SUVWH
+@SUWAUH
+@SUWAVAWH
+@SVATAVH
+@SVAUAVAWH
+@SVAUH
+@SVWATAUAVH
+@SVWAU
+@SVWAUAVH
+@SVWAVH
+@SVWAWH
+@SWATAUAWH
+@SWATAWH
+@SWATH
+@SWAUH
+@SWAVAWH
+@SWAWH
+@UATAUAVAWH
+@UATAUAWH
+@UATAVAWH
+@UAUAWH
+@UAVAWH
+@USATAVAWH
+@USAUAVH
+@USVWATAUAVAWH
+@USVWAUAVAWH
+@USWATAUAVH
+@USWAUAWH
+@USWAVAWH
+@UVATAUAVH
+@UVATAUAWH
+@UVATAUH
+@UVATAVAWH
+@UVAVAWH
+@UVAVH
+@UVAWH
+@UVWATAUAVAWH
+@UVWATAVAWH
+@UVWATAVH
+@UVWAUAVAWH
+@UWATAUAWH
+@UWATAUH
+@UWATAVAWH
+@UWAVH
+@UWAWH
+@VATAUAWH
+@VWATAUH
+@VWATAVAWH
+@VWAWH
+@WATAUAVAWH
+@WATAUAWH
+@WATAVAWH
+@WATAWH
+@d9Adr
+@d9Bds$
+@dA9@ds
+@dA9Cds$A
+A"fA9A 
+A09A<r
+A49B4H
+A96}4A
+A96}=A
+A9CPvBD
+A9w(v|
+A;A$s4I
+A;Fpw-
+A;P$s-I
+A;|$`I
+A;|$`L
+AD t%E3
+API.addActor
+API.addActorToSim
+API.addActors
+API.addAggregate
+API.addArticulation
+API.addCloth
+API.addCollection
+API.addParticleFluid
+API.addParticleSystem
+API.createBatchQuery
+API.flushQueryUpdates
+API.flushSimulation
+API.forceDynamicTreeRebuild
+API.releaseBatchQuery
+API.removeActor
+API.removeActorFromSim
+API.removeActors
+API.removeAggregate
+API.removeArticulation
+API.removeCloth
+API.removeParticleFluid
+API.removeParticleSystem
+API.shiftOrigin
+API.simAddShapeToBroadPhase
+ATAUAVAWH
+ATAUAVH
+ATAUAWH
+ATAVAWH
+AX9BXs
+A]A\[]
+A]A\_]
+A]A\_^[
+A]A\_^]
+A^A\_^]
+A^A]A\
+A^A]A\[
+A^A]A\^]
+A^A]A\_[]
+A^A]A\_^
+A^A]A\_^]
+A^A][]
+A^A]^]
+A^A]_]
+A^A]_^[]
+A^_^[]
+A^_^][
+A_A\_[
+A_A\_^]
+A_A]A\
+A_A]A\[
+A_A]A\]
+A_A]A\^
+A_A]A\^]
+A_A]A\_[]
+A_A]A\_^
+A_A]^]
+A_A]_[]H
+A_A]_]
+A_A]_^][H
+A_A^A\
+A_A^A\[]
+A_A^A\]
+A_A^A\][
+A_A^A\^][
+A_A^A\_]
+A_A^A\_^
+A_A^A\_^[]
+A_A^A\_^][
+A_A^A]
+A_A^A]A\
+A_A^A]A\]
+A_A^A]A\^
+A_A^A]A\^[]
+A_A^A]A\^][
+A_A^A]A\_
+A_A^A]A\_[]
+A_A^A]A\_][
+A_A^A]A\_^[]
+A_A^A]A\_^]
+A_A^A]A\_^][
+A_A^A]A\_^][H
+A_A^A]]
+A_A^A]_[]
+A_A^A]_]
+A_A^A]_^
+A_A^A]_^[]
+A_A^A]_^]
+A_A^]H
+A_A^][
+A_A^_[
+A_A^_]
+A_A^_][
+A_A^_^]
+A__^][
+ActorFlags
+ActorSim
+Actors
+Adding cloth to the scene failed!
+AfterIntegration::deactivateStage
+AfterIntegration::dispatchTasks
+AfterIntegration::growAndSet
+AfterIntegration::lockStage
+AfterIntegration::managerAndDynamic
+Aggregate
+AggregateBoundsComputationTask
+Aggregates
+Allocating projection node queue failed!
+Allocator
+An API read call (%s) was made from thread %d but PxScene::lockRead() was not called first, note that when PxSceneFlag::eREQUIRE_RW_LOCK is enabled all API reads and writes must be wrapped in the appropriate locks.
+An API write call (%s) was made from thread %d but PxScene::lockWrite() was not called first, note that when PxSceneFlag::eREQUIRE_RW_LOCK is enabled all API reads and writes must be wrapped in the appropriate locks.
+AngularDamping
+AngularDragCoefficient
+AngularInertiaScale
+AngularVelocity
+Ap9Atu
+Articulation initialization failed: returned NULL.
+Articulation link initialization failed due to joint creation failure: returned NULL.
+Articulation link initialization failed: returned NULL.
+Articulation: could not allocate low-level resources.
+ArticulationCore
+ArticulationJointCore
+ArticulationJointSim
+ArticulationSim
+Articulations
+Articulations not registered: returned NULL.
+Articulations.applyExternalImpulses
+Articulations.applyJointDrives
+Articulations.computeJointDrives
+Articulations.integrate
+Articulations.jointExternalLoads
+Articulations.jointInternalLoads
+Articulations.prepareDataBlock
+Articulations.prepareFsData
+Articulations.propagateDrivenInertia
+Articulations.setupConstraints
+Articulations.setupDrives
+Articulations.setupProject
+At least one object is out of the broadphase bounds. To manage those objects, define a PxBroadPhaseCallback for each used client.
+Attempt to add forces on particle system which isn't assigned to any scene.
+Attempt to set the client id when an actor is already in a scene.
+Attempt to set the client id when an actor is buffering
+B(L9b0H
+B@Lc@HA
+BP9APv
+BSL!Bb
+BV4TriangleMesh
+BXL!BYL
+BZL!BYL BPM!B
+Basic.broadPhase
+Basic.checkCollision
+Basic.checkResults
+Basic.checkSceneQueries
+Basic.clearDestroyedEdges
+Basic.clearDestroyedNodes
+Basic.collision
+Basic.deactivation
+Basic.dynamics
+Basic.fetchQueries
+Basic.fetchResults
+Basic.fetchResultsFinish
+Basic.findPathsAndBreakIslands
+Basic.firstPassIslandGen
+Basic.insertNewEdges
+Basic.narrowPhase
+Basic.postBroadPhase
+Basic.processCallbacks
+Basic.processLostEdges
+Basic.processNewEdges
+Basic.pvdFrameEnd
+Basic.pvdFrameStart
+Basic.removeDestroyedEdges
+Basic.removeEdgesFromIslands
+Basic.resetDirtyEdges
+Basic.rigidBodySolver
+Basic.sceneQueriesUpdate
+Basic.secondPassIslandGen
+Basic.simulate
+Basic.thirdPassIslandGen
+Basic.wakeIslands
+BatchedQueries.FilterDataList
+BatchedQueries.GeometryList
+BatchedQueries.Hits
+BatchedQueries.Overlaps
+BatchedQueries.PoseList
+BatchedQueries.Raycasts
+BatchedQueries.Sweeps
+BatchedSceneQuery.execute
+BitMap
+Bitflag
+BodySim
+BounceThresholdVelocity
+BpBroadphaseSap.batchUpdate
+BpMBP.postUpdateWork
+BpMBP.updateWork
+BpSAP.postUpdateWork
+BpSAP.updateWork
+BreakForce
+BroadPhase.SapPostUpdate
+BroadPhase.SapUpdate
+BroadPhase.addBroadPhaseRegion
+BroadPhaseCallback
+BroadPhaseRegions
+BroadPhaseType
+C 9C4u.
+C 9C4uR
+C 9C4u]
+C 9C4uh
+C 9C4uy
+C%@t{I
+C(H+K H
+C0;S4t
+C8D9C<u
+CCDContactModifyCallback
+CCDMaxPasses
+CHECKED
+CL t/A
+CMassLocalPose
+Call to PxCloth::addCollisionCapsule() not allowed while simulation is running.
+Call to PxCloth::addCollisionConvex() not allowed while simulation is running.
+Call to PxCloth::addCollisionPlane() not allowed while simulation is running.
+Call to PxCloth::addCollisionSphere() not allowed while simulation is running.
+Call to PxCloth::addCollisionTriangle() not allowed while simulation is running.
+Call to PxCloth::getAngularDragCoefficient() not allowed while simulation is running.
+Call to PxCloth::getAngularInertiaScale() not allowed while simulation is running.
+Call to PxCloth::getCentrifugalInertiaScale() not allowed while simulation is running.
+Call to PxCloth::getClothFlags() not allowed while simulation is running.
+Call to PxCloth::getCollisionData() not allowed while simulation is running.
+Call to PxCloth::getCollisionMassScale() not allowed while simulation is running.
+Call to PxCloth::getContactOffset() not allowed while simulation is running.
+Call to PxCloth::getDampingCoefficient() not allowed while simulation is running.
+Call to PxCloth::getDragCoefficient() not allowed while simulation is running.
+Call to PxCloth::getExternalAcceleration() not allowed while simulation is running.
+Call to PxCloth::getFrictionCoefficient() not allowed while simulation is running.
+Call to PxCloth::getGlobalPose() not allowed while simulation is running.
+Call to PxCloth::getLiftCoefficient() not allowed while simulation is running.
+Call to PxCloth::getLinearDragCoefficient() not allowed while simulation is running.
+Call to PxCloth::getLinearInertiaScale() not allowed while simulation is running.
+Call to PxCloth::getMotionConstraintScaleBias() not allowed while simulation is running.
+Call to PxCloth::getMotionConstraints() not allowed while simulation is running.
+Call to PxCloth::getNbCollisionCapsules() not allowed while simulation is running.
+Call to PxCloth::getNbCollisionConvexes() not allowed while simulation is running.
+Call to PxCloth::getNbCollisionPlanes() not allowed while simulation is running.
+Call to PxCloth::getNbCollisionSpheres() not allowed while simulation is running.
+Call to PxCloth::getNbCollisionTriangles() not allowed while simulation is running.
+Call to PxCloth::getNbVirtualParticleWeights() not allowed while simulation is running.
+Call to PxCloth::getNbVirtualParticles() not allowed while simulation is running.
+Call to PxCloth::getParticleAccelerations() not allowed while simulation is running.
+Call to PxCloth::getPreviousTimeStep() not allowed while simulation is running.
+Call to PxCloth::getRestOffset() not allowed while simulation is running.
+Call to PxCloth::getRestPositions() not allowed while simulation is running.
+Call to PxCloth::getSelfCollisionDistance() not allowed while simulation is running.
+Call to PxCloth::getSelfCollisionIndices() not allowed while simulation is running.
+Call to PxCloth::getSelfCollisionStiffness() not allowed while simulation is running.
+Call to PxCloth::getSeparationConstraints() not allowed while simulation is running.
+Call to PxCloth::getSimulationFilterData() not allowed while simulation is running.
+Call to PxCloth::getSleepLinearVelocity() not allowed while simulation is running.
+Call to PxCloth::getSolverFrequency() not allowed while simulation is running.
+Call to PxCloth::getStiffnessFrequency() not allowed while simulation is running.
+Call to PxCloth::getStretchConfig() not allowed while simulation is running.
+Call to PxCloth::getTetherConfig() not allowed while simulation is running.
+Call to PxCloth::getVirtualParticleWeights() not allowed while simulation is running.
+Call to PxCloth::getVirtualParticles() not allowed while simulation is running.
+Call to PxCloth::getWakeCounter() not allowed while simulation is running.
+Call to PxCloth::getWindVelocity() not allowed while simulation is running.
+Call to PxCloth::getWorldBounds() not allowed while simulation is running.
+Call to PxCloth::isSleeping() not allowed while simulation is running.
+Call to PxCloth::lockParticleData() not allowed while simulation is running.
+Call to PxCloth::putToSleep() not allowed while simulation is running.
+Call to PxCloth::removeCollisionCapsule() not allowed while simulation is running.
+Call to PxCloth::removeCollisionConvex() not allowed while simulation is running.
+Call to PxCloth::removeCollisionPlane() not allowed while simulation is running.
+Call to PxCloth::removeCollisionSphere() not allowed while simulation is running.
+Call to PxCloth::removeCollisionTriangle() not allowed while simulation is running.
+Call to PxCloth::setAngularDragCoefficient() not allowed while simulation is running.
+Call to PxCloth::setAngularInertiaScale() not allowed while simulation is running.
+Call to PxCloth::setCentrifugalInertiaScale() not allowed while simulation is running.
+Call to PxCloth::setClothFlag() not allowed while simulation is running.
+Call to PxCloth::setCollisionMassScale() not allowed while simulation is running.
+Call to PxCloth::setCollisionPlanes() not allowed while simulation is running.
+Call to PxCloth::setCollisionSpheres() not allowed while simulation is running.
+Call to PxCloth::setCollisionTriangles() not allowed while simulation is running.
+Call to PxCloth::setContactOffset() not allowed while simulation is running.
+Call to PxCloth::setDampingCoefficient() not allowed while simulation is running.
+Call to PxCloth::setDragCoefficient() not allowed while simulation is running.
+Call to PxCloth::setExternalAcceleration() not allowed while simulation is running.
+Call to PxCloth::setFrictionCoefficient() not allowed while simulation is running.
+Call to PxCloth::setGlobalPose() not allowed while simulation is running.
+Call to PxCloth::setLiftCoefficient() not allowed while simulation is running.
+Call to PxCloth::setLinearDragCoefficient() not allowed while simulation is running.
+Call to PxCloth::setLinearInertiaScale() not allowed while simulation is running.
+Call to PxCloth::setMotionConstraintConfig() not allowed while simulation is running.
+Call to PxCloth::setMotionConstraints() not allowed while simulation is running.
+Call to PxCloth::setParticleAccelerations() not allowed while simulation is running.
+Call to PxCloth::setParticles() not allowed while simulation is running.
+Call to PxCloth::setRestOffset() not allowed while simulation is running.
+Call to PxCloth::setRestPositions() not allowed while simulation is running.
+Call to PxCloth::setSelfCollisionDistance() not allowed while simulation is running.
+Call to PxCloth::setSelfCollisionIndices() not allowed while simulation is running.
+Call to PxCloth::setSelfCollisionStiffness() not allowed while simulation is running.
+Call to PxCloth::setSeparationConstraints() not allowed while simulation is running.
+Call to PxCloth::setSimulationFilterData() not allowed while simulation is running.
+Call to PxCloth::setSleepLinearVelocity() not allowed while simulation is running.
+Call to PxCloth::setSolverFrequency() not allowed while simulation is running.
+Call to PxCloth::setStiffnessFrequency() not allowed while simulation is running.
+Call to PxCloth::setStretchConfig() not allowed while simulation is running.
+Call to PxCloth::setTargetPose() not allowed while simulation is running.
+Call to PxCloth::setTetherConfig() not allowed while simulation is running.
+Call to PxCloth::setVirtualParticles() not allowed while simulation is running.
+Call to PxCloth::setWakeCounter() not allowed while simulation is running.
+Call to PxCloth::setWindVelocity() not allowed while simulation is running.
+Call to PxCloth::wakeUp() not allowed while simulation is running.
+CcdContactModifyCallback
+CcdMaxPasses
+CcdMaxSeparation
+CentrifugalInertiaScale
+ChildPose
+Children
+ClientBehaviorFlags
+CloseHandle
+Cloth initialization failed: returned NULL.
+Cloth not registered: returned NULL.
+ClothFabrics
+ClothFlags
+ClothInterCollisionDistance
+ClothInterCollisionNbIterations
+ClothInterCollisionStiffness
+Cloths
+Collision.fluidCollision
+Collision.mergeResults
+CollisionConvexMasks
+CollisionMassScale
+CollisionNormalBuffer
+CollisionNormals
+CollisionPlanes
+CollisionSpherePairs
+CollisionSpheres
+CollisionTriangles
+CollisionVelocityBuffer
+ColumnScale
+CompanyName
+CompressedContactSize
+CompressionLimit
+ConcreteTypeName
+Concurrent API write call or overlapping API read and write call detected during %s from thread %d! Note that write operations to the SDK must be sequential, i.e., no overlap with other write or read calls, else the resulting behavior is undefined. Also note that API writes during a callback function are not permitted.
+Constraint: could not allocate low-level resources.
+ConstraintBufferCapacity
+ConstraintCore
+ConstraintSim
+Constraints
+ContactBufferCapacity
+ContactModifyCallback
+ContactOffset
+ContactReportStreamBufferSize
+ContactReportThreshold
+ContactStreamSize
+Contacts
+ConvexEdgeThreshold
+ConvexMesh
+ConvexMeshes
+Copyright (C) 2016 NVIDIA Corporation
+CpuDispatcher
+CreateFileMappingA
+D#BPA#
+D$0fff
+D$0tTA
+D$8@8kPu
+D$@90s
+D$@HcB@
+D$HA96}8A
+D$HA96}GA
+D$PuIH
+D$PuVH
+D$huVH
+D$xD9(s
+D+l$pM
+D+l$tN
+D+l$xA
+D79FA4BF-177C-4841-8091-4375D311D6A3
+D8d$xu
+D8l$0u
+D9I0vE
+D9I4vRf
+D9I8vLfff
+D9Q0v1f
+D9Q@v-
+D9k4t}A
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\PhysX3PROFILE_x64.pdb
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\Common\src\CmBitMap.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\Common\src\CmFlushPool.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\Common\src\CmPool.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\Common\src\CmPreallocatingPool.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\Common\src\CmPriorityQueue.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\Common\src\CmTmpMem.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelAABB\src\BpBroadPhase.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelAABB\src\BpBroadPhaseMBP.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelAABB\src\BpBroadPhaseSap.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelAABB\src\BpBroadPhaseSapAux.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelAABB\src\BpSimpleAABBManager.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelCloth\src\Allocator.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelCloth\src\SwSolver.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelDynamics\include\DyContext.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelDynamics\include\DyThresholdTable.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelDynamics\src\DyArticulationHelper.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelDynamics\src\DyConstraintPartition.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelDynamics\src\DyDynamics.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelDynamics\src\DySolverControl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelDynamics\src\DySolverControlPF.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelParticles\src\PtCollision.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelParticles\src\PtContextCpu.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelParticles\src\PtDynamics.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelParticles\src\PtParticleData.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelParticles\src\PtParticleSystemSimCpu.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevelParticles\src\PtSpatialHash.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\API\include\PxsMaterialManager.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\common\include\utils\PxcScratchAllocator.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\common\include\utils\PxcThreadCoherentCache.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\common\src\pipeline\PxcNpContactPrepShared.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\common\src\pipeline\PxcNpMemBlockPool.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\software\include\PxsCCD.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\software\include\PxsDefaultMemoryManager.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\software\src\PxsCCD.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\software\src\PxsContext.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\software\src\PxsDefaultMemoryManager.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\LowLevel\software\src\PxsNphaseImplementationContext.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpActorTemplate.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpAggregate.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpArticulation.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpArticulationLink.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpBatchQuery.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpFactory.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpMaterial.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpPhysics.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpReadCheck.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpRigidDynamic.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpRigidStatic.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpScene.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpSceneQueries.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpSerializerAdapter.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpShape.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpShapeManager.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpSpatialIndex.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpVolumeCache.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\NpWriteCheck.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\PvdMetaDataPvdBinding.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\buffering\ScbActor.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\buffering\ScbCloth.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\buffering\ScbParticleSystem.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\buffering\ScbParticleSystem.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\buffering\ScbScene.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\buffering\ScbScenePvdClient.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\buffering\ScbShape.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\cloth\NpCloth.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\cloth\NpClothFabric.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\gpu\NpPhysicsGpu.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysX\src\particles\NpParticleFluidReadData.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SceneQuery\src\SqAABBPruner.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SceneQuery\src\SqAABBTree.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SceneQuery\src\SqAABBTreeBuild.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SceneQuery\src\SqBucketPruner.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SceneQuery\src\SqExtendedBucketPruner.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SceneQuery\src\SqIncrementalAABBPrunerCore.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SceneQuery\src\SqIncrementalAABBTree.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SceneQuery\src\SqPruningPool.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SceneQuery\src\SqPruningStructure.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SceneQuery\src\SqSceneQueryManager.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\ScArticulationSim.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\ScBodyCore.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\ScConstraintProjectionTree.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\ScConstraintSim.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\ScElementSim.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\ScNPhaseCore.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\ScScene.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\ScSimulationController.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\cloth\ScClothCore.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\cloth\ScClothSim.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\particles\ScParticleSystemSim.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsArray.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsMutex.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsPool.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsSList.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsSort.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsSync.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\task\src\TaskManager.cpp
+D;G@s{ff
+D;L$|D
+D;W safff
+D;d$\s
+D;d$`s
+D;d$`s&A
+D;d$ds
+D;d$xD
+D;l$tD
+Damping
+DampingCoefficient
+Densities
+DirtyShapeUpdatesTask
+DisableThreadLibraryCalls
+Distance
+DominanceGroup
+DragCoefficient
+DriveType
+Dropping collision box due to 32 plane limit
+Dropping collision capsule due to 32 capsule limit
+Dropping collision capsule due to 32 sphere limit
+Dropping collision convex due to 32 plane limit
+Dropping collision plane due to 32 plane limit
+Dropping collision sphere due to 32 sphere limit
+Dy::ArticulationCore
+Dy::ArticulationJointCore
+DynamicFriction
+DynamicStructure
+DynamicTreeRebuildRateHint
+Dynamics.parallelSolve
+Dynamics.solveGroup
+Dynamics.solver
+Dynamics.solverMergeResults
+Dynamics.solverQueueTasks
+Dynamics.updateKinematics
+Dynamics.updateVelocities
+E9"v)f
+E97}?A
+E97}DA
+E97}NA
+E9H@vA
+E;|$ L
+E@HcxHI
+EXfE9M
+Enumeration Value
+ExternalAcceleration
+ExternalCompliance
+ExternalDriveIterations
+F B3D9
+F(H+N H
+F8D98|
+FL t/A
+FP9GPv
+Fabric
+FaceIndex
+Failed to allocate memory for filter shader data!
+Failed to create context!
+FileDescription
+FileVersion
+FilterCallback
+FilterShader
+FilterShaderData
+FilterShaderDataSize
+Filtering: eCALLBACK set but no filter callback defined.
+FinalizeUpdateTask
+FlagsBuffer
+ForceStreamCapacity
+ForceUpdates
+Format
+FoundLostPairsCapacity
+FrictionCoefficient
+FrictionCombineMode
+FrictionOffsetThreshold
+FrictionType
+G 9G4uM
+G% tSH
+G%@usI
+G0;W4t
+G8;oXr
+GL t/A
+GPU Bp pipeline failed, switching to software
+GPU cloth creation failed. Falling back to CPU implementation.
+GPU cloth pipeline failed, switching to software
+GPU operation failed. No PxCudaContextManager available.
+GPU operation failed. PhysXGpu dll unavailable.
+GPU operation failed. PxSceneGpu creation unsuccessful.
+GPU particle system creation failed. Falling back to CPU implementation.
+GPU solver pipeline failed, switching to software
+GXD9G\u
+Geometry
+GeometryType
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetModuleHandleA
+GetModuleHandleW
+GetProcAddress
+GetStartupInfoW
+GetSystemTimeAsFileTime
+GlobalPose
+Global\PH71828182845_%x
+GpuComputeVersion
+GpuDispatcher
+GpuDynamicsConfig
+GpuMaxNumPartitions
+Gravity
+GridSize
+Gu::GeometryUnion
+H SATH
+H UVAUAVH
+H UVWAUAVH
+H WAVH
+H+\$HH
+H9N@tT@
+H9N@td@
+H9\$Pu
+H9k8uS
+H9o(t2
+H9x0u H
+HA]A\^]
+HA^_^[
+HA_A^A]A\_[
+HA_A^A]A\_^[]
+HA_A^A]A\_^][
+HA__^[
+HH9JH~
+HL9JLv8A
+HP9JPs
+HX9JXs
+HalfExtents
+HalfHeight
+HdA9Hdr
+HeapCapacity
+Height
+HeightField
+HeightFieldFlags
+HeightFields
+HeightScale
+HullPolygons
+I9N@td@
+I9[@tJ
+IP9JPs
+I`9A\A
+Id9Jds
+Illegal write call detected in %s from thread %d during split fetchResults! Note that write operations to the SDK are not permitted between the start of fetchResultsStart() and end of fetchResultsFinish(). Behavior will be undefined. 
+Impact
+InboundJoint
+IndexBase
+InertiaScale
+InitializeSListHead
+Inserting object failed: Object type not supported for buildObjectFromData.
+InternalCompliance
+InternalDriveIterations
+InternalFaceIndex[0]
+InternalFaceIndex[1]
+InternalName
+InvMass
+InvWeight
+IsDebuggerPresent
+IsExclusive
+IsProcessorFeaturePresent
+IsSleeping
+IsValid
+J0;B8H
+JD:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\SimulationController\src\cloth\ScClothFabricCore.cpp
+JP;BXI
+JTA;JXA
+JTA;JXH
+Joints
+K SUVWAVH
+K UVWATAUAVAWH
+K VWAVH
+K(I9[0tPH
+K(M9C0tVH
+KERNEL32.dll
+KHL9#u.
+KinematicTarget
+K|A;q0
+L$ SAVH
+L$ SUVWAWH
+L$ SUWATAUAVAWH
+L$ SVWATH
+L$ SVWH
+L$ UATAUAVAWH
+L$ UVWATAUAVAWH
+L$ UWAUAVAWH
+L$ WATAUAVAWH
+L$0t`A
+L$PA96}@A
+L$PM9S0tYI
+L$XH9Y`t
+L$`fD;|$D
+L$hA96}LA
+L9L$@t
+L9gPt!H
+L;l$pu
+Leaving %s on thread %d, an API overlapping write on another thread was detected.
+Leaving %s on thread %d, an overlapping API read or write by another thread was detected.
+LegalCopyright
+Length
+Limits
+LinearDamping
+LinearDragCoefficient
+LinearInertiaScale
+LinearVelocity
+List for collecting constraint projection roots could not be allocated. No projection will take place.
+LoadLibraryA
+Loading cloth fabric failed: mismatching version of cloth fabric stream.
+LocalCenterOfMass
+LocalInertia
+LocalPose
+M9g(tbA
+MBP::addRegion: max number of regions reached.
+MBP::removeRegion: invalid handle.
+MapViewOfFile
+MassSpaceInertiaTensor
+MassSpaceInvInertiaTensor
+MaterialCore
+MaterialIndex[0]
+MaterialIndex[1]
+MaterialIndices
+Materials
+MaxAngularVelocity
+MaxBiasCoefficient
+MaxContactImpulse
+MaxDepenetrationVelocity
+MaxMotionDistance
+MaxNbActors
+MaxNbAggregates
+MaxNbBodies
+MaxNbBroadPhaseOverlaps
+MaxNbConstraints
+MaxNbContactDataBlocks
+MaxNbContactDataBlocksUsed
+MaxNbDynamicShapes
+MaxNbObjectsPerRegion
+MaxNbRegions
+MaxNbStaticShapes
+MaxParticles
+MaxProjectionIterations
+MeshFlags
+MinCCDAdvanceCoefficient
+MinResponseThreshold
+MotionConstraintConfig
+MotionConstraints
+N8fD;N
+NVIDIA Corporation
+NbActiveConstraints
+NbActiveDynamicBodies
+NbActiveKinematicBodies
+NbAggregates
+NbArticulations
+NbAxisSolverConstraints
+NbBroadPhaseAdds
+NbBroadPhaseRemoves
+NbCCDPairs
+NbColumns
+NbContactDataBlocks
+NbDiscreteContactPairs
+NbDiscreteContactPairsTotal
+NbDiscreteContactPairsWithCacheHits
+NbDiscreteContactPairsWithContacts
+NbDynamicBodies
+NbLostPairs
+NbLostTouches
+NbModifiedContactPairs
+NbNewPairs
+NbNewTouches
+NbParticles
+NbPartitions
+NbRows
+NbShapes
+NbStaticBodies
+NbTriangles
+NbTriggerPairs
+NbValidParticles
+No GPU dispatcher
+Non-root articulation link must have valid parent pointer!
+NonTrackedAlloc
+Normal
+NormalForce
+NormalForceValid
+NpActor
+NpActor::setAggregate() failed
+NpAggregate
+NpArticulation
+NpArticulationJoint
+NpArticulationLink
+NpArticulationLinkArray
+NpCloth
+NpClothFabric
+NpClothFabric: double deletion detected!
+NpConnector
+NpConnectorArray
+NpConstraint
+NpContactCallbackTask
+NpInternalShapeFlags
+NpMaterial
+NpParticleFluid
+NpParticleFluidReadData
+NpParticleSystem
+NpRigidDynamic
+NpRigidStatic
+NpScene.collide
+NpScene.completion
+NpScene.execution
+NpScene.solve
+NpScene::visualize
+NpSceneQueries.sceneQueriesDynamicPrunerUpdate
+NpSceneQueries.sceneQueriesStaticPrunerUpdate
+NpShape
+NpShapeManager
+NumVertices
+O8fD!Y
+OHfD9y
+ObjectRef
+OnOverlapCreatedTask
+OriginalFilename
+OverlapFilterTask
+Overlapping API read and write call detected during %s from thread %d! Note that read operations to the SDK must not be overlapped with write calls, else the resulting behavior is undefined.
+OwnerClient
+P 9JLv8A
+P)9Q8r
+PA^_^H
+PA^_^][
+PA_A^A\_]
+PA_A^A]A\_^[H
+PA_A^A]A\_^]
+PA_A^A]A\_^]H
+PA_A^A]_]
+PA_A^]
+PA_A^_
+PD;A0r
+PD;A8r
+PH71828182845_%x
+PROFILE
+PVD.createPVDInstance
+PVD.originShift
+PVD.releasePVDInstance
+PVD.sceneUpdate
+PVD.updateCloths
+PVD.updateContacts
+PVD.updateJoints
+PVD.updatePVDProperties
+PVD.updatePariclesAndFluids
+PXScene::fetchResultsStart: fetchResultsStart() called illegally! It must be called after advance() or simulate()
+Parent
+ParentPose
+Particle data read not allowed while simulation is running.
+Particle fluid creation failed. Use PxRegisterParticles to register particle module: returned NULL.
+Particle fluid initialization failed: returned NULL.
+Particle operations are not allowed while simulation is running.
+Particle system creation failed. Use PxRegisterParticles to register particle module: returned NULL.
+Particle system initialization failed: returned NULL.
+ParticleAccelerations
+ParticleBaseFlags
+ParticleBuffer
+ParticleFluids
+ParticleIndices
+ParticleMass
+ParticleReadDataFlags
+ParticleSim.endStep
+ParticleSim.shapesUpdateProcessing
+ParticleSim.startStep
+ParticleSystems
+Particles
+ParticlesGpuMeshCacheHitrate
+ParticlesGpuMeshCacheSize
+ParticlesGpuMeshCacheUsed
+PatchStreamSize
+PeakConstraintMemory
+PhaseType
+Phases
+PhysX
+PhysX3 64bit Dynamic Link Library
+PhysX3Common
+PhysX3CommonPROFILE_x64.dll
+PhysX3GpuPROFILE_x64.dll
+PhysX3PROFILE_x64.dll
+PhysX3_x64
+PhysX3_x64.dll
+PhysXUpdateLoader64.dll
+Physics
+Points
+PolygonIndexes
+Position
+PositionBuffer
+Positions
+PostThirdPassTask
+PreviousParticles
+PreviousTimeStep
+ProductName
+ProductVersion
+Profile
+ProjectionPlane
+PrunerStructure::build: Actor already assigned to a scene!
+PrunerStructure::build: Provided actor has already a pruning structure!
+PrunerStructure::build: Provided actor has no scene query shape!
+PrunerStructure::build: Provided actor is not a rigid actor!
+PrunerStructure::exportExtraData: Pruning structure is invalid!
+PrunerStructure::getRigidActors: Pruning structure is invalid!
+PrunerStructure::importExtraData: Pruning structure is invalid!
+Pt::Batcher::collPrep
+Pt::Batcher::collisionCpu
+Pt::Batcher::dynamicsCpu
+Pt::Batcher::shapeGen
+Pt::Dynamics.mergeDensity
+Pt::Dynamics.mergeForce
+Pt::Dynamics.sph
+Pt::Particle
+Pt::ParticleData
+Pt::ParticleFlags
+Pt::ParticleSystemParameter
+Pt::ParticleSystemSimCpu.collisionFinalization
+Pt::ParticleSystemSimCpu.collisionUpdate
+Pt::ParticleSystemSimCpu.dynamicsUpdate
+Pt::ParticleSystemSimCpu.packetShapesFinalization
+Pt::ParticleSystemSimCpu.packetShapesUpdate
+Pt::ParticleSystemSimCpu.spatialHashUpdateSections
+PtrTable
+PvdBool
+PvdContact
+PvdF32
+PvdHullPolygonData
+PvdOverlap
+PvdPositionAndRadius
+PvdRaycast
+PvdSqHit
+PvdSweep
+PvdU16
+PvdU32
+PvdU64
+PvdUserRenderer
+PxActor
+PxActor::getWorldBounds(): Can't access particle world bounds during simulation without enabling bulk buffering.
+PxActorFlags
+PxAddCollectionToPhysics
+PxAggregate
+PxAggregate: can't add actor to aggregate, actor already belongs to a scene
+PxAggregate: can't add actor to aggregate, actor already belongs to an aggregate
+PxAggregate: can't add actor to aggregate, max number of actors reached
+PxAggregate: can't add articulation link to aggregate, only whole articulations can be added
+PxAggregate: can't add articulation links, max number of actors reached
+PxAggregate: can't add articulation to aggregate, articulation already belongs to a scene
+PxAggregate: can't add articulation to aggregate, articulation already belongs to an aggregate
+PxAggregate: can't remove actor, actor doesn't belong to aggregate
+PxAggregate: can't remove articulation link, only whole articulations can be removed
+PxAggregate: can't remove articulation, articulation doesn't belong to aggregate
+PxAggregateGeneratedValues
+PxArticulation
+PxArticulationGeneratedValues
+PxArticulationJoint
+PxArticulationJointGeneratedValues
+PxArticulationLink
+PxArticulationLink::release(): Only leaf articulation links can be released. Release call failed
+PxArticulationLinkGeneratedValues
+PxArticulationLinkUpdateBlock
+PxBase
+PxBaseFlags
+PxBatchConstraints
+PxBatchQuery::execute: Another thread is still adding queries to this batch
+PxBatchQuery::execute: This batch is already executing
+PxBatchQuery::overlap: This batch is still executing, skipping query.
+PxBatchQuery::raycast: This batch is still executing, skipping query.
+PxBatchQuery::release: This batch is still executing, skipping release
+PxBatchQuery::setUserMemory: This batch is still executing, skipping setUserMemory
+PxBatchQuery::sweep: This batch is still executing, skipping query.
+PxBounds3
+PxBoxGeometry
+PxBoxGeometryGeneratedValues
+PxCapsuleGeometry
+PxCapsuleGeometryGeneratedValues
+PxClientID
+PxCloth
+PxClothFabric
+PxClothFabricGeneratedValues
+PxClothFabricPhase
+PxClothFlags
+PxClothGeneratedValues
+PxClothParticle
+PxClothParticleData access through PxCloth::lockParticleData() while its still locked by last call.
+PxClothStretchConfig
+PxClothTetherConfig
+PxCombineMode::Enum
+PxConstraint
+PxConstraint: Add to rigid actor 0: Constraint already added
+PxConstraint: Add to rigid actor 1: Constraint already added
+PxConstraintConnector
+PxConstraintFlags
+PxConstraintGeneratedValues
+PxConstraintInvMassScale
+PxConstraintProject
+PxConstraintSolverPrep
+PxConstraintVisualize
+PxConstructSolverBodies
+PxConstructStaticSolverBody
+PxConvexMesh
+PxConvexMeshGeometry
+PxConvexMeshGeometryGeneratedValues
+PxCreateBasePhysics
+PxCreateContactConstraints
+PxCreateCudaContextManager
+PxCreateJointConstraints
+PxCreateJointConstraintsWithShaders
+PxCreatePhysXGpu
+PxDominanceGroup
+PxFilterData
+PxFoundation
+PxFoundationPROFILE_x64.dll
+PxGenerateContacts
+PxGeometry
+PxGetFoundation
+PxGetPhysics
+PxGetPhysicsBinaryMetaData
+PxGetProfilerCallback
+PxGetSuggestedCudaDeviceOrdinal
+PxHeightField
+PxHeightFieldDescGeneratedValues
+PxHeightFieldGeometry
+PxHeightFieldGeometryGeneratedValues
+PxHeightFieldSample
+PxIntegrateSolverBodies
+PxMat33
+PxMaterial
+PxMaterial::setRestitution: Invalid value %f was clamped to [0,1]!
+PxMaterialFlags
+PxMaterialGeneratedValues
+PxMeshScale
+PxParticleBase
+PxParticleBase: Apply forces
+PxParticleBase::createParticles()
+PxParticleBase::lockParticleReadData()
+PxParticleBase::releaseParticles()
+PxParticleBase::resetFiltering: This method has been deprecated!
+PxParticleBase::setPositions()
+PxParticleBase::setRestOffsets()
+PxParticleBase::setVelocities()
+PxParticleBaseFlag::ePER_PARTICLE_REST_OFFSET flag is not modifiable. Operation ignored.
+PxParticleDeviceExclusive::addLaunchTaskDependent
+PxParticleDeviceExclusive::enable is not allowed for non PxParticleBaseFlag::eGPU particle systems.
+PxParticleDeviceExclusive::enable is not allowed to be called if the particle system is not in a scene.
+PxParticleDeviceExclusive::getCudaStream
+PxParticleDeviceExclusive::getLaunchTask
+PxParticleDeviceExclusive::getReadWriteCudaBuffers
+PxParticleDeviceExclusive::setFlags
+PxParticleDeviceExclusive::setValidParticleRange
+PxParticleFluid
+PxParticleFluidGeneratedValues
+PxParticleGpu::createConvexMeshMirror()
+PxParticleGpu::createHeightFieldMirror()
+PxParticleGpu::createTriangleMeshMirror()
+PxParticleGpu::getTriangleMeshCacheStatistics()
+PxParticleGpu::releaseConvexMeshMirror()
+PxParticleGpu::releaseHeightFieldMirror()
+PxParticleGpu::releaseTriangleMeshMirror()
+PxParticleGpu::setExplicitCudaFlushCountHint()
+PxParticleGpu::setTriangleMeshCacheSizeHint()
+PxParticleReadData access through %s while its still locked by last call of %s.
+PxParticleSystem
+PxParticleSystemGeneratedValues
+PxPhysics
+PxPlane
+PxPlaneGeometry
+PxPruningStructure
+PxPvdSDK
+PxPvdSDKPROFILE_x64.dll
+PxQuat
+PxReal
+PxRegisterArticulations
+PxRegisterCloth
+PxRegisterHeightFields
+PxRegisterLegacyHeightFields
+PxRegisterParticles
+PxRegisterPhysicsSerializers
+PxRigidActor
+PxRigidActor::attachShape: Actor is part of a pruning structure, pruning structure is now invalid!
+PxRigidActor::detachShape: Actor is part of a pruning structure, pruning structure is now invalid!
+PxRigidActor::detachShape: shape is not attached to this actor!
+PxRigidActor::release: Actor is part of a pruning structure, pruning structure is now invalid!
+PxRigidBody
+PxRigidBodyFlags
+PxRigidDynamic
+PxRigidDynamic: setting kinematic target failed, not enough memory.
+PxRigidDynamic::setGlobalPose: Actor is part of a pruning structure, pruning structure is now invalid!
+PxRigidDynamicGeneratedValues
+PxRigidDynamicUpdateBlock
+PxRigidStatic
+PxRigidStatic::setGlobalPose: Actor is part of a pruning structure, pruning structure is now invalid!
+PxRigidStaticGeneratedValues
+PxScene
+PxScene::addActor(): Actor already assigned to a scene. Call will be ignored!
+PxScene::addActor(): Individual articulation links can not be added to the scene
+PxScene::addActor(): actor is in a pruning structure and cannot be added to a scene directly, use addActors(const PxPruningStructure& )
+PxScene::addActors() not allowed while simulation is running.
+PxScene::addActors(): Actor already assigned to a scene. Call will be ignored!
+PxScene::addActors(): Provided pruning structure is not valid.
+PxScene::addActors(): actor is in a pruning structure and cannot be added to a scene directly, use addActors(const PxPruningStructure& )
+PxScene::addAggregate(): Aggregate already assigned to a scene. Call will be ignored!
+PxScene::addArticulation(): Articulation already assigned to a scene. Call will be ignored!
+PxScene::addArticulation(): Articulation link with zero mass added to scene; defaulting mass to 1
+PxScene::addArticulation(): Articulation link with zero moment of inertia added to scene; defaulting inertia to (1,1,1)
+PxScene::addArticulation(): Articulations are not currently supported when PxSceneFlag::eENABLE_GPU_DYNAMICS is set!
+PxScene::addBroadPhaseRegion() not allowed while simulation is running. Call will be ignored.
+PxScene::addBroadPhaseRegion(): region bounds are empty. Call will be ignored.
+PxScene::addParticleSystem() failed.
+PxScene::addRigidActors(): articulation link not permitted
+PxScene::advance: advance() called illegally! advance() needed to be called after fetchCollision() and before fetchResult()!!
+PxScene::collide: collide() called illegally! If it isn't the first frame, collide() needed to be called between fetchResults() and fetchCollision(). Otherwise, collide() needed to be called before fetchCollision()
+PxScene::fetchCollision: fetchCollision() should be called after collide() and before advance()!
+PxScene::fetchQueries: fetchQueries() called illegally! It must be called after sceneQueriesUpdate()
+PxScene::fetchResults()
+PxScene::fetchResults: fetchResults() called illegally! It must be called after advance() or simulate()
+PxScene::fetchSceneQueries was not called!
+PxScene::flushQueryUpdates(): This call is not allowed while the simulation is running. Call will be ignored
+PxScene::flushSimulation(): This call is not allowed while the simulation is running. Call will be ignored
+PxScene::getActiveActors() not allowed while simulation is running. Call will be ignored.
+PxScene::getActiveTransforms() not allowed while simulation is running. Call will be ignored.
+PxScene::getRenderBuffer() not allowed while simulation is running.
+PxScene::getSimulationStatistics() not allowed while simulation is running. Call will be ignored.
+PxScene::lockWrite() detected after a PxScene::lockRead(), lock upgrading is not supported, behaviour will be undefined.
+PxScene::release(): Scene is still being simulated! PxScene::fetchResults() is called implicitly.
+PxScene::removeActor(): Actor
+PxScene::removeActor(): Individual articulation links can not be removed from the scene
+PxScene::removeActors(): Actor
+PxScene::removeAggregate(): Aggregate
+PxScene::removeArticulation(): Articulation
+PxScene::removeBroadPhaseRegion() not allowed while simulation is running. Call will be ignored.
+PxScene::resetFiltering(): only PxParticleBase and PxRigidActor support this operation!
+PxScene::setBroadPhaseCallback() not allowed while simulation is running. Call will be ignored.
+PxScene::setCCDContactModifyCallback() not allowed while simulation is running. Call will be ignored.
+PxScene::setCCDMaxPasses() not allowed while simulation is running. Call will be ignored.
+PxScene::setClothInterCollisionDistance() not allowed while simulation is running. Call will be ignored.
+PxScene::setClothInterCollisionNbIterations() not allowed while simulation is running. Call will be ignored.
+PxScene::setClothInterCollisionStiffness() not allowed while simulation is running. Call will be ignored.
+PxScene::setContactModifyCallback() not allowed while simulation is running. Call will be ignored.
+PxScene::setFilterShaderData() not allowed while simulation is running. Call will be ignored.
+PxScene::setSimulationEventCallback() not allowed while simulation is running. Call will be ignored.
+PxScene::shiftOrigin() failed for particle system.
+PxScene::shiftOrigin() not allowed while simulation is running. Call will be ignored.
+PxScene::simulate: Simulation is still processing last simulate call, you should call fetchResults()!
+PxScene::sweep(): first geometry object parameter must be sphere, capsule, box or convex geometry.
+PxScene::unlockRead() called without matching call to PxScene::lockRead(), behaviour will be undefined.
+PxScene::unlockWrite() called without matching call to PxScene::lockWrite(), behaviour will be undefined.
+PxSceneDescGeneratedValues
+PxSerializerDefaultAdapter
+PxSetPhysXDelayLoadHook
+PxSetPhysXGpuLoadHook
+PxShape
+PxShape::getMaterialFromInternalFaceIndex received 0xFFFFffff as input - returning NULL.
+PxShape::setFlag(s): shapes cannot simultaneously be trigger shapes and simulation shapes.
+PxShape::setFlag(s): triangle mesh and heightfield triggers are not supported!
+PxShape::setFlag(s): triangle mesh, heightfield and plane shapes can only be simulation shapes if part of a PxRigidStatic!
+PxShape::setFlag: Shape is a part of pruning structure, pruning structure is now invalid!
+PxShape::setGeometry(): Invalid geometry type. Changing the type of the shape is not supported.
+PxShape::setGeometry: Shape is a part of pruning structure, pruning structure is now invalid!
+PxShape::setLocalPose: Shape is a part of pruning structure, pruning structure is now invalid!
+PxShape::setMaterials() failed. Out of memory. Call will be ignored.
+PxShapeFlags
+PxShapeGeneratedValues
+PxSimulationStatisticsGeneratedValues
+PxSolveConstraints
+PxSpatialLocationCallback: distance may not be extended.
+PxSphereGeometry
+PxSphereGeometryGeneratedValues
+PxTask dispatched twice
+PxTolerancesScaleGeneratedValues
+PxTransform
+PxTriangleMesh
+PxTriangleMeshGeometry
+PxTriangleMeshGeometryGeneratedValues
+PxType
+PxUnregisterPhysicsSerializers
+PxVec3
+PxVec4
+PxVolumeCache: unspecified volume geometry. Reverting to uncached scene query.
+PxVolumeCache::fill(): Fallback memory allocation failed, mMaxShapeCount = %d. Try reducing the cache size.
+PxVolumeCache::fill(): unsupported cache volume geometry type.
+PxsBodyCore
+PxsContext.CCDAdvance
+PxsContext.CCDSweep
+PxsContext.contactManagerDiscreteUpdate
+PxsContext.postCCDAdvance
+PxsContext.postCCDDepenetrate
+PxsContext.postCCDSweep
+PxsDynamics.createFinalizeContacts
+PxsDynamics.createForceChangeThresholdStream
+PxsDynamics.parallelSolver
+PxsDynamics.preIntegrate
+PxsDynamics.solverConstraintPartition
+PxsDynamics.solverConstraintPostProcess
+PxsDynamics.solverCreateFinalizeConstraints
+PxsDynamics.solverEnd
+PxsDynamics.solverSetupSolve
+PxsDynamics.solverStart
+PxsNphaseImplementationContext.appendContactManagersFallback
+PxsRigidCore
+PxsShapeCore
+Q 9JLv8A
+QLA9PLv
+QUERY_LINEAR_CAPSULE_SWEEP_CLOSEST_OBJECT
+QUERY_LINEAR_CONVEX_SWEEP_CLOSEST_OBJECT
+QUERY_LINEAR_OBB_SWEEP_CLOSEST_OBJECT
+QUERY_OVERLAP_AABB_ALL_OBJECTS
+QUERY_OVERLAP_CAPSULE_ALL_OBJECTS
+QUERY_OVERLAP_CONVEX_ALL_OBJECTS
+QUERY_OVERLAP_OBB_ALL_OBJECTS
+QUERY_OVERLAP_SPHERE_ALL_OBJECTS
+QUERY_RAYCAST_ALL_OBJECTS
+QUERY_RAYCAST_ANY_OBJECT
+QUERY_RAYCAST_CLOSEST_OBJECT
+Q\;QXu"H
+Q\;QXu#H
+QueryFilterData
+QueryPerformanceCounter
+R 9|$x
+RTreeTriangleMesh
+Radius
+RefCountable
+ReferenceCount
+RequiredContactConstraintMemory
+RestOffset
+RestOffsetBuffer
+RestOffsets
+RestParticleDistance
+RestPositions
+Restitution
+RestitutionCombineMode
+Restvalues
+RigidActors
+RigidBody::setRigidBodyFlag: dynamic meshes/planes/heightfields are not supported!
+RigidBody::setRigidBodyFlag: eENABLE_CCD can't be raised as the same time as eENABLE_SPECULATIVE_CCD! eENABLE_SPECULATIVE_CCD will be ignored.
+RigidBody::setRigidBodyFlag: kinematic articulation links are not supported!
+RigidBody::setRigidBodyFlag: kinematic bodies with CCD enabled are not supported! CCD will be ignored.
+RigidBodyFlags
+RigidDynamicLockFlags
+RigidDynamics
+RigidStatics
+Root articulation link must have NULL parent pointer!
+Rotation
+RowScale
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+S0H9Cxt
+SATAUAVH
+SATAUAWH
+SATAUH
+SATAVAWH
+SAUAVH
+SUATAVAWH
+SUAVAWH
+SUVATAUAVAWH
+SUVATAVAWH
+SUVAVAWH
+SUVAVH
+SUVWATAUAVAWH
+SUVWATAUAWH
+SUVWATAVAWH
+SUVWATH
+SUVWAUAVAWH
+SUVWAUAWH
+SUVWAUH
+SUVWAVH
+SUVWAWH
+SUWAUAWH
+SUWAVAWH
+SVWATAUAVAWH
+SVWATAUH
+SVWATAVAWH
+SVWAUAVAWH
+SVWAVH
+SVWAWH
+SWATAUAVAWH
+Samples
+SanityBounds
+Sc::ActorCore
+Sc::BodyCore
+Sc::ClothBulkData
+Sc::ClothCore
+Sc::ClothFabricBulkData
+Sc::ClothFabricCore
+Sc::ParticleSystemCore
+Sc::RigidCore
+Sc::Scene.islandLostTouches
+Sc::Scene.processNarrowPhaseLostTouchEvents
+Sc::Scene::finishBroadPhase
+Sc::Scene::finishBroadPhase2
+Sc::Scene::processLostTouchPairs
+Sc::StaticCore
+ScNPhaseCore.mergeProcessedTriggerInteractions
+ScNPhaseCore.triggerInteractionWork
+ScParticleSystemSim.prepareCollisionInput
+ScScene.PxgUpdateBodyAndShapeStatusTask
+ScScene.UpdatProjectedPoseTask
+ScScene.advanceStep
+ScScene.afterIntegration
+ScScene.afterIntegrationTask
+ScScene.beforeSolver
+ScScene.broadPhase
+ScScene.ccdBroadPhase
+ScScene.ccdBroadPhaseAABB
+ScScene.clothPreprocessing
+ScScene.collideStep
+ScScene.constraintProjection
+ScScene.constraintProjectionWork
+ScScene.destroyManagers
+ScScene.fetchPatchEventsTask
+ScScene.finalizationPhase
+ScScene.islandGen
+ScScene.islandInsertion
+ScScene.lostTouchReports
+ScScene.particlePostCollPrep
+ScScene.particlePostShapeGen
+ScScene.postBroadPhase
+ScScene.postBroadPhase2
+ScScene.postBroadPhase3
+ScScene.postCCDPass
+ScScene.postIslandGen
+ScScene.postNarrowPhase
+ScScene.postSolver
+ScScene.postThirdPassIslandGenTask
+ScScene.preRigidBodyNarrowPhase
+ScScene.preallocateContactManagers
+ScScene.processLostContact
+ScScene.processLostContact2
+ScScene.processLostContact3
+ScScene.processLostSolverPatchesTask
+ScScene.processNPLostTouchEvents
+ScScene.processNpLostTouchTask
+ScScene.registerContactManagers
+ScScene.registerInteractions
+ScScene.registerSceneInteractions
+ScScene.rigidBodyNarrowPhase
+ScScene.rigidBodySolver
+ScScene.secondPassNarrowPhase
+ScScene.setEdgesConnectedTask
+ScScene.unblockNarrowPhase
+ScScene.unregisterInteractions
+ScScene.updateBodiesAndShapes
+ScScene.updateCCDMultiPass
+ScScene.updateCCDSinglePass
+ScScene.updateCCDSinglePassStage2
+ScScene.updateCCDSinglePassStage3
+ScScene.updateDynamics
+ScScene.updateSimulationController
+ScScene.wakeInteractions
+Scale invalid.
+Scb::Actor
+Scb::Aggregate
+Scb::Articulation
+Scb::ArticulationJoint
+Scb::Base
+Scb::Body
+Scb::Cloth
+Scb::Constraint
+Scb::ParticleSystem
+Scb::RigidObject
+Scb::RigidStatic
+Scb::Scene
+Scb::Shape
+ScbType::Enum
+Scene.preNarrowPhase
+SceneDesc filterShaderData
+SceneQueries.FilterDataList
+SceneQueries.GeometryList
+SceneQueries.Hits
+SceneQueries.Overlaps
+SceneQueries.PoseList
+SceneQueries.Raycasts
+SceneQueries.Sweeps
+SceneQuery.flushShapes
+SceneQuery.flushUpdates
+SceneQuery.forceDynamicTreeRebuild
+SceneQuery.overlap
+SceneQuery.prepareBuild
+SceneQuery.prunerAddObjects
+SceneQuery.prunerBuildStep
+SceneQuery.prunerCommit
+SceneQuery.prunerFullRebuildAABBTree
+SceneQuery.prunerNewTreeFinalRefit
+SceneQuery.prunerNewTreeFinalize
+SceneQuery.prunerNewTreeFullRefit
+SceneQuery.prunerNewTreeMapping
+SceneQuery.prunerNewTreeRemoveObjects
+SceneQuery.prunerNewTreeSwitch
+SceneQuery.prunerRefitUpdatedAndRemoved
+SceneQuery.prunerRemoveObjects
+SceneQuery.prunerUpdateBucketPruner
+SceneQuery.prunerUpdateObjects
+SceneQuery.raycast
+SceneQuery.sceneQueriesDynamicPrunerUpdate
+SceneQuery.sceneQueriesStaticPrunerUpdate
+SceneQuery.sceneQueryBuildStep
+SceneQuery.sweep
+SceneQueryStaticTimestamp
+SceneQueryUpdateMode
+Scenes
+SelfCollision
+SelfCollisionDistance
+SelfCollisionIndices
+SelfCollisionStiffness
+Separation
+SeparationConstraints
+SeparationTolerance
+SetIndex
+SetUnhandledExceptionFilter
+ShadowBitMap
+ShadowPxsBodyCore
+ShapeCore
+ShapeSim
+Shapes
+Shapes[0]
+Shapes[1]
+SharedShapes
+Sim.ScBeforeSolverTask
+Sim.buildActiveTransforms
+Sim.ccdBroadPhase
+Sim.ccdBroadPhaseAABB
+Sim.ccdBroadPhaseComplete
+Sim.ccdPair
+Sim.checkConstraintBreakage
+Sim.checkForceThresholdContactEvents
+Sim.clearIslandData
+Sim.collideQueueTasks
+Sim.destroyManagers
+Sim.fetchResults
+Sim.fetchResultsStart
+Sim.findInteractionsPtrs
+Sim.fireCallbacksPostSync
+Sim.fireCallbacksPreSync
+Sim.fireCustomFilteringCallbacks
+Sim.fireOutOfBoundsCallbacks
+Sim.integrateKinematicPose
+Sim.lostTouchReports
+Sim.narrowPhase
+Sim.narrowPhaseMerge
+Sim.postIslandGen
+Sim.postNarrowPhaseSecondPass
+Sim.preIslandGen
+Sim.preIslandGen.islandTouches
+Sim.preIslandGen.managerPatchEvents
+Sim.preIslandGen.managerTouchEvents
+Sim.preIslandGen.newTouches
+Sim.preIslandGen.setEdgesConnected
+Sim.processCallbacks
+Sim.processLostOverlaps
+Sim.processLostOverlapsStage2
+Sim.processNewOverlaps
+Sim.processNewOverlaps.createOverlapsNoShapeInteractions
+Sim.processNewOverlaps.islandInsertion
+Sim.processNewOverlaps.registerCms
+Sim.processNewOverlaps.registerInteractions
+Sim.processNewOverlaps.registerInteractionsScene
+Sim.processNewOverlaps.release
+Sim.projectionTreeUpdates
+Sim.queueNarrowPhase
+Sim.resetDependencies
+Sim.sceneFinalization
+Sim.sceneQueriesTaskSetup
+Sim.sceneQueryBuildStep
+Sim.sceneQuerySyncBounds
+Sim.solveQueueTasks
+Sim.stepSetupCollide
+Sim.stepSetupSolve
+Sim.syncState
+Sim.taskFrameworkSetup
+Sim.unregisterInteractions
+Sim.updateCCDSinglePass
+Sim.updateCCDSinglePassStage2
+Sim.updateCCDSinglePassStage3
+Sim.updateDirtyShaders
+Sim.updateForces
+Sim.updateSimulationController
+Sim.visualizeEndStep
+Sim.visualizeStartStep
+SimStateData
+SimpleAABBManager::finalizeUpdate
+SimpleAABBManager::postBroadPhase
+SimpleAABBManager::postBroadPhase - aggregate self-collisions
+SimpleAABBManager::postBroadPhase - out-of-bounds
+SimpleAABBManager::postBroadPhase - post-process
+SimpleAABBManager::postBroadPhase - process actor-aggregate pairs
+SimpleAABBManager::postBroadPhase - process aggregate pairs
+SimpleAABBManager::postBroadPhase - process created pairs
+SimpleAABBManager::postBroadPhase - process deleted pairs
+SimpleAABBManager::updateAABBsAndBP
+SimpleAABBManager::updateAABBsAndBP - add
+SimpleAABBManager::updateAABBsAndBP - remove
+SimpleAABBManager::updateAABBsAndBP - update
+SimpleAABBManager::updateAABBsAndBP - update - bitmap iteration
+SimpleAABBManager::updateAABBsAndBP - update - dirty iteration
+SimpleAABBManager::updateAABBsAndBP - update - sort
+SimulateElapsedTime
+SimulationEventCallback
+SimulationFilterData
+SimulationStatistics
+SleepLinearVelocity
+SleepThreshold
+SolverArticulationUpdateTask
+SolverBatchSize
+SolverFrequency
+SolverIterationCounts
+SpeculativeCCDContactDistanceArticulationUpdateTask
+SpeculativeCCDContactDistanceUpdateTask
+Sq::PruningStructure
+StabilizationThreshold
+StaticFriction
+StaticSim
+StaticStructure
+Stiffness
+StiffnessFrequency
+StiffnessMultiplier
+StretchConfig
+StretchLimit
+String
+StringFileInfo
+StringHandle
+SwingLimit
+SwingLimitContactDistance
+SwingLimitEnabled
+T$ fff
+T$(E97}GA
+T$,D;d$Xs
+T$0A86
+T$0t!H
+T$8;\$4
+T$@9A@u
+T$pF:D8
+TangentialDamping
+TangentialStiffness
+TargetOrientation
+TargetPose
+TargetVelocity
+TaskManager
+TempBufferCapacity
+Temporary memory for trigger pair processing could not be allocated. Trigger overlap tests will not take place.
+TetherConfig
+Thickness
+ThirdPassIslandGenTask
+Timestamp
+ToDefault
+TolerancesScale
+Translation
+TriangleMesh
+TriangleMeshes
+Triangles
+TwistLimit
+TwistLimitContactDistance
+TwistLimitEnabled
+U32Array4
+U<;D$\sX
+UATAUAVAWH
+UATAUAVH
+UATAUAWH
+UATAUH
+UAUAVAWH
+UAUAVH
+UAUAVI
+UAVAWH
+UNDEFINED
+USATAUH
+USAUAVH
+USAUAVI
+USVATAUAVAWH
+USVATH
+USVAUH
+USVAVH
+USVWATAUAVAWH
+USVWATAVAWH
+USVWAUAVAWH
+USVWAUAVH
+USVWAVH
+USWATAUAVAWH
+USWATAUAWH
+USWAUAVAWH
+USWAUH
+UVATAUAVAWH
+UVATAUAVH
+UVATAUAWH
+UVATAUH
+UVAUAVH
+UVAUAWH
+UVAUAWI
+UVWATAUAVAWH
+UVWATAUAVH
+UVWATAUH
+UVWATAVAWH
+UVWATAVH
+UVWATAWH
+UVWAUAVAWH
+UVWAUAWH
+UVWAVAWH
+UVWAVH
+UWATAUAWH
+UWATAVAWH
+UWAUAVAW
+UWAUAVAWH
+UWAUAVH
+UWAUAWH
+UWAVAWH
+U\;D$dsK
+Unable to create broadphase entity because only 32768 shapes are supported
+Unable to create scene.
+Unable to create scene. Task manager creation failed.
+UnhandledExceptionFilter
+Unknown task type
+UnmapViewOfFile
+UpdateCCDBoundsTask
+UserData
+VATAUAVAWH
+VATAUAVH
+VATAUAWH
+VATAUH
+VAUAVAWH
+VAUAVH
+VAVAWH
+VCRUNTIME140.dll
+VS_VERSION_INFO
+VWATAUAVH
+VWATAUAW
+VWATAVAWH
+VWAUAVAWH
+VWAUAVAWL
+ValidParticleBitmap
+ValidParticleRange
+VarFileInfo
+Velocities
+VelocityBuffer
+VerSetConditionMask
+VerifyVersionInfoW
+Version.Bugfix
+Version.Build
+Version.Major
+Version.Minor
+VirtualParticleWeights
+VirtualParticles
+Viscosity
+VisualizationCullingBox
+VoidPtr
+W HcGHA
+W8fD!J
+WATAUAVAWH
+WATAWH
+WAVAWH
+WakeCounter
+WakeCounterResetValue
+Warning: articulation ill-conditioned or under severe stress, joint limit ignored
+Warning: articulation ill-conditioned or under severe stress, tangential spring ignored
+WindDrag
+WindLift
+WindVelocity
+Wrong version: PhysX version is 0x%08x, tried to create 0x%08x
+X USVWATAUAVAWH
+X UVATAUAWH
+X UVAVH
+X UVWATAUAVAWH
+X UVWAVAWH
+X UWATAVAWH
+X UWAVH
+XA^^][H
+XA_A^A\_^]
+XA_A^A]A\^]
+XA_A^A]A\_^[]
+XA_A^A]A\_^][
+XA_A^A]^
+YL!BYL!BYL!BP4
+[ UVAVH
+\$ AVH
+\$ A\_^
+\$ UATAUAVAWH
+\$ UVATAUAVH
+\$ UVATAUAWH
+\$ UVWATAUAVAWH
+\$ UVWH
+\$ UWAVH
+\$ VAVAWH
+\$ VWAVH
+\$ WATAWH
+\$ t8E
+\$@I9nHt!H
+\$@u&I
+\$PuGH
+\$PuQH
+\$XA_A^A]A\_^]
+\$huNH
+\$xM9S0tYI
+]XfA9_
+]l;D$XsWD
+_8+_HH
+_H8_`t)D
+__C_specific_handler
+__std_type_info_destroy_list
+__std_type_info_name
+__stdio_common_vsprintf
+_cexit
+_configure_narrow_argv
+_crt_at_quick_exit
+_crt_atexit
+_debugger_
+_execute_onexit_table
+_fpclass
+_initialize_narrow_environment
+_initialize_onexit_table
+_initterm
+_initterm_e
+_l$pfA
+_purecall
+_register_onexit_function
+_seh_filter_dll
+` UAUAVH
+`.rdata
+`A]A\[
+`A]A\_^[
+`A^A]A\^]
+`A^A]A\_^
+`A^A]]
+`A^A]_^]
+`A_A\_
+`A_A]A\
+`A_A]A\^]
+`A_A]A\_]
+`A_A]_^]
+`A_A^A\][
+`A_A^A\_]
+`A_A^A\_^
+`A_A^A]A\]
+`A_A^A]A\^
+`A_A^A]A\^][H
+`A_A^A]A\_^]
+`A_A^^][
+`A__^][
+actor0
+actor1
+angular
+angular0
+angular1
+angularDamping
+angularVelocity
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-string-l1-1-0.dll
+atan2f
+body2Actor
+body2World
+ccdAdvanceCoefficient
+childPose
+children
+cloth.SwSolver.cpuClothSimulation
+cloth.SwSolver.endSimulation
+cloth.SwSolver.startSimulation
+cloth::SwInterCollision::BroadPhase
+cloth::SwInterCollision::Collide
+cloth::SwInterCollision::PostTransform
+cloth::SwSolver::simulate
+cloth::SwSolverKernel::applyWind
+cloth::SwSolverKernel::collideParticles
+cloth::SwSolverKernel::computeBounds
+cloth::SwSolverKernel::constrainMotion
+cloth::SwSolverKernel::constrainSeparation
+cloth::SwSolverKernel::integrateParticles
+cloth::SwSolverKernel::selfCollideParticles
+cloth::SwSolverKernel::solveFabric
+cloth::SwSolverKernel::solveTethers
+cloth::SwSolverKernel::updateSleepState
+column0
+column1
+column2
+contactOffset
+contactReportThreshold
+createClothFabric() failed, invalid phase type specified
+d$ UAVAWH
+d$h9{0
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\common\src\CmBitMap.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\physx\src\NpActorTemplate.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\physx\src\NpMaterialManager.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\physx\src\NpPhysicsInsertionCallback.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\physx\src\NpPtrTableStorageManager.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\physx\src\NpRigidActorTemplate.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\physx\src\NpRigidBodyTemplate.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\physx\src\buffering\ScbScene.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\physx\src\particles\NpParticleBaseTemplate.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\physx\src\particles\NpParticleFluidReadData.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\simulationcontroller\src\ScContactReportBuffer.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsArray.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsHashInternals.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsSort.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsSortInternals.h
+damping
+density
+distance
+driveType
+dynamicFriction
+e A_A^A]A\_^]
+e(A_A^A]A\_^[]
+e0A_A^A]A\_^]
+eACCELERATION
+eACTOR_AXES
+eADAPTIVE_FORCE
+eARTICULATION_LINK
+eASSUME_NO_INITIAL_OVERLAP
+eAVERAGE
+eBENDING
+eBODY_ANG_VELOCITY
+eBODY_AXES
+eBODY_JOINT_GROUPS
+eBODY_LIN_VELOCITY
+eBODY_MASS_AXES
+eBROKEN
+eBUILD_DISABLED_COMMIT_DISABLED
+eBUILD_ENABLED_COMMIT_DISABLED
+eBUILD_ENABLED_COMMIT_ENABLED
+eCAPSULE
+eCCD_PAIRS
+eCLOTH
+eCLOTH_BENDING
+eCLOTH_HORIZONTAL
+eCLOTH_SHEARING
+eCLOTH_VERTICAL
+eCLOTH_VIRTUAL_PARTICLES
+eCOLLISION_AABBS
+eCOLLISION_AXES
+eCOLLISION_COMPOUNDS
+eCOLLISION_DYNAMIC
+eCOLLISION_EDGES
+eCOLLISION_ENABLED
+eCOLLISION_FNORMALS
+eCOLLISION_NORMAL_BUFFER
+eCOLLISION_SHAPES
+eCOLLISION_STATIC
+eCOLLISION_TWOWAY
+eCOLLISION_VELOCITY_BUFFER
+eCOLLISION_WITH_DRAIN
+eCOLLISION_WITH_DYNAMIC
+eCOLLISION_WITH_DYNAMIC_ACTORS
+eCOLLISION_WITH_STATIC
+eCONTACT_ERROR
+eCONTACT_FORCE
+eCONTACT_NORMAL
+eCONTACT_POINT
+eCONVEXMESH
+eCULL_BOX
+eDEFAULT
+eDENSITY_BUFFER
+eDEPRECATED_COLLISION_PAIRS
+eDEPRECATED_TRIGGER_TRIGGER_REPORTS
+eDEVICE
+eDISABLE_CCD_RESWEEP
+eDISABLE_CONTACT_CACHE
+eDISABLE_CONTACT_REPORT_BUFFER_RESIZE
+eDISABLE_FRICTION
+eDISABLE_GRAVITY
+eDISABLE_PREPROCESSING
+eDISABLE_SIMULATION
+eDISABLE_STRONG_FRICTION
+eDISCRETE_CONTACT_PAIRS
+eDISTANCE
+eDOUBLE_SIDED
+eDRIVE_LIMITS_ARE_FORCES
+eDYNAMIC
+eDYNAMIC_AABB_TREE
+eENABLED
+eENABLE_ACTIVETRANSFORMS
+eENABLE_ACTIVE_ACTORS
+eENABLE_AVERAGE_POINT
+eENABLE_CCD
+eENABLE_CCD_FRICTION
+eENABLE_CCD_MAX_CONTACT_IMPULSE
+eENABLE_ENHANCED_DETERMINISM
+eENABLE_GPU_DYNAMICS
+eENABLE_KINEMATIC_PAIRS
+eENABLE_KINEMATIC_STATIC_PAIRS
+eENABLE_PCM
+eENABLE_POSE_INTEGRATION_PREVIEW
+eENABLE_SPECULATIVE_CCD
+eENABLE_STABILIZATION
+eERROR
+eEXCLUDE_KINEMATICS_FROM_ACTIVE_ACTORS
+eFACE_INDEX
+eFLAGS_BUFFER
+eFORCE
+eGPU_COMPATIBLE
+eHEIGHTFIELD
+eHORIZONTAL
+eIMPROVED_SLERP
+eIMPULSE
+eJOINT_LIMITS
+eJOINT_LOCAL_FRAMES
+eKINEMATIC
+eLOCK_ANGULAR_X
+eLOCK_ANGULAR_Y
+eLOCK_ANGULAR_Z
+eLOCK_LINEAR_X
+eLOCK_LINEAR_Y
+eLOCK_LINEAR_Z
+eMBP_REGIONS
+eMESH_ANY
+eMESH_BOTH_SIDES
+eMESH_MULTIPLE
+eMODIFIABLE_FLAGS
+eMODIFIED_CONTACT_PAIRS
+eMULTIPLY
+eMUTABLE_FLAGS
+eNORMAL
+eNO_BOUNDARY_EDGES
+eNUM_VALUES
+eN_VALUES
+eONE_DIRECTIONAL
+ePAD_32
+ePARTICLE_DRAIN
+ePARTICLE_FLUID
+ePARTICLE_SYSTEM
+ePARTICLE_SYSTEM_BOUNDS
+ePARTICLE_SYSTEM_BROADPHASE_BOUNDS
+ePARTICLE_SYSTEM_COLLISION_NORMAL
+ePARTICLE_SYSTEM_GRID
+ePARTICLE_SYSTEM_MAX_MOTION_DISTANCE
+ePARTICLE_SYSTEM_POSITION
+ePARTICLE_SYSTEM_VELOCITY
+ePATCH
+ePA_A^A]A\_^]
+ePER_PARTICLE_COLLISION_CACHE_HINT
+ePER_PARTICLE_REST_OFFSET
+ePLANE
+ePOSITION
+ePOSITION_BUFFER
+ePOSTFILTER
+ePRECISE_SWEEP
+ePREFILTER
+ePROJECTION
+ePROJECT_TO_ACTOR0
+ePROJECT_TO_ACTOR1
+ePROJECT_TO_PLANE
+eREADABLE
+eREPORT_FOREIGN_OBJECTS_TO_CONSTRAINT_BREAK_NOTIFY
+eREPORT_FOREIGN_OBJECTS_TO_CONTACT_NOTIFY
+eREPORT_FOREIGN_OBJECTS_TO_SCENE_QUERY
+eREPORT_FOREIGN_OBJECTS_TO_TRIGGER_NOTIFY
+eREPORT_TO_FOREIGN_CLIENTS_CONSTRAINT_BREAK_NOTIFY
+eREPORT_TO_FOREIGN_CLIENTS_CONTACT_NOTIFY
+eREPORT_TO_FOREIGN_CLIENTS_SCENE_QUERY
+eREPORT_TO_FOREIGN_CLIENTS_TRIGGER_NOTIFY
+eREQUIRE_RW_LOCK
+eREST_OFFSET_BUFFER
+eRIGID_BODY
+eRIGID_DYNAMIC
+eRIGID_STATIC
+eS16_TM
+eSCALE
+eSCENE_COLLISION
+eSCENE_QUERY_SHAPE
+eSEND_SLEEP_NOTIFIES
+eSHEARING
+eSIMULATION_SHAPE
+eSPATIAL_DATA_STRUCTURE_OVERFLOW
+eSPHERE
+eSTATIC
+eSTATIC_AABB_TREE
+eSUPPRESS_EAGER_SCENE_QUERY_REFIT
+eSWEPT_CONTACT
+eTARGET
+eTIGHT_BOUNDS
+eTRIANGLEMESH
+eTRIGGER_PAIRS
+eTRIGGER_SHAPE
+eTWO_DIRECTIONAL
+eUSE_KINEMATIC_TARGET_FOR_SCENE_QUERIES
+eVALID
+eVELOCITY_BUFFER
+eVELOCITY_CHANGE
+eVERTICAL
+eVISUALIZATION
+eWORLD_AXES
+eWRITABLE
+eXA_A^A]A\_^[]
+e`A_A^A]A\]
+ehA_A^A]A\_^[]
+events
+externalCompliance
+externalDriveIterations
+fA!@PfA
+fA9~0v
+fD;.sG
+fD;NJs
+fadeInTime
+filterData
+filterData_arrayName
+filterData_baseIndex
+filterData_count
+filterFlags
+freezeThreshold
+fricRestCombineMode
+geom_arrayName
+geom_baseIndex
+geom_count
+geometry
+getVisualizationParameter: param is not an enum.
+gfffffffH
+gfffffffI
+h ATAVAWH
+h AUAVAWH
+h VAVAWH
+h VWAVH
+h VWAWH
+h WAVAWH
+hA]A\^]
+hA]A\_^H
+hA]A\_^][
+hA^A]A\]
+hA_A]A\]
+hA_A]A\^
+hA_A^A\[
+hA_A^A]A\
+hA_A^A]A\_^[]
+hA_A^A]A\_^][
+hA_A^A]_^[
+hA__^[
+hasUpdates
+hits_arrayName
+hits_baseIndex
+hits_count
+internalCompliance
+internalDriveIterations
+inverseInertia
+inverseMass
+isFastMoving
+k AUAVAWH
+k VATAUAVAWH
+k WATAUAVAWH
+k4;{$v
+kernelRadiusMultiplier
+l$ AVH
+l$ VATAUAVAWH
+l$ VAVAWH
+l$ VWATAUAVH
+l$ VWATAVAWH
+l$ VWAVH
+l$ VWAWH
+l$ WATAUAVAWH
+l$ WAVAWH
+l$(A;^`L
+l$(A_A^A\[
+l$0@8s
+l$4D;h
+l$@t0A
+l$H!48A
+l$HA_A^A]_^
+l$Hs H
+l$Xu.H
+linear
+linear0
+linear1
+linearDamping
+linearVelocity
+lockFlags
+mAcceleration
+mActor
+mActor0
+mActor1
+mActorFlags
+mActorType
+mActors
+mAggregate
+mAggregateID
+mAggregateIDOwnerClient
+mAllocator
+mAngularBreakForce
+mAngularDrag
+mAngularInertia
+mAppliedForce
+mAppliedTorque
+mArticulation
+mArticulationLinks
+mBaseFlags
+mBodyBufferFlags
+mBodyCore
+mBrokenFlag
+mBuffer
+mBufferUsed
+mBufferedAngVelocity
+mBufferedBody2World
+mBufferedForce
+mBufferedIsSleeping
+mBufferedLinVelocity
+mBufferedTorque
+mBufferedWakeCounter
+mBulkData
+mCapacity
+mCentrifugalInertia
+mChild
+mChildLinks
+mClientBehaviorFlags
+mCloth
+mClothFabric
+mClothFlags
+mCollisionMassScale
+mCollisionPairs.mCapacity
+mCollisionPairs.mData
+mCollisionPairs.mSize
+mCollisionPlanes.mCapacity
+mCollisionPlanes.mData
+mCollisionPlanes.mSize
+mCollisionSpheres.mCapacity
+mCollisionSpheres.mData
+mCollisionSpheres.mSize
+mCollisionTriangles.mCapacity
+mCollisionTriangles.mData
+mCollisionTriangles.mSize
+mConcreteType
+mConnector
+mConnectorArray
+mConstraint
+mConstraints.mCapacity
+mConstraints.mData
+mConstraints.mSize
+mContactOffset
+mControlState
+mConvexMasks.mCapacity
+mConvexMasks.mData
+mConvexMasks.mSize
+mDamping
+mDataSize
+mDominanceGroup
+mDragCoefficient
+mExclusiveAndActorCount
+mExternalAcceleration
+mFabric
+mFilterData
+mFlags
+mForceUpdatesAcc
+mForceUpdatesVel
+mFriction
+mGlobalPose
+mHasRestOffsets
+mIdtBody2Actor
+mInboundJoint
+mIndex
+mIndices.mCapacity
+mIndices.mData
+mIndices.mSize
+mIsDirty
+mJoint
+mLLParameter
+mLiftCoefficient
+mLinearBreakForce
+mLinearDrag
+mLinearInertia
+mLowLevelCloth
+mLowLevelFabric
+mLowLevelGpuFabric
+mMaterial
+mMaterialIndex
+mMaxNbActors
+mMaxParticles
+mMinResponseThreshold
+mMotionConstraintBias
+mMotionConstraintScale
+mMotionConstraintStiffness
+mNbActors
+mNbParticles
+mNumUserCapsules
+mNumUserConvexes
+mNumUserPlanes
+mNumUserSpheres
+mNumUserTriangles
+mNxMaterial
+mObject
+mOwnMemory
+mOwnsMaterialIdxMemory
+mPadding
+mPaddingFromBool
+mPaddingFromFlags
+mParent
+mParticleAccelerations.mCapacity
+mParticleAccelerations.mData
+mParticleAccelerations.mSize
+mParticleBuffer
+mParticleData
+mParticleMap
+mParticleMass
+mParticleSystem
+mParticles.mCapacity
+mParticles.mData
+mParticles.mSize
+mPhaseConfigs
+mPhaseTypes.mCapacity
+mPhaseTypes.mData
+mPhaseTypes.mSize
+mPhases.mCapacity
+mPhases.mData
+mPhases.mSize
+mProject
+mPruningStructure
+mPxAggregate
+mQueryFilterData
+mReadParticleFluidData
+mRefCount
+mRestOffset
+mRestOffsetBuffer
+mRestPositions.mCapacity
+mRestPositions.mData
+mRestPositions.mSize
+mRestvalues.mCapacity
+mRestvalues.mData
+mRestvalues.mSize
+mRigidStatic
+mScene
+mSceneQueryData
+mSelfCollide
+mSelfCollisionDistance
+mSelfCollisionIndices.mCapacity
+mSelfCollisionIndices.mData
+mSelfCollisionIndices.mSize
+mSelfCollisionStiffness
+mSeparationConstraints.mCapacity
+mSeparationConstraints.mData
+mSeparationConstraints.mSize
+mSets.mCapacity
+mSets.mData
+mSets.mSize
+mShape
+mShapeFlags
+mShapeManager
+mShapes
+mSimStateData
+mSimulationFilterData
+mSleepThreshold
+mSolverFrequency
+mSolverPrep
+mStandaloneData
+mStatic
+mStiffnessFrequency
+mStreamPtr
+mTetherAnchors.mCapacity
+mTetherAnchors.mData
+mTetherAnchors.mSize
+mTetherConstraintScale
+mTetherConstraintStiffness
+mTetherLengths.mCapacity
+mTetherLengths.mData
+mTetherLengths.mSize
+mTriangles.mCapacity
+mTriangles.mData
+mTriangles.mSize
+mValidParticleCount
+mValidParticleRange
+mVisualize
+mVpData.mCapacity
+mVpData.mData
+mVpData.mSize
+mVpWeightData.mCapacity
+mVpWeightData.mData
+mVpWeightData.mSize
+mWakeCounter
+mWindVelocity
+mWordCount
+mWorldBounds
+material pointer %d is NULL!
+materialIndex
+maxAngularVelocitySq
+maxContactImpulse
+maxLinearVelocitySq
+maxMotionDistance
+maxPenBias
+maxProjectionIterations
+maximum
+memcmp
+memcpy
+memmove
+memset
+minPositionIters
+minVelocityIters
+minimum
+noiseCounter
+numBodyInteractions
+numCountedInteractions
+oD$ fA
+origin
+ot;^0r
+p ATAVAWH
+p WATAUAVAWH
+p WATAVH
+p WAVAWH
+pA]A\[
+pA]^[H
+pA^A\_^]
+pA^A]]
+pA_A]A\^]
+pA_A^A\_^
+pA_A^A]A\_
+pA_A^A]A\_^]
+pA_A^A]A\_^]H
+pA_A^^H
+pA_A^_^]
+pP;PXr
+packetSizeMultiplierLog2
+padding
+parentPose
+parents
+particleReadDataFlags
+physx3
+pose_arrayName
+pose_baseIndex
+pose_count
+position
+projectionPlane
+qPD9a`
+restDensity
+restOffset
+restParticleDistance
+restitution
+rotation
+s WATAUAVAWH
+separationTolerance
+setVisualizationParameter: parameter out of range.
+setVisualizationParameter: value must be larger or equal to 0.
+sleepThreshold
+solverDamping
+solverIterationCounts
+solverSpring
+solverWakeCounter
+spring
+staticFriction
+stiffness
+strcmp
+string
+strncpy
+strstr
+surfaceTension
+swingLimitContactDistance
+swingLimited
+swingYLimit
+swingZLimit
+t$ 9_ 
+t$ AVH
+t$ AWH
+t$ UATAUAVAWH
+t$ UAVAWH
+t$ UWAUAVAWH
+t$ UWAVH
+t$ WATAUAVAWH
+t$ WATAVH
+t$ WAUAV
+t$ WAVAWH
+t$ WE3
+t$,D;qhr
+t$4D;d$ds
+t$8A^A]_
+t$8|%H
+t$8|1H
+t$8|7H
+t$@fff
+t$H9|$X
+t$HujH
+t$H|%H
+t$PtG3
+t$Xfff
+t$Xv]L
+t(f;8u
+t8D8k0t
+tFD8y#t@L
+tRI9i0uLI
+tanQSwingPad
+tanQSwingY
+tanQSwingZ
+tanQTwistHigh
+tanQTwistLow
+tanQTwistPad
+tangentialDamping
+tangentialStiffness
+targetPosition
+targetVelocity
+teA98tTA
+teD9k4t_H
+terminate
+transform
+twL9C(t
+twistLimitContactDistance
+twistLimitHigh
+twistLimitLow
+twistLimited
+u(H9X0u"H9x
+u18G(u
+uEf9{xs(H
+uH;D$`scD
+uRfE9d
+unitDir
+userData
+ut9w vo
+values
+velocity
+viscosity
+w"H9{ t
+w%I9o t
+wakeCounter
+x ATAVAWH
+xA^^][H
+xA_A]A\]
+xA_A]A\^
+xA_A]A\_
+xA_A^A\_^]
+xA_A^A]A\
+xA_A^A]A\_^][
+yLimit
+zLimit
+|$ 9y0
+|$ ATAUAVAWL
+|$ ATAVAW
+|$ ATAVAWH
+|$ AVE
+|$ AVH
+|$ AVI
+|$ AVL
+|$ AWH
+|$ UATAUAVAWH
+|$ UAVAWH
+|$8A_A^A\
+|$hE9w 
+|$hfff
+}wD;}O
+~ E8fN

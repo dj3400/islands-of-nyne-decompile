@@ -1,0 +1,1484 @@
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  !!""
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ ;|$0w'
+ APEX Dynamic Link Library
+ A\_^][
+ A^A\_
+ A_A\_
+ A_A^A\
+ A_A^A\_^
+ A_A^A]
+ A_A^A]A\_
+ A_A^A]A\_^]
+ A_A^]
+ A_A^^
+ A_A^_
+ A_A^_][
+ A_A^_^]
+ D8#t6ff
+ H3E H3E
+ checksum="
+ className="
+ classNames="
+ included="
+ name="
+ name=""
+ null="1"
+ objectName="
+ size="
+ structElements="
+ type="
+ type="Ref"
+ version="
+ |``}}qquu~~
+!A_A^A\
+!This program cannot be run in DOS mode.
+##$$%%&&
+$$%%&&
+$$%%)
+%08x: 
+%d.%d) 
+%s %s %d 0x%08x %d
+%s %s %s
+%s %s %s  %s %s %s 
+%s %s %s  %s %s %s  %s %s %s
+%s %s %s  %s %s %s  %s %s %s  %s %s %s
+%s %s %s %s
+%s %s %s %s  %s %s %s 
+%s %s %s %s  %s %s %s %s  %s %s %s %s  %s %s %s %s
+%s%02d.nvcs
+%s: array is unaligned, you will not be able to inplace deserialize it without copying to intermediate buffer.
+%s: setting non-finite floating point value
+%s: setting reference of invalid class %s
+%s[%d]: setting non-finite floating point value
+&&GGFFE
+&&GGFFEE
+&apos;
+&quot;
+(A^A]][
+(A^A]_[
+(Apex 
+(PhysX 
+(|gg[[\\
+**++,,--..
+*|gg[[\\
+, CL %d, 
+.00cfg
+.?AUBlockInfo@RENDER_DEBUG@@
+.?AUBoundsRep@apex@nvidia@@
+.?AUContextTrack@ApexActor@apex@nvidia@@
+.?AUConversionInfo@DefaultTraits@NvParameterized@@
+.?AUCustomBuffer@ApexCustomBufferIterator@apex@nvidia@@
+.?AUCustomSubmeshData@ApexRenderMeshAsset@apex@nvidia@@
+.?AUEdgeWithFace@apex@nvidia@@
+.?AUFrameHeader@RENDER_DEBUG@@
+.?AUHalfedge@HalfedgeMesh@@
+.?AUHalfedge@HalfedgeMesh@apex@nvidia@@
+.?AUHullEdge@@
+.?AUIntPair@apex@nvidia@@
+.?AUMarker@apex@nvidia@@
+.?AUNetworkCommmand@@
+.?AUNetworkFrame@@
+.?AUPrimitiveBatch@RENDER_DEBUG@@
+.?AUProjMatrixUserCustomized@ApexScene@apex@nvidia@@
+.?AUPxConstraintInfo@physx@@
+.?AUPxDebugLine@physx@@
+.?AUPxDebugTriangle@physx@@
+.?AUPxTriggerPair@physx@@
+.?AUResourceData@ApexRenderMeshActor@apex@nvidia@@
+.?AUSleepWakeBorders@ApexSceneUserNotify@apex@nvidia@@
+.?AUSubmeshData@ApexRenderMeshActor@apex@nvidia@@
+.?AUSubmeshData@ApexRenderMeshAsset@apex@nvidia@@
+.?AUTempMemory@ApexSDKImpl@apex@nvidia@@
+.?AUU16x3_Type@BufferU16x3NS@apex@nvidia@@
+.?AUU32x2_Type@BufferU32x2NS@apex@nvidia@@
+.?AUU32x3_Type@BufferU32x3NS@apex@nvidia@@
+.?AUU32x4_Type@BufferU32x4NS@apex@nvidia@@
+.?AUU8x3_Type@BufferU8x3NS@apex@nvidia@@
+.?AUUserDefinedBoundingBox@ApexScene@apex@nvidia@@
+.?AUVertexPart@ApexRenderMeshAssetAuthoring@apex@nvidia@@
+.?AUViewMatrixLookAt@ApexScene@apex@nvidia@@
+.?AUresource@ApexResourceProvider@apex@nvidia@@
+.?AV?$Array@IV?$ReflectionAllocator@I@shdfnd@physx@@@shdfnd@physx@@
+.?AV?$Array@UMarker@apex@nvidia@@V?$ReflectionAllocator@UMarker@apex@nvidia@@@shdfnd@physx@@@shdfnd@physx@@
+.?AVApexAssetPreviewScene@apex@nvidia@@
+.?AVApexBoxShape@apex@nvidia@@
+.?AVApexCapsuleShape@apex@nvidia@@
+.?AVApexHalfSpaceShape@apex@nvidia@@
+.?AVApexPhysXObjectDesc@apex@nvidia@@
+.?AVApexPvdClientImpl@@
+.?AVApexRenderDebug@apex@nvidia@@
+.?AVApexRenderMeshActor@apex@nvidia@@
+.?AVApexRenderMeshAsset@apex@nvidia@@
+.?AVApexRenderMeshAssetAuthoring@apex@nvidia@@
+.?AVApexRenderSubmesh@apex@nvidia@@
+.?AVApexRenderableIterator@apex@nvidia@@
+.?AVApexResourceProvider@apex@nvidia@@
+.?AVApexSDKCachedDataImpl@apex@nvidia@@
+.?AVApexSDKImpl@apex@nvidia@@
+.?AVApexScene@apex@nvidia@@
+.?AVApexSphereShape@apex@nvidia@@
+.?AVCheckResultsTask@apex@nvidia@@
+.?AVClientServerImpl@@
+.?AVCommLayerImp@COMM_LAYER@@
+.?AVCommPacket@COMM_LAYER@@
+.?AVCommStreamImpl@@
+.?AVDuringTickCompleteTask@apex@nvidia@@
+.?AVEchoRemoteCommand@@
+.?AVFetchResultsTask@apex@nvidia@@
+.?AVFileRenderDebugImpl@RENDER_DEBUG@@
+.?AVHull2MeshEdgesImpl@@
+.?AVInputEvent@RENDER_DEBUG@@
+.?AVInternalRenderDebug@RENDER_DEBUG@@
+.?AVMirrorActor@apex@nvidia@@
+.?AVMirrorCommand@apex@nvidia@@
+.?AVMirrorSceneImpl@apex@nvidia@@
+.?AVMutexImpl@shdfnd@physx@@
+.?AVNameSpace@ApexResourceProvider@apex@nvidia@@
+.?AVPhysXBetweenStepsTask@apex@nvidia@@
+.?AVPhysXSimulateTask@apex@nvidia@@
+.?AVProcessRenderDebugImpl@RENDER_DEBUG@@
+.?AVPsFileBuffer@general_PxIOStream2@physx@@
+.?AVPsMemoryBuffer@general_PxIOStream2@physx@@
+.?AVPvdParameterizedHandler@pvdsdk@physx@@
+.?AVPxMat33@physx@@
+.?AVPxMat34Legacy@?A0x5935d57d@apex@nvidia@@
+.?AVPxMat44@physx@@
+.?AVPxPlane@physx@@
+.?AVPxVec3@physx@@
+.?AVPxVec4@physx@@
+.?AVRemoteResource@@
+.?AVRenderContext@apex@nvidia@@
+.?AVRenderDebugIImpl@RENDER_DEBUG@@
+.?AVRenderMeshAuthorableObject@apex@nvidia@@
+.?AVRenderSemanticData@apex@nvidia@@
+.?AVResourceList@apex@nvidia@@
+.?AVSceneRendererClient@@
+.?AVSocket@shdfnd@physx@@
+.?AVSyncImpl@shdfnd@physx@@
+.?AVThreadImpl@shdfnd@physx@@
+.?AVbad_alloc@std@@
+.?AVbad_array_new_length@std@@
+.?AVexception@std@@
+.?AVtype_info@@
+.?AW4Enum@RenderDataFormat@apex@nvidia@@
+.C$t=I
+.C(t=I
+.C,t=I
+.J<ub3
+.PEAUProjMatrixProperties@ApexScene@apex@nvidia@@
+.PEAUViewMatrixProperties@ApexScene@apex@nvidia@@
+.PEAVApexActor@apex@nvidia@@
+.PEAVApexRenderSubmesh@apex@nvidia@@
+.PEAVApexResourceInterface@apex@nvidia@@
+.PEAVFactory@NvParameterized@@
+.PEAVInterface@NvParameterized@@
+.PEAVModule@apex@nvidia@@
+.PEAVModuleCachedDataIntl@apex@nvidia@@
+.PEAVModuleIntl@apex@nvidia@@
+.PEAVModuleSceneIntl@apex@nvidia@@
+.PEAVNameSpace@ApexResourceProvider@apex@nvidia@@
+.PEAVPxActor@physx@@
+.PEAVPxContactModifyCallback@physx@@
+.PEAVPxMaterial@physx@@
+.PEAVPxShape@physx@@
+.PEAVPxSimulationEventCallback@physx@@
+.PEAVScene@apex@nvidia@@
+.PEAVUserRenderResource@apex@nvidia@@
+.PEAVUserRenderVertexBuffer@apex@nvidia@@
+.PEBVActor@apex@nvidia@@
+.pdata
+040904b0
+0A_A\_
+0A_A^A\
+0A_A^A\_^
+0A_A^A]A\_
+0A_A^A]A\_^]
+0A_A^^
+0A_A^_
+0A_A^_^[
+1.4.0
+1.4.0.0
+11223344(566778899::;;<<==>>5
+14:04:28, Thu Aug 6, 2015
+1AE7180B-79E5-4234-91A7-E387331B5993
+79D$ }
+8A_A^A]_
+8D$Ht\
+8D$puQ
+8D$quD
+8D$ru7
+8D$su*
+9CHt$A
+9CPuZH
+9D$0u,3
+9FHt E3
+9FHt"E3
+9FHt#E3
+9FHt*E3
+9FHt.E3
+9FHt@9|$X~:fff
+9FPuiH
+9GHt"3
+9GHt#E3
+9GHt$3
+9GHt%E3
+9GHt&3
+9GHt&E3
+9GHt*E3
+9GHt,3
+9GHt.3
+9GHt8E3
+9GHt;9\$X~5H
+9GHt;E3
+9GHt?E3
+9GHtBE3
+9GHtFA
+9GHtR9\$X~LH
+9GHtU9\$X~OH
+9L$$t"H
+9OHt"A
+9Y v+ff
+9YX~/H
+9Y`~=H
+9Yp~=H
+9\$8~?
+9^h~0H
+9i0v>H
+9iHvgf
+9ixv7H
+9kX~)H
+9kh~*H
+9l$H~Bf
+9qPvRH
+9s4vjD
+9s4vsD
+9s4v}D
+9w0v3f
+9y`~<H
+9y`~BH
+9yp~<H
+9{Hv)H
+9{h~5H
+9|$0tJE
+9|$8~o
+9|$8~w
+9|$@~J
+9|$@~a
+;AhsNH
+;Ahs`H
+;D$8u#
+;Q`}nH
+;S t&;S$r
+;T$$}{H
+;W t/H
+<!DOCTYPE NvParameters>
+<!DOCTYPE NxParameters>
+</NvParameters>
+</array>
+</assembly>
+</struct>
+</value>
+<?@@AABBCCDD
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<NvParameters
+<NvParameters 
+<Unknown>
+<allocation names disabled>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+<xu}D8c
+>9D$ }
+??0MutexImpl@shdfnd@physx@@QEAA@XZ
+??0ReadWriteLock@shdfnd@physx@@QEAA@XZ
+??0Socket@shdfnd@physx@@QEAA@_N0@Z
+??0SyncImpl@shdfnd@physx@@QEAA@XZ
+??0ThreadImpl@shdfnd@physx@@QEAA@XZ
+??0Time@shdfnd@physx@@QEAA@XZ
+??1MutexImpl@shdfnd@physx@@QEAA@XZ
+??1ReadWriteLock@shdfnd@physx@@QEAA@XZ
+??1SyncImpl@shdfnd@physx@@QEAA@XZ
+??1ThreadImpl@shdfnd@physx@@QEAA@XZ
+??Rich/
+?TlsGet@shdfnd@physx@@YAPEAXI@Z
+?TlsSet@shdfnd@physx@@YAIIPEAX@Z
+?accept@Socket@shdfnd@physx@@QEAA_N_N@Z
+?allocate@TempAllocator@shdfnd@physx@@QEAAPEAX_KPEBDH@Z
+?atomicAdd@shdfnd@physx@@YAHPECHH@Z
+?atomicDecrement@shdfnd@physx@@YAHPECH@Z
+?atomicIncrement@shdfnd@physx@@YAHPECH@Z
+?connect@Socket@shdfnd@physx@@QEAA_NPEBDGI@Z
+?create@PvdDataStream@pvdsdk@physx@@SAPEAV123@PEAVPxPvd@3@@Z
+?create@PvdUserRenderer@pvdsdk@physx@@SAPEAV123@I@Z
+?deallocate@TempAllocator@shdfnd@physx@@QEAAXPEAX@Z
+?disconnect@Socket@shdfnd@physx@@QEAAXXZ
+?getAllocator@shdfnd@physx@@YAAEAVPxAllocatorCallback@2@XZ
+?getBootCounterFrequency@Time@shdfnd@physx@@SAAEBUCounterFrequencyToTensOfNanos@23@XZ
+?getCurrentCounterValue@Time@shdfnd@physx@@SA_KXZ
+?getElapsedSeconds@Time@shdfnd@physx@@QEAANXZ
+?getId@ThreadImpl@shdfnd@physx@@SA_KXZ
+?getSize@MutexImpl@shdfnd@physx@@SAAEBIXZ
+?getSize@SyncImpl@shdfnd@physx@@SAAEBIXZ
+?getSize@ThreadImpl@shdfnd@physx@@SAAEBIXZ
+?isConnected@Socket@shdfnd@physx@@QEBA_NXZ
+?listen@Socket@shdfnd@physx@@QEAA_NG@Z
+?lock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?lockReader@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?lockWriter@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?peekElapsedSeconds@Time@shdfnd@physx@@QEAANXZ
+?quit@ThreadImpl@shdfnd@physx@@QEAAXXZ
+?quitIsSignalled@ThreadImpl@shdfnd@physx@@QEAA_NXZ
+?read@Socket@shdfnd@physx@@QEAAIPEAEI@Z
+?reset@SyncImpl@shdfnd@physx@@QEAAXXZ
+?set@SyncImpl@shdfnd@physx@@QEAAXXZ
+?setBlocking@Socket@shdfnd@physx@@QEAAX_N@Z
+?setName@ThreadImpl@shdfnd@physx@@QEAAXPEBD@Z
+?signalQuit@ThreadImpl@shdfnd@physx@@QEAAXXZ
+?sleep@ThreadImpl@shdfnd@physx@@SAXI@Z
+?snprintf@shdfnd@physx@@YAHPEAD_KPEBDZZ
+?start@ThreadImpl@shdfnd@physx@@QEAAXIPEAVRunnable@23@@Z
+?strcmp@shdfnd@physx@@YAHPEBD0@Z
+?stricmp@shdfnd@physx@@YAHPEBD0@Z
+?strlcat@shdfnd@physx@@YA_KPEAD_KPEBD@Z
+?strlcpy@shdfnd@physx@@YA_KPEAD_KPEBD@Z
+?strnicmp@shdfnd@physx@@YAHPEBD0_K@Z
+?trylock@MutexImpl@shdfnd@physx@@QEAA_NXZ
+?unlock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?unlockReader@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?unlockWriter@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?vsnprintf@shdfnd@physx@@YAHPEAD_KPEBD0@Z
+?wait@SyncImpl@shdfnd@physx@@QEAA_NI@Z
+?waitForQuit@ThreadImpl@shdfnd@physx@@QEAA_NXZ
+?write@Socket@shdfnd@physx@@QEAAIPEBEI@Z
+@.data
+@.gfids
+@.idata
+@.reloc
+@.rsrc
+@8|$4u
+@?version
+@A_A]A\
+@A_A^A\
+@A_A^A]A\_
+@A_A^^
+@A_A^_
+@A_A^_^]
+@SATAUAWH
+@SUAUAVH
+@SUVAVH
+@SUVWATAUAVAWH
+@SUVWATAUAVH
+@SUVWATAVAWH
+@SUVWATAVH
+@SUVWATH
+@SUVWAVAW
+@SUVWAVH
+@SUVWH
+@SUWAVAWH
+@SVATAWH
+@SVWAVAWH
+@SVWAVH
+@SWAUAVH
+@SWAUH
+@SWAVH
+@SWAWH
+@UATAUAVAWH
+@UAUAWH
+@UAVAWH
+@USATAUAVAWH
+@USAUAVAWH
+@USAUH
+@USVATAUAVH
+@USVATAWH
+@USVAUH
+@USVWATAUAVAWH
+@USVWATAVAWH
+@USVWAUAVAWH
+@USVWAVAWH
+@USVWAVH
+@USVWH
+@USWATAWH
+@USWAUAVH
+@USWAVH
+@UVATH
+@UVAUAVH
+@UVAVAWH
+@UVWATAUAVAWH
+@UVWATH
+@UVWAVAWH
+@UWAUAVAWH
+@UWAVAWH
+@UWAVH
+@UWAWH
+@WATAWH
+@WAVAWH
+A plane displacement
+A plane displacement, defined by the negative of the plane normal
+A plane normal
+A plane normal.  This plane is used to define convex volumes.
+A0;Phs
+APEX Dynamic Link Library
+APEX_1.4
+A\____
+A]_^[]
+A^A\_[]
+A^A\_^][
+A^A]A\^[]
+A^A]A\_^[]
+A^A]A\_^][
+A^A]^]
+A^A]_[]
+A^_^[]
+A^_^][
+A_A\^[
+A_A\^[]
+A_A\_[]
+A_A]A\[
+A_A]A\_]
+A_A^A\_^[]
+A_A^A\_^][
+A_A^A]A\[]
+A_A^A]A\]
+A_A^A]A\^]
+A_A^A]A\_
+A_A^A]A\_^[]
+A_A^A]A\_^]
+A_A^A]A\_^][
+A_A^A]_]
+A_A^A]_^[]
+A_A^^[]
+A_A^^]
+A_A^^][
+A_A^_]
+A_A^_^[
+A_A^_^[]
+A_A^_^]
+A_A^_^][
+A__^][
+All edges of the convex polytope, stored in a compressed index format
+All edges of the convex polytope, stored in a compressed index format.
+AndroidARM
+Apex Build Time: 
+ApexAssetHelper::getAssetFromName: Could not create resource ID asset: %s
+ApexBeforeTickTime
+ApexCamera 
+ApexDuringTickTime
+ApexFrame
+ApexFrameworkPROFILE_x64.dll
+ApexMaterials
+ApexOpaqueMesh
+ApexPostTickTime
+ApexRenderMesh
+ApexRenderMesh::createRenderResources
+ApexRenderMesh::dispatchRenderResources
+ApexRenderMesh::updateFallbackSkinning
+ApexRenderMesh::updateInstances
+ApexRenderMesh::updateRenderResources
+ApexResourceProvider::dumpResourceTable
+ApexSDK
+ApexSDKImpl::createModule(%s) Not allowed.
+ApexScene::CheckResults
+ApexScene::DuringTickComplete
+ApexScene::FetchResults
+ApexScene::PhysXBetweenSteps
+ApexScene::PhysXSimulate
+ApexScene::TaskManager::startSimulation
+ApexScene::fetchApexStats
+ApexScene::fetchPhysXStats
+ApexScene::fetchResults
+ApexScene::simulate
+ApexSceneManualSubstep
+Array of axis-aligned bounding boxes for each part.  The bounds for part i are in partBounds[i].
+Array of material names
+Array of submeshes
+At least 56 Bytes are needed to read the platform of a binary file
+Attributes of the vertex buffer
+AuthorableAssetTypes
+B;|$HsAH
+B@+B8A
+BasicFSDebugRenderParams
+BasicIosDebugRenderParams
+Black value
+Blue color value
+Bounds
+Bounds3
+BufferF32x1
+BufferF32x2
+BufferF32x3
+BufferF32x4
+BufferFormat
+BufferU16x1
+BufferU16x2
+BufferU16x3
+BufferU16x4
+BufferU32x1
+BufferU32x2
+BufferU32x3
+BufferU32x4
+BufferU8x1
+BufferU8x2
+BufferU8x3
+BufferU8x4
+C 9C4u?
+C 9C4uR
+C 9C4uw
+C 9C4uy
+C(9C<u)
+C0;S4t
+C8CPAC@
+C8H9G8t
+C<(knN
+C<.u6A
+C@(knN
+C@+C8H
+CD(knN
+C`@8|(
+Cannot add user buffer to submesh %d, it's already assigned!
+Cannot remove user buffer to submesh %d, it's not assigned!
+CloseHandle
+ClothingDebugRenderParams
+ClothingSimulationTime
+Color0
+Color0 value
+Color1
+Color1 value
+Color2
+Color2 value
+Color3
+Color3 value
+Color4
+Color4 value
+Color5
+Color5 value
+CommLayer
+CompanyName
+Confliciting parameterized objects!
+Container for BYTE1 formats
+Container for BYTE2 formats
+Container for BYTE3 formats
+Container for BYTE4 formats
+Container for FLOAT1 formats
+Container for FLOAT2 formats
+Container for FLOAT3 formats
+Container for FLOAT4 formats
+Container for INT1 formats
+Container for INT2 formats
+Container for INT3 formats
+Container for INT4 formats
+Container for SHORT1 formats
+Container for SHORT2 formats
+Container for SHORT3 formats
+Container for SHORT4 formats
+Conversion %s,%i=>%i
+Convex hull vertices
+ConvexHullParameters
+Copyright (C) 2015 NVIDIA Corporation
+CreateApexSDK
+CreateCudaContextManager
+CreateEventW
+CreateFileMappingA
+Current platform is not supported, aborting
+D$,fff
+D$08D$8
+D$09D$8
+D$0;D$8
+D$0CPAC
+D$0D8t$4t)
+D$0f9D$8
+D$0fff
+D$49F0
+D$4;F0
+D$4KET
+D$@u-C
+D$DA;F(
+D$H9D$ s"
+D$PE9o
+D$X9|$@
+D$X;D$@
+D$X;D$@}
+D$X;D$`|
+D$X;\$@|
+D$`t[D
+D$h;D$<
+D$h;D$@r
+D$hA;F
+D$pt[D
+D$|t-H
+D8l$`u:L
+D8l$at
+D8l$au H
+D93vXfff
+D9T$H~.
+D9T$H~1
+D9T$H~5
+D9T$H~8fff
+D9Y,tX
+D9sH~YI
+D9sh~&I
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\ApexFrameworkPROFILE_x64.pdb
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\NvParameterized\include\NvDefaultTraits.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\src\ApexAssetAuthoring.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\src\ApexContext.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\src\ApexPvdClient.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\src\ApexSDKHelpers.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\include\ApexRenderMeshAsset.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\include\ApexRenderMeshAssetAuthoring.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\src\ApexCreateSDK.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\src\ApexRenderDebug.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\src\ApexRenderMeshActor.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\src\ApexRenderMeshAsset.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\src\ApexRenderMeshAssetAuthoring.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\src\ApexRenderSubmesh.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\src\ApexResourceProvider.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\src\ApexSDKImpl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\src\ApexScene.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\framework\src\MirrorSceneImpl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\shared\general\RenderDebug\src\ClientServer.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\shared\general\RenderDebug\src\FileRenderDebug.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\shared\general\RenderDebug\src\Hull2MeshEdges.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\shared\general\RenderDebug\src\InternalRenderDebug.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\shared\general\RenderDebug\src\ProcessRenderDebug.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\shared\general\RenderDebug\src\PsCommLayer.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\shared\general\RenderDebug\src\PsCommStream.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\shared\general\RenderDebug\src\RenderDebug.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\fastxml\include\PsFastXml.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\filebuf\include\PsMemoryBuffer.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsArray.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsMutex.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsPool.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsSort.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsSync.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsThread.h
+D;T$H|
+DEBGNVCS
+DOCTYPE
+DONOTSERIALIZE
+Dark blue value
+Dark gray value
+Dark green value
+Dark purple value
+Dark red value
+DarkBlue
+DarkGray
+DarkGreen
+DarkPurple
+DarkRed
+Data portion of an element wasn't terminated properly
+Debug me
+Debug rendering scale
+DebugColorParams
+DebugRenderParams
+Default
+Default color value
+DeleteCriticalSection
+DestructibleDebugRenderParams
+Distribution author: 
+Draws the bitangents (green) of the rendered mesh. (scalable)
+Draws the bounds of every apex actor
+Draws the normals (blue) of the rendered mesh. (scalable)
+Draws the tangents (red) of the rendered mesh. (scalable)
+Dynamic mesh color value
+DynamicDestructibleChunkIslandCount
+E9f(v2f
+E9f(vnf
+E9xpvY
+EEFFGGHH
+Each 32-bit integer stores the indices of two endpoints, in the high and low words.  The indices
+Each 32-bit integer stores the indices of two faces, in the high and low words.  The indices
+Eh9t$(
+Emerald
+Emerald value
+EmitterDebugRenderParams
+Enable
+Enable/disable debug rendering
+EnterCriticalSection
+FDD9vP
+FSEMANTIC_POSITION
+Face (plane) indices which are adjacent to each edge in the edges array.
+Failed to create connection
+Failed to create object of class %s
+Failed to deserialize object header
+Failed to find closing quote for attribute
+Failed to inplace deserialize: platforms do not match
+Failed to open recording file
+Failed to read metadata info
+Failed to serialize data for object %d
+Failed to upgrade object of class %s and version %u
+FastXml
+FileDescription
+FileVersion
+For each unique plane (see uniquePlanes), this is the width of the convex polytope
+For each unique plane (see uniquePlanes), this is the width of the convex polytope.
+Force arrows color value (high value)
+Force arrows color value (low value)
+Force arrows color value (normal value)
+ForceArrowsHigh
+ForceArrowsLow
+ForceArrowsNorm
+ForceFieldDebugRenderParams
+Format (%d) is not valid for Semantic (%s)
+Format of all buffers.
+FreeLibrary
+G(A9w vV
+G0;phs!H
+G4;C4t;
+GccLinux32
+GccLinux64
+GccOsX32
+GccOsX64
+GccPs3
+GccPs4
+GenericApplication
+GetApexSDK
+GetApexSDKVersionString
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetInternalApexSDK
+GetLastError
+GetModuleHandleW
+GetProcAddress
+GetStartupInfoW
+GetSuggestedCudaDeviceOrdinal
+GetSystemTimeAsFileTime
+GetUpdatedModule
+Global\PH71828182845_%x
+Gold value
+Gray value
+Green color value
+H+D$HH
+H9s(tbD
+H9|$`u
+H;WPtmH;WXtgL
+HOSARM32
+HOSARM64
+INCLUDED
+INT16_MAX
+INT16_MIN
+INT32_MAX
+INT32_MIN
+INT8_MAX
+INT8_MIN
+IOFX: SimulatedMeshParticlesCount
+IOFX: SimulatedSpriteParticlesCount
+If a "dangling edge" is generated, the face index stored in the high word will be 0xFFFF.  (Invalid value.)
+If set, static data buffers will be deleted after they are used in createRenderResources.
+Index offset into indexBuffer for each part.  The first index location in
+Index offset into vertexBuffer for each part.  The first vertex index for part
+InitializeConditionVariable
+InitializeSListHead
+Input stream is unaligned, you will not be able to inplace deserialize it without copying to intermediate buffer
+InternalName
+Invalid APB file: magic number does not match: %x
+Invalid APB file: perhaps your editor inserts redundant carriage returns?
+Invalid APB file: section offsets do not match file length
+Invalid APB file: unknown file format: %d
+Invalid APB header: unexpected version: %x
+Invalid DOCTYPE
+Invalid ProjMatrixType!
+Invalid ViewMatrixType!
+Invalid file format
+Invalid object: version does not match object header
+Invalid platform
+IofxDebugRenderParams
+Is the render mesh asset referenced in other assets
+IsDebuggerPresent
+IsProcessorFeaturePresent
+JJKKLLMMNNOOPP
+K(H;K0H
+K8;K@D
+KD9}@v2f
+KERNEL32.dll
+L$ ATAUAWH
+L$ SVWH
+L$ USVWAUH
+L$ USWH
+L$ UVWATAUAVAWH
+L$0E8e
+L$88L$0
+L$@9OHt/E3
+L$@9OHt<E3
+L$@9OHtAE3
+L$@9OHtCE3
+L$@9OHtGE3
+L$@9OHt\E3
+L$@9OHt_E3
+L$DA9N(
+L$d;|$Hs
+L9s@t1A
+L9sPtvH
+L9spt9A
+LOD benefit debug visualization
+LOD distance debug visualization
+LeaveCriticalSection
+LegalCopyright
+Light blue value
+Light gray value
+Light green value
+Light red value
+LightBlue
+LightGray
+LightGreen
+LightRed
+LoadLibraryA
+LodBenefits
+LodDistanceScale
+MapViewOfFile
+MeshDesc is not valid!
+MeshDynamic
+MeshStatic
+Module name
+ModuleSceneManualSubstep
+Modules
+N(H;N0H
+N8;N@D
+NSCollisionGroup
+NSCollisionGroup128
+NSCollisionGroup64
+NSCollisionGroupMask
+NSCustomVBNames
+NSPhysicalMaterial
+NULL NvParameterized Interface, no asset author created.
+NVIDIA Corporation
+NV_MAX_F32
+NV_MIN_F32
+Name by which this buffer is referenced
+Name by which this buffer is referenced, for custom semantics. For standard semantics, VertexFormat::getSemanticName() is used
+Name provided collides with another asset in the %s namespace: <%s>, no asset created.
+NameSpace
+Needed conversion routine doesn't exist %s,%i=>%i !
+No name provided for asset, auto-naming <%s>.
+NonTrackedAlloc
+Not Implemented.
+Not yet implemented!
+Number of point in U-dimension
+Number of point in V-dimension
+Number of vertices
+NumberOfActors
+NumberOfAwakeShapes
+NumberOfCpuShapePairs
+NumberOfShapes
+NvParamAuthorableAssetTypes
+NvParameterizedFactories
+NvParameters
+NxParameters
+ObjectRef
+Open and closing tags do not match
+Orange
+Orange value
+OriginalFilename
+P0@8{Du
+P0@8|$ht
+P0A;D$
+PA]A\_^]
+PA_A^A\_^
+PA_A^_H
+PH71828182845_%x
+PROFILE
+PROFILE 
+PX_MAX_F32
+PX_MAX_F64
+PX_MAX_I16
+PX_MAX_I32
+PX_MAX_I8
+PX_MAX_U16
+PX_MIN_F32
+PX_MIN_F364
+PX_MIN_F64
+PX_MIN_I16
+PX_MIN_I32
+PX_MIN_I8
+PX_U32_MAX
+P`D8l$a
+Part lookup into indexBuffer
+Part lookup into vertexBuffer
+ParticleIosDebugRenderParams
+ParticleSimulationTime
+ParticlesDebugRenderParams
+Per-triangle smoothing group masks
+PhysX: %s
+PhysXFetchResultTime
+PhysXScene::fetchResults
+PhysXSimulationTime
+PhysXUpdateLoader64.dll
+Platform
+Pointer
+Pose arrows color value
+PoseArrows
+Preserialize callback failed
+ProductName
+ProductVersion
+Purple
+Purple value
+PvdBool
+PvdF32
+PvdF64
+PvdI16
+PvdI32
+PvdI64
+PvdU16
+PvdU32
+PvdU64
+PvdUserRenderer
+PxBounds3
+PxCloth
+PxFoundationPROFILE_x64.dll
+PxGetFoundation
+PxGetProfilerCallback
+PxMat33
+PxMat44
+PxParticleFluid
+PxParticleSystem
+PxPvdSDKPROFILE_x64.dll
+PxQuat
+PxRigidActor
+PxTransform
+PxVec2
+PxVec3
+PxVec4
+QQRRSSTTUUVVWWX
+QueryPerformanceCounter
+RbThroughput(Mpair/sec)
+Red color value
+RelativeLodBenefitsScreenPos
+RelativeLodBenefitsThickness
+Removed %d physX actor descriptor(s) still remaining in destroyed ApexScene.
+Removed %d physX deformable actor descriptor(s) still remaining in destroyed ApexScene.
+Removed %d physX particle fluid actor descriptor(s) still remaining in destroyed ApexScene.
+Removed %d physX particle system actor descriptor(s) still remaining in destroyed ApexScene.
+Removed %d physX shape descriptor(s) still remaining in destroyed ApexScene.
+RenderBitangents
+RenderDebug_x86.dll
+RenderMeshActor does not support this operation
+RenderMeshActorDesc::forceFallbackSkinning can not be used when RenderMeshActorDesc::keepVisibleBonesPacked is also used!
+RenderMeshActorDesc::keepVisibleBonesPacked is only allowed when the number of bones (%d) equals the number of parts (%d)
+RenderMeshAssetParameters
+RenderNormals
+RenderTangents
+Request for asset %s of type %s not registered in asset tracker's list
+ResetEvent
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SATAWH
+SEMANTIC_BINORMAL
+SEMANTIC_BONE_INDEX
+SEMANTIC_BONE_WEIGHT
+SEMANTIC_COLOR
+SEMANTIC_DISPLACEMENT_FLAGS
+SEMANTIC_DISPLACEMENT_TEXCOORD
+SEMANTIC_INVALID
+SEMANTIC_NORMAL
+SEMANTIC_TANGENT
+SEMANTIC_TEXCOORD0
+SEMANTIC_TEXCOORD1
+SEMANTIC_TEXCOORD2
+SEMANTIC_TEXCOORD3
+STRUCT
+SUVAVAWH
+SUVWATAUAVAWH
+SUVWAVH
+SUVWAWH
+Schema checksum is different for object of class %s and version %u, asset may be corrupted
+Serialize this buffer
+SetEvent
+SetUnhandledExceptionFilter
+Shape color value
+SleepConditionVariableCS
+Static mesh color value
+Stream not opened
+String
+StringFileInfo
+Struct
+Submesh %d Vertex %d has been normalized, bone weight was (%f)
+SubmeshParameters
+SurfaceBufferParameters
+T$$t&H
+T$(t3H
+T$0tDH
+T$0tGH
+T$@9OHt=E3
+T$@tHI
+T$p9CHt&
+T$xH9|$`t
+Target platform is not supported, aborting
+TerminateProcess
+Text0 color value
+Text1 color value
+Texture origin convention
+That is, if an opposing face exists, it is the distance between the faces.  If no opposing face exists,
+The AABB of the convex hull
+The AABB of the convex hull.
+The AABBs of each mesh part
+The access type for this buffer
+The access type for this buffer. Must be one of the VertexDataAccess::Enum values.
+The data buffer
+The data buffers for standard and custom semantics
+The edges are stored such that all unique edge directions are represented by the first
+The format of this buffer
+The format of this buffer. Must be one of the RenderDataFormat::Enum values.
+The index buffer for this submesh
+The indexPartition array holds the offsets into the indexBuffer for each part.
+The material names which distinguish the submeshes (see submeshes).
+The number of mesh-skinning bones
+The number of mesh-skinning bones.  For destructible assets, this is the same as the number of parts.
+The number of unique edge directions
+The number of unique edge directions.  The first uniqueEdgeDirectionCount
+The number of vertices in the verrtex buffer.  All vertex data channels (positions, normals, etc.) will contain this many items.
+The other face is implicitly recorded by a corresponding width (in the widths array).  Edges and
+The reason for the creation of the distribution: 
+The texture origin convention to use for this mesh.  See TextureUVOrigin.
+The thickness scale of the relative benefits bar
+The total number of faces
+The total number of faces.  This includes parallel opposite faces,
+The vertex buffer for this submesh
+The vertexPartition array holds the offsets into the vertexBuffer for each part.
+The vertices of a convex polytope.
+The volume of the convex hull
+The volume of the convex hull.
+The y-axis value of the relative benefits bar (-1.0 - 1.0)
+This buffer's id.
+This buffer's id. See VertexFormat::getSemanticID and VertexFormat::getID.
+This buffer's semantic.
+This buffer's semantic. If it's a custom buffer, it will be RenderVertexSemantic::CUSTOM.
+This describes the data channels which exist per vertex, the vertex winding order, custom buffers, etc.  See VertexFormatParameters.
+This includes Semantics/Names and Vertex Format for each buffer.
+This is only needed if this buffer needs to be rendered, clothing custom buffer MAX_DISTANCE for example doesn't need it.
+This is the array of submeshes which comprise the mesh.  Triangles are grouped
+This is the buffer data according to the description in the SurfaceFormat
+This is the buffer data according to the description in the VertexFormat
+This is the vertex buffer included with this submesh.  The submesh is defined
+This value defines which vertex winding orders will be rendered.  See RenderCullMode.
+Total = %d bytes
+Transform
+Translation
+TuID8Q
+TurbulenceFSDebugRenderParams
+TurbulenceSimulationTime
+UATAUAVAWH
+UATAUH
+UINT16_MAX
+UINT32_MAX
+USVAUI
+USVAVAWH
+USVWATAUAVAWH
+USVWATAUAVH
+USVWATAVAWH
+USVWAVAWH
+USVWAVI
+USWATAVH
+UVATAUAVAWH
+UVWATAUAVAWH
+UVWATAUH
+UVWAVAW
+UVWAVAWH
+UVWAVI
+UWATAUAWH
+Unable to deserialize metadata: file format does not support it
+Unable to locate server
+Unaligned memory allocation for class BufferF32x1
+Unaligned memory allocation for class BufferF32x2
+Unaligned memory allocation for class BufferF32x3
+Unaligned memory allocation for class BufferF32x4
+Unaligned memory allocation for class BufferU16x1
+Unaligned memory allocation for class BufferU16x2
+Unaligned memory allocation for class BufferU16x3
+Unaligned memory allocation for class BufferU16x4
+Unaligned memory allocation for class BufferU32x1
+Unaligned memory allocation for class BufferU32x2
+Unaligned memory allocation for class BufferU32x3
+Unaligned memory allocation for class BufferU32x4
+Unaligned memory allocation for class BufferU8x1
+Unaligned memory allocation for class BufferU8x2
+Unaligned memory allocation for class BufferU8x3
+Unaligned memory allocation for class BufferU8x4
+Unaligned memory allocation for class ConvexHullParameters
+Unaligned memory allocation for class DebugColorParams
+Unaligned memory allocation for class DebugRenderParams
+Unaligned memory allocation for class RenderMeshAssetParameters
+Unaligned memory allocation for class SubmeshParameters
+Unaligned memory allocation for class SurfaceBufferParameters
+Unaligned memory allocation for class VertexBufferParameters
+Unaligned memory allocation for class VertexFormatParameters
+UnhandledExceptionFilter
+Unique planes (neglecting parallel opposites)
+Unique planes (neglecting parallel opposites).  That is, if two faces exist
+Unknown authorable type: %s, please load all required modules.
+Unknown data type: %d
+Unknown exception
+Unknown platform
+Unknown serializer type: %d
+UnmapViewOfFile
+Unreleased resource found during teardown: Namespace <%s>, Name <%s>
+Upgrading legacy objects failed
+User aborted the parsing process
+UserDelayedFetchTime
+VAVAWH
+VCRUNTIME140.dll
+VERTEX_ORIGINAL_INDEX
+VS_VERSION_INFO
+VUUUUUUUH
+VWATAVAWH
+VarFileInfo
+VcWin32
+VcWin64
+VcXbox
+VcXbox360
+VcXboxOne
+VerSetConditionMask
+VerifyVersionInfoW
+Vertex orders to be rendered
+VertexBufferParameters
+VertexFormatParameters
+VisibleDestructibleChunkCount
+VoidPtr
+WATAUAVAWE3
+WATAUAVAWH
+WAUAVAWH
+WAUAVH
+WAVAWH
+WYvqU9
+WaitForSingleObjectEx
+WakeAllConditionVariable
+Whether or not there exists a separate bone buffer
+Whether or not there exists a separate bone buffer.
+White value
+Win64 
+X UWAUH
+XML serializer: %s: failed to convert string to value: %10s
+XML serializer: %s: failed to convert string to value: %10s...
+XML serializer: %s: failed to create object of type %s and version %u
+XML serializer: %s: failed to resize array
+XML serializer: %s: failed to set reference of type %s
+XML serializer: %s: invalid path
+XML serializer: %s: invalid type %s (expected %s)
+XML serializer: %s: missing both className and classNames attribute
+XML serializer: %s: unexpected included-attribute
+XML serializer: %s[].%s: unexpected type: %s (must be %s)
+XML serializer: %s[]: unexpected structure field: %s
+XML serializer: APX file has more than %d root objects, only %d will be read
+XML serializer: DOCTYPE is missing
+XML serializer: More than one root element encountered
+XML serializer: NvParameters must be root element
+XML serializer: array-element %s not under value-element
+XML serializer: buffer overflow
+XML serializer: element %s not under root element
+XML serializer: failed to create object of type %s and version %u
+XML serializer: struct-element %s not under value-element
+XML serializer: unknown element %s
+XML serializer: unknown error
+XML serializer: unknown version of APX file format: %u
+Yellow
+Yellow value
+[ VWAVH
+[[\\]
+[uniquePlanes.size(), planeCount), the uniquePlanes array is arranged such that you obtain the correct plane
+\$ ATAVAWH
+\$ AVH
+\$ AWH
+\$ SVAUH
+\$ UVWATAUAVAWH
+\$ UVWAVAWH
+\$ UVWH
+\$ VWAVH
+\$8D9l
+]\[Zt2L
+^__``\\aabb
+_CxxThrowException
+__C_specific_handler
+__acrt_iob_func
+__std_exception_copy
+__std_exception_destroy
+__std_type_info_destroy_list
+__std_type_info_name
+__stdio_common_vfprintf
+__stdio_common_vsprintf
+__vcrt_InitializeCriticalSectionEx
+_aligned_free
+_aligned_malloc
+_callnewh
+_cexit
+_configure_narrow_argv
+_crt_at_quick_exit
+_crt_atexit
+_debugger_
+_execute_onexit_table
+_fpclass
+_initialize_narrow_environment
+_initialize_onexit_table
+_initterm
+_initterm_e
+_purecall
+_register_onexit_function
+_seh_filter_dll
+_stricmp
+_strtoi64
+_strtoui64
+`.rdata
+`A^_^][
+`A_A]A\_]
+`A_A]]
+`A_A^A]A\_^]
+``[[}}]]
+a@A_A^A\
+access
+adjacentFaces
+always be obtained with vertexPartition[i+1]-vertexPartition[i].
+apex.dll
+api-ms-win-crt-convert-l1-1-0.dll
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-string-l1-1-0.dll
+api-ms-win-crt-utility-l1-1-0.dll
+atan2f
+bad allocation
+bad array new length
+boneCount
+bounds
+buffer
+bufferFormats
+buffers
+by a index buffer and an vertex buffer (see vertexBuffer).  The indices for
+by a vertex buffer and an index buffer (see indexBuffer).  The vertices for
+by starting with the plane p = uniquePlanes[index-uniquePlanes.size()].  Then, add widths[index-uniquePlanes.size()]
+can be always be obtained with indexPartition[i+1]-indexPartition[i].
+checksum
+className
+classNames
+correctly, see the description of planeCount.
+createModule
+createObjectDesc: Object already registered
+createObjectDesc: Object already registered with the given Actor
+createRenderDebugExport
+d$@D97H
+d$hE;f
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\apex_1.4\framework\include\ApexRenderMeshAsset.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsArray.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsHashInternals.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsSort.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsSortInternals.h
+deleteStaticBuffersAfterUse
+different mesh parts are stored in contiguous subsets of the whole index buffer.
+different mesh parts are stored in contiguous subsets of the whole vertex buffer.
+dotted with a point in the plane.  This plane is used to define convex volumes.
+e0A_A^A]A\]
+e@A_A^A]A\]
+effgghhiijjkkllmmn
+elements of the edges array represent these directions.
+encountered too many attributes
+events
+fclose
+fflush
+format
+fwrite
+gfffffffH
+gfffffffI
+hA_A^A]A\_^[]
+hasSeparateBoneBuffer
+height
+i is vertexPartition[i]. The vertexPartition array size is N+1, where N = the
+included
+indexBuffer
+indexPartition
+indexPartition for part i is indexPartition[i].  The indexPartition array
+instantiating more than %d projection matrices is not allowed!
+instantiating more than %d view matrices is not allowed!
+into submeshes, which correspond to a unique material name.  The distinction
+invalid view matrix ID viewID %d! see allocViewMatrix()
+isReferenced
+isdigit
+isprint
+it is the maximum distance below the unique plane over all vertices.
+kernel32.dll
+l$ ATAVAWH
+l$ VAVAWH
+l$ VWAVH
+l$09{X~(H
+l$0L9s`t/A
+l$4D9l$8
+l$Xfff
+localhost
+longDescription
+malloc
+materialNames
+memcmp
+memcpy
+memmove
+memset
+moduleName
+multipleOf
+namespace name refcount pointer valueIsSet
+need not be just material; this grouping may distinguish any render state which
+normal
+numObjects
+numObjects="
+number of mesh parts, and vertexPartition[N] = vertexBuffer.vertexCount (the
+nvidia::apex::ApexAssetAuthoring::setToolString
+nvidia::apex::ApexAssetHelper::getAssetFromName
+nvidia::apex::ApexAssetHelper::getAssetFromNameList
+nvidia::apex::ApexRenderMeshActor::addVertexBuffer
+nvidia::apex::ApexRenderMeshActor::forceLod
+nvidia::apex::ApexRenderMeshActor::getActiveLod
+nvidia::apex::ApexRenderMeshActor::getLodRange
+nvidia::apex::ApexRenderMeshActor::init
+nvidia::apex::ApexRenderMeshActor::removeVertexBuffer
+nvidia::apex::ApexRenderMeshAsset::createApexActor
+nvidia::apex::ApexRenderMeshAsset::createApexAssetPreview
+nvidia::apex::ApexRenderMeshAsset::getDefaultActorDesc
+nvidia::apex::ApexRenderMeshAsset::getDefaultAssetPreviewDesc
+nvidia::apex::ApexRenderMeshAssetAuthoring::createRenderMesh
+nvidia::apex::ApexRenderMeshAssetAuthoring::prepareForPlatform
+nvidia::apex::ApexRenderSubmesh::setParams
+nvidia::apex::ApexResourceProvider::destroy
+nvidia::apex::ApexResourceProvider::dumpResourceTable
+nvidia::apex::ApexSDKImpl::checkAssetName
+nvidia::apex::ApexSDKImpl::createAsset
+nvidia::apex::ApexSDKImpl::createAssetAuthoring
+nvidia::apex::ApexSDKImpl::createModule
+nvidia::apex::ApexSDKImpl::createObjectDesc
+nvidia::apex::ApexSDKImpl::getSerializePlatform
+nvidia::apex::ApexSDKImpl::releaseAsset
+nvidia::apex::ApexSDKImpl::releaseAssetAuthoring
+nvidia::apex::ApexSDKImpl::releaseObjectDesc
+nvidia::apex::ApexScene::allocProjMatrix
+nvidia::apex::ApexScene::allocViewMatrix
+nvidia::apex::ApexScene::destroy
+nvidia::apex::ApexScene::getEyeDirection
+nvidia::apex::ApexScene::getEyePosition
+nvidia::apex::ApexScene::getProjMatrix
+nvidia::apex::ApexScene::getRenderBuffer
+nvidia::apex::ApexScene::getRenderBufferScreenSpace
+nvidia::apex::ApexScene::getViewMatrix
+nvidia::apex::ApexScene::setProjMatrix
+nvidia::apex::ApexScene::setProjParams
+nvidia::apex::ApexScene::setUseViewProjMatrix
+nvidia::apex::ApexScene::setViewMatrix
+nvidia::apex::ApexScene::setViewParams
+oH9_`v8H
+objDescsResize
+objectName
+on the convex hull which have opposite normals, the plane for only one of those faces is recorded.
+opqrs
+p WATAUAVAWH
+p WAVAWH
+pA_A^A][]
+partBounds
+physx3
+planeCount
+powerOf
+projection matrix for projID %d is not a user-customized type! see allocProjMatrix()
+projection matrix for projID %d is not initialized! see allocProjMatrix()
+realloc
+refer to the face planes, and will be in the range [0, planeCount).  To interpret the indices
+refer to the vertices array.
+releaseObjectDesc: Unable to release object descriptor
+requires a separate draw call.
+sH9B sCM
+semantic
+serialize
+shortDescription
+simply use uniquePlanes[i] to find the corresponding plane.  For plane indicies i in the range
+simulation is still running
+size is N+1, where N = the number of mesh parts, and indexPartition[N] =
+size of the vertex buffer). This way, the number of vertices for part i can be
+smoothingGroups
+so may be larger than the array size of uniquePlanes.  For plane indices i less than uniquePlanes.size(),
+strchr
+strcmp
+strcpy_s
+strncmp
+strncpy_s
+strstr
+strtod
+strtol
+strtoul
+struct
+structElements
+submeshes
+surfaceFormat
+t"@81t
+t$ A97}o3
+t$ ATAVAWH
+t$ AVH
+t$ AWH
+t$ UWAWH
+t$ WATAUAVAWH
+t$ WATAVH
+t$ WATAWH
+t$ WAVAWH
+t$(A;v
+t$0L;IHv
+t$0fff
+t$4D;t$0}
+t$8fff
+t$8|$H
+t$8|%H
+t$@9+H
+t$@A_A^A]A\_
+t$HtYH
+t&;W$r
+t*9_ v%
+t/;{ s*H
+tMD8~(t
+tX9D$P~R3
+terminate
+textureUVOrigin
+the size of the indexBuffer.  This way, the number of indices for part i
+to the plane displacement p.d, and finally negate both the plane normal p.n and the displacement p.d.
+tolower
+toupper
+u+8D$`t#8C
+uZD8l$au
+u`HcD$8H
+ui9\$4~c
+uniqueEdgeDirectionCount
+uniqueEdgeDirectionCount entries.
+uniquePlanes
+uuD9{4
+u~;O ry;G`rtH
+version="
+vertexBuffer
+vertexCount
+vertexFormat
+vertexPartition
+vertices
+vertices are also recorded, explicitly defining all faces.
+view matrix for viewID %d is not initialized! see allocViewMatrix()
+volume
+wX9\$X~H
+widths
+winding
+wxxIIyywwzz)
+x UATAUAVAWH
+x UAVAWH
+xA_A^A]A\_^[]
+yIIxxwwy
+yPA88u
+|$ ATAVAW
+|$ ATAVAWH
+|$ AUAVAWH
+|$ AVH
+|$ AWH
+|$ UATAUAVAWH
+|$ UAVAWH
+|$(u^H
+|$0]\[Z
+|$89^8~0
+|$8@8k`t
+|$8@8kxt
+|$8H9;t
+|$8fD;
+|$TA9v
+|$`du#
+|$hE9f
+|$ht[D
+|$p+|$`
+||``}}qqbbxx
+||gg[[\\

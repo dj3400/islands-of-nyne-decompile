@@ -1,0 +1,371 @@
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ !"#$%&
+ A^A\_][
+ A_A^]
+ A_A^_
+ A_A^_^[
+ A_A^_^]
+ H3E H3E
+!This program cannot be run in DOS mode.
+(A_A^^[
+.?AUNamedValue@pvdsdk@physx@@
+.?AUPropertyMessageArg@pvdsdk@physx@@
+.?AUPropertyMessageEntry@pvdsdk@physx@@
+.?AUPropertyMessageEntryImpl@?A0x2385814a@@
+.?AUPtrOffset@pvdsdk@physx@@
+.?AVMutexImpl@shdfnd@physx@@
+.?AVPsFileBuffer@general_PxIOStream2@physx@@
+.?AVPvdDefaultFileTransport@pvdsdk@physx@@
+.?AVPvdDefaultSocketTransport@pvdsdk@physx@@
+.?AVtype_info@@
+.PEAUClassDescImpl@?A0x2385814a@@
+.PEAUProfileZoneClient@pvdsdk@physx@@
+.PEAUPropDescImpl@?A0x2385814a@@
+.PEAUPropertyMessageDescriptionImpl@?A0x2385814a@@
+.PEAVPvdClient@pvdsdk@physx@@
+.PEAVPvdCommand@PvdInstanceDataStream@pvdsdk@physx@@
+.pdata
+040904b0
+0A^_^][
+0A_A^A]A\_
+0A_A^A]A\_^]
+1.0.0.0
+9\$ v 
+9o vhH
+9o4vefff
+9q0vpH
+9s4vtD
+9s4vuD
+9s4v}D
+9sDvoD
+9w v!f
+9w8v+H
+9y vcH
+;S t&;S$r
+;W t/H
+;|$Pu8
+</assembly>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<allocation names disabled>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+<no allocation names in this config>
+??0Allocator@shdfnd@physx@@QEAA@PEBD@Z
+??0MutexImpl@shdfnd@physx@@QEAA@XZ
+??0PxFoundation@physx@@QEAA@AEBV01@@Z
+??0PxFoundation@physx@@QEAA@XZ
+??0Socket@shdfnd@physx@@QEAA@AEBV012@@Z
+??0Socket@shdfnd@physx@@QEAA@_N0@Z
+??1MutexImpl@shdfnd@physx@@QEAA@XZ
+??1PxFoundation@physx@@MEAA@XZ
+??1Socket@shdfnd@physx@@UEAA@XZ
+??4Allocator@shdfnd@physx@@QEAAAEAV012@$$QEAV012@@Z
+??4Allocator@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??4MutexImpl@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??4PxFoundation@physx@@QEAAAEAV01@AEBV01@@Z
+??4Socket@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??4ThreadImpl@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??4Time@shdfnd@physx@@QEAAAEAV012@$$QEAV012@@Z
+??4Time@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??_7PxFoundation@physx@@6B@
+??_7Socket@shdfnd@physx@@6B@
+??_FAllocator@shdfnd@physx@@QEAAXXZ
+??_FSocket@shdfnd@physx@@QEAAXXZ
+?PxCreatePvd@physx@@YAPEAVPxPvd@1@AEAVPxFoundation@1@@Z
+?PxDefaultPvdFileTransportCreate@physx@@YAPEAVPxPvdTransport@1@PEBD@Z
+?PxDefaultPvdSocketTransportCreate@physx@@YAPEAVPxPvdTransport@1@PEBDHI@Z
+?SetPvdAllocatorCallback@pvdsdk@physx@@YAXPEAVPxAllocatorCallback@2@@Z
+?connect@Socket@shdfnd@physx@@QEAA_NPEBDGI@Z
+?create@PvdDataStream@pvdsdk@physx@@SAPEAV123@PEAVPxPvd@3@@Z
+?create@PvdUserRenderer@pvdsdk@physx@@SAPEAV123@I@Z
+?createProfileZone@PxProfileZone@profile@physx@@SAAEAV123@PEAVPxAllocatorCallback@3@PEBDUPxProfileNames@23@I@Z
+?disconnect@Socket@shdfnd@physx@@QEAAXXZ
+?error@Foundation@shdfnd@physx@@QEAAXW4Enum@PxErrorCode@3@PEBDH1ZZ
+?flush@Socket@shdfnd@physx@@QEAA_NXZ
+?getAllocator@Foundation@shdfnd@physx@@QEAAAEAVPxAllocatorCallback@3@XZ
+?getAllocator@shdfnd@physx@@YAAEAVPxAllocatorCallback@2@XZ
+?getAllocatorCallback@Foundation@shdfnd@physx@@UEAAAEAVPxAllocatorCallback@3@XZ
+?getBootCounterFrequency@Time@shdfnd@physx@@SAAEBUCounterFrequencyToTensOfNanos@23@XZ
+?getCounterFrequency@Time@shdfnd@physx@@SA?AUCounterFrequencyToTensOfNanos@23@XZ
+?getCurrentCounterValue@Time@shdfnd@physx@@SA_KXZ
+?getCurrentTimeInTensOfNanoSeconds@Time@shdfnd@physx@@SA_KXZ
+?getErrorCallback@Foundation@shdfnd@physx@@UEAAAEAVPxErrorCallback@3@XZ
+?getErrorLevel@Foundation@shdfnd@physx@@UEBA?AW4Enum@PxErrorCode@3@XZ
+?getId@ThreadImpl@shdfnd@physx@@SA_KXZ
+?getInstance@Foundation@shdfnd@physx@@SAAEAV123@XZ
+?getInternalErrorCallback@Foundation@shdfnd@physx@@QEAAAEAVPxErrorCallback@3@XZ
+?getNamedAllocMap@Foundation@shdfnd@physx@@QEAAAEAV?$HashMap@PEBVNamedAllocator@shdfnd@physx@@PEBDU?$Hash@PEBVNamedAllocator@shdfnd@physx@@@23@VNonTrackingAllocator@23@@23@XZ
+?getNamedAllocMutex@Foundation@shdfnd@physx@@QEAAAEAV?$MutexT@VAllocator@shdfnd@physx@@@23@XZ
+?getReportAllocationNames@Foundation@shdfnd@physx@@UEBA_NXZ
+?getSize@MutexImpl@shdfnd@physx@@SAAEBIXZ
+?getTempAllocFreeTable@Foundation@shdfnd@physx@@QEAAAEAV?$Array@PEATTempAllocatorChunk@shdfnd@physx@@VAllocator@23@@23@XZ
+?getTempAllocMutex@Foundation@shdfnd@physx@@QEAAAEAV?$MutexT@VAllocator@shdfnd@physx@@@23@XZ
+?isConnected@Socket@shdfnd@physx@@QEBA_NXZ
+?lock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?sNumTensOfNanoSecondsInASecond@Time@shdfnd@physx@@2_KB
+?setBlocking@Socket@shdfnd@physx@@QEAAX_N@Z
+?setErrorLevel@Foundation@shdfnd@physx@@UEAAXW4Enum@PxErrorCode@3@@Z
+?setReportAllocationNames@Foundation@shdfnd@physx@@UEAAX_N@Z
+?strlcpy@shdfnd@physx@@YA_KPEAD_KPEBD@Z
+?unlock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?write@Socket@shdfnd@physx@@QEAAIPEBEI@Z
+@.00cfg
+@.data
+@.gfids
+@.idata
+@.reloc
+@.rsrc
+@A]A\_
+@A_A^_
+@SUVWAVH
+@SUWATAVH
+@SVAVAWH
+@SVWAVAWH
+@SVWAVH
+@SWAVH
+@UAVAWH
+@USATAUAVAWH
+@USVWATAUAVAWH
+@UVWAVAWH
+ATAVAWH
+A^A]_^[
+A^_^][
+A_A^A\_[]
+A_A^A]A\[]
+A_A^A]A\]H
+A_A^A]A\_^[]
+A_A^_^]
+Address
+ArrayData
+C 9C4u(
+C 9C4u-
+C 9C4uR
+C 9C4uy
+C(9C<uR
+C(9C<uS
+C(9C<uy
+C0;S4t
+C8;S<t
+C@H+C8H
+CHECKED
+C`H+CXH
+ClassDescImpl
+CompanyName
+ContextId
+Copyright (C) 2016 NVIDIA Corporation
+CudaData
+D9F<vyD
+D9F<v|D
+D9N<vrD
+D9S(v$H
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\PxPvdSDKPROFILE_x64.pdb
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsArray.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsMutex.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\pvd\src\PxProfileEventImpl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\pvd\src\PxPvdDataStream.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\pvd\src\PxPvdDefaultFileTransport.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\pvd\src\PxPvdDefaultSocketTransport.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\pvd\src\PxPvdImpl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\pvd\src\PxPvdObjectModelMetaData.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\pvd\src\PxPvdProfileZoneClient.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\pvd\src\PxPvdUserRenderer.cpp
+DisableThreadLibraryCalls
+E(+E ;EPr
+E(+E H
+EventId
+EventType
+F(A+F A;FPr
+FileDescription
+FileVersion
+G 9G4uM
+G(9G<uM
+G(A+G A;GPr
+G09GDuM
+GetCurrentProcessId
+GetCurrentThreadId
+GetModuleHandleW
+GetStartupInfoW
+GetSystemTimeAsFileTime
+H;4(u1H
+Handle
+Header
+InitializeSListHead
+InternalName
+IsDebuggerPresent
+IsProcessorFeaturePresent
+K UATAVI
+KERNEL32.dll
+L$ SVWAUAVH
+L$ USWATAVAWH
+L$ VWH
+LegalCopyright
+LoadLibraryA
+MemoryEventStringBuffer
+MetaDataProvider
+NVIDIA Corporation
+NamedValue
+NonTrackedAlloc
+ObjectRef
+OriginalFilename
+PA_A^_H
+PROFILE
+Parser<false>
+Parser<true>
+PhysXSDK
+ProductName
+ProductVersion
+ProfileZoneClient
+PropDescImpl
+PropertyMessageDescriptionImpl
+PropertyMessageDescriptionImpl::mEntries
+PropertyMessageDescriptionImpl::mEntryImpls
+PropertyMessageDescriptionImpl::mStringOffsets
+PvdBool
+PvdColor
+PvdCommStreamBufferedEventSink::mSPVBuffer
+PvdDataStream::create - pvd must be non-NULL!
+PvdF32
+PvdF64
+PvdI16
+PvdI32
+PvdI64
+PvdImpl
+PvdMemClient
+PvdObjectModelMetaData::clone
+PvdObjectModelMetaDataImpl
+PvdOutStream
+PvdProfileZoneClient
+PvdU16
+PvdU32
+PvdU64
+PvdUserRenderParser::mBuffer
+PvdUserRenderer
+PxBounds3
+PxFoundation
+PxFoundationPROFILE_x64.dll
+PxGetFoundation
+PxMat33
+PxMat44
+PxProfileMemoryEventBuffer
+PxProfileZone
+PxPvd::connect - recall connect! Should call disconnect before re-connect.
+PxPvdSDK
+PxPvdSDK 64bit Dynamic Link Library
+PxPvdSDKPROFILE_x64.dll
+PxPvdSDK_x64
+PxPvdSDK_x64.dll
+PxPvdSetFoundationDelayLoadHook
+PxQuat
+PxSetProfilerCallback
+PxTransform
+PxVec2
+PxVec3
+PxVec4
+QueryPerformanceCounter
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SWATAVH
+SetUnhandledExceptionFilter
+StreamOptions
+String
+StringFileInfo
+StringHandle
+StringTableImpl
+TDataType
+TensOfNanoSeconds
+ThreadId
+ThreadPriority
+Timestamp
+Translation
+U32Array4
+UATAUAVAWH
+UAVAWH
+USVWATAUAVAWH
+UVWATAUAVAWH
+UVWAVAWH
+UnhandledExceptionFilter
+UserRenderBuffer
+UserRenderer
+VCRUNTIME140.dll
+VS_VERSION_INFO
+VarFileInfo
+VoidPtr
+WATAUAVAWH
+WATAUH
+WAVAWH
+XA^A\_[
+XA^_^[
+\$ AVH
+\$ UVWH
+\$ UWAWH
+\$ VWAVH
+__C_specific_handler
+__std_type_info_destroy_list
+__std_type_info_name
+_cexit
+_configure_narrow_argv
+_crt_at_quick_exit
+_crt_atexit
+_debugger_
+_execute_onexit_table
+_initialize_narrow_environment
+_initialize_onexit_table
+_initterm
+_initterm_e
+_purecall
+_register_onexit_function
+_seh_filter_dll
+`.rdata
+`A_A^A\
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-string-l1-1-0.dll
+column0
+column1
+column2
+column3
+const char*
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsArray.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsHashInternals.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\pvd\src\PxProfileMemoryBuffer.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\pvd\src\PxProfileMemoryEventParser.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\pvd\src\PxPvdFoundation.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\pvd\src\PxPvdObjectModelInternalTypes.h
+events
+fclose
+fflush
+fwrite
+l$ AVH
+l$ VWAVH
+maximum
+memcpy
+memmove
+memory event stream
+memset
+minimum
+physx3
+physx3_debugger_internal
+profile event stream
+render event stream
+strcmp
+strstr
+struct physx::profile::MemoryEvent
+struct physx::profile::ProfileEvent
+t$ AVH
+t$ UWAVH
+t$ WATAUAVAWH
+t$ WAVAWH
+t$8fff
+t$8|$H
+t$p;EPr
+t&;W$r
+terminate
+xmD9\$P|fD
+|$ AVH

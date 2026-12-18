@@ -1,0 +1,1380 @@
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ APEX Dynamic Link Library
+ A_A^A\
+ A_A^A]A\_
+ A_A^_
+ A_A^_^]
+ H3E H3E
+!This program cannot be run in DOS mode.
+%s %s %s
+%s %s %s  %s %s %s 
+%s %s %s  %s %s %s  %s %s %s
+%s %s %s  %s %s %s  %s %s %s  %s %s %s
+%s %s %s %s
+%s %s %s %s  %s %s %s 
+%s %s %s %s  %s %s %s %s  %s %s %s %s  %s %s %s %s
+%s: failed to copy legacy data
+%s: setting non-finite floating point value
+%s[%d]: setting non-finite floating point value
+(B:Sh2
+.?AUBonePlane_Type@ClothingAssetParameters_0p11NS@parameterized@nvidia@@
+.?AUEdgeWithFace@apex@nvidia@@
+.?AUHalfedge@HalfedgeMesh@apex@nvidia@@
+.?AUIntPair@apex@nvidia@@
+.?AUMarker@apex@nvidia@@
+.?AV?$Array@IV?$ReflectionAllocator@I@shdfnd@physx@@@shdfnd@physx@@
+.?AV?$Array@UMarker@apex@nvidia@@V?$ReflectionAllocator@UMarker@apex@nvidia@@@shdfnd@physx@@@shdfnd@physx@@
+.?AVModuleClothingLegacy@legacy@apex@nvidia@@
+.?AVModuleCommonLegacy@legacy@apex@nvidia@@
+.?AVModuleDestructibleLegacy@legacy@apex@nvidia@@
+.?AVModuleFrameworkLegacy@legacy@apex@nvidia@@
+.?AVModuleLegacy@legacy@apex@nvidia@@
+.?AVMutexImpl@shdfnd@physx@@
+.?AVPxPlane@physx@@
+.?AVPxVec3@physx@@
+.?AVPxVec4@physx@@
+.?AVbad_alloc@std@@
+.?AVbad_array_new_length@std@@
+.?AVexception@std@@
+.?AVtype_info@@
+.PEAVPxVec3@physx@@
+.PEAVPxVec4@physx@@
+.gfids
+.pdata
+.t;(tB
+040904b0
+0A_A^A]A\_
+1.4.0
+1.4.0.0
+79D$ }
+7D;xX}
+8D$Ht\
+9L$$t"H
+9PX~$D
+9YX~/H
+9YX~=H
+9YX~@H
+9Y`~=H
+9Yp~=H
+9^h~0H
+9iX~*H
+9iX~8H
+9kX~)H
+9kh~*H
+9l$H~Bf
+9yX~.H
+9yX~4H
+9yX~4L
+9yX~<H
+9yX~?H
+9yX~BH
+9yX~EH
+9y`~<H
+9y`~BH
+9yp~<H
+9{h~5H
+9{p~)L
+;^%uRT
+</assembly>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<allocation names disabled>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+>9D$ }
+??0MutexImpl@shdfnd@physx@@QEAA@XZ
+??0ReadWriteLock@shdfnd@physx@@QEAA@XZ
+??1MutexImpl@shdfnd@physx@@QEAA@XZ
+??1ReadWriteLock@shdfnd@physx@@QEAA@XZ
+?atomicDecrement@shdfnd@physx@@YAHPECH@Z
+?atomicIncrement@shdfnd@physx@@YAHPECH@Z
+?getAllocator@shdfnd@physx@@YAAEAVPxAllocatorCallback@2@XZ
+?getId@ThreadImpl@shdfnd@physx@@SA_KXZ
+?getSize@MutexImpl@shdfnd@physx@@SAAEBIXZ
+?lock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?lockReader@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?lockWriter@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?snprintf@shdfnd@physx@@YAHPEAD_KPEBDZZ
+?strcmp@shdfnd@physx@@YAHPEBD0@Z
+?stricmp@shdfnd@physx@@YAHPEBD0@Z
+?strlcat@shdfnd@physx@@YA_KPEAD_KPEBD@Z
+?strlcpy@shdfnd@physx@@YA_KPEAD_KPEBD@Z
+?strnicmp@shdfnd@physx@@YAHPEBD0_K@Z
+?unlock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?unlockReader@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?unlockWriter@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?vsnprintf@shdfnd@physx@@YAHPEAD_KPEBD0@Z
+@ D;HX|
+@ D;XX
+@ D;`H
+@.00cfg
+@.data
+@.idata
+@.reloc
+@.rsrc
+@8l$Hu
+@A_A^_
+@A_A^_^]
+@SUVWATAUAVAWH
+@SUVWATAUAVH
+@SUVWATAVH
+@SUVWAVH
+@SVWAVAWH
+@SWAUH
+@UATAUAVAWH
+@UAUAWH
+@UAVAWH
+@USATAUAVAWH
+@USVATAUAVH
+@USVAUH
+@USVWATAUAVAWH
+@USVWATAVAWH
+@USVWAUAVAWH
+@USVWAVAWH
+@USVWH
+@USWATAWH
+@UVAUAVH
+@UVWAVAWH
+@UWATH
+@UWAVAWH
+A ;PX|
+A D;@X|
+A9QX~DD
+ACCUMULATE_DAMAGE
+ACCURATE_RAYCASTS
+APEX Dynamic Link Library
+APEX_1.4
+APEX_LegacyPROFILE_x64.dll
+ASSET_DEFINED_SUPPORT
+AXA;CXt
+A]_^[]
+A^A\_^][
+A^A]A\^[]
+A^A]A\_^[]
+A^A]A\_^][
+A^A]^]
+A^_^][
+A_A\_[]
+A_A^A\_^[]
+A_A^A]A\[]
+A_A^A]A\]
+A_A^A]A\^]
+A_A^A]A\_
+A_A^A]A\_^[]
+A_A^A]A\_^]
+A_A^A]A\_^][
+A_A^A]_^[]
+A_A^^][
+A_A^_]
+A_A^_^[
+A_A^_^[]
+A_A^_^]
+A__^][
+ActorDescFlags
+ActorDescTemplate
+ActorEntry
+Actors
+Adaption
+B;|$HsAH
+Backstop
+BackstopPrecise
+Barycentric coordinates for normal is not valid. SubmeshIndex: %i, VertexIndex: %i. MapIndex: %i
+Barycentric coordinates for position is not valid. SubmeshIndex: %i, VertexIndex: %i. MapIndex: %i
+Barycentric coordinates for tangent is not valid. SubmeshIndex: %i, VertexIndex: %i. MapIndex: %i
+BasicFSDebugRenderParams
+BasicIosDebugRenderParams
+BehaviorGroup
+BendingFibers
+BodyDescFlags
+BodyDescTemplate
+BoneEntry
+BoneFrames
+BoneNames
+BonePlane
+BoneSphere
+Bounds
+Bounds3
+BufferF32x1
+BufferF32x2
+BufferF32x3
+BufferF32x4
+BufferFormat
+BufferU16x1
+BufferU16x2
+BufferU16x3
+BufferU16x4
+BufferU32x1
+BufferU32x2
+BufferU32x3
+BufferU32x4
+BufferU8x1
+BufferU8x2
+BufferU8x3
+BufferU8x4
+C 9C4uy
+C@+C8H
+CCDMotionThreshold
+CRUMBLE_SMALLEST_CHUNKS
+CRUMBLE_VIA_RUNTIME_FRACTURE
+C`@8|(
+CachedOverlaps
+CloseHandle
+ClothDescTemplate
+ClothingActorFlags
+ClothingActorParam
+ClothingAssetParameters
+ClothingCookedParam
+ClothingCookedPhysX3Param
+ClothingDebugRenderParams
+ClothingGraphicalLodParameters
+ClothingMaterial
+ClothingMaterialLibraryParameters
+ClothingModuleParameters
+ClothingPhysicalMeshParameters
+ClothingPreviewParam
+Clothing_Legacy
+CollisionShapes
+CollisionShapesWire
+Color0
+Color1
+Color2
+Color3
+Color4
+Color5
+Common_Legacy
+CompanyName
+Compression
+ComputePhysicsMeshNormals
+ComputeRenderData
+ConstrainCoefficient
+ContactPairFlag
+ConvexHullParameters
+CookedEntry
+CookedPhysicalSubmesh
+Copyright (C) 2015 NVIDIA Corporation
+CorrectSimulationNormals
+CreateEventW
+Created before this tool string was implemented
+CrossSectionFibers
+D$08D$8
+D$09D$8
+D$0;D$8
+D$0f9D$8
+D$@kT$0
+D$@u-C
+D$DA;F(
+D$H9D$ s"
+D$X;\$@|
+D9@X~?
+D9@X~AA
+D9@X~S
+D9N<vyD
+D9PX~NA
+D9PX~n
+D9sH~YI
+D9sh~&I
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\APEX_LegacyPROFILE_x64.pdb
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing_legacy\include\ConversionClothingAssetParameters_0p10_0p11.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing_legacy\include\ConversionClothingAssetParameters_0p11_0p12.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing_legacy\src\autogen\ModuleClothingLegacy.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\common_legacy\src\autogen\ModuleCommonLegacy.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\destructible_legacy\src\autogen\ModuleDestructibleLegacy.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\framework_legacy\src\autogen\ModuleFrameworkLegacy.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\legacy\src\ModuleLegacy.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\filebuf\include\PsMemoryBuffer.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsArray.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsMutex.h
+DEBRIS_MAX_SEPARATION
+DEBRIS_TIMEOUT
+DONOTSERIALIZE
+DamageSpreadFunction
+DarkBlue
+DarkGray
+DarkGreen
+DarkPurple
+DarkRed
+DebugColorParams
+DebugRenderParams
+Default
+DeleteCriticalSection
+DestructibleActorChunks
+DestructibleActorParam
+DestructibleActorState
+DestructibleAssetCollisionDataSet
+DestructibleAssetParameters
+DestructibleDebugRenderParams
+DestructibleDepthParameters
+DestructibleModuleParameters
+DestructibleParameters
+DestructibleParametersFlag
+DestructiblePreviewParam
+Destructible_Legacy
+DisableThreadLibraryCalls
+Eh9t$(
+Emerald
+EmitterDebugRenderParams
+Enable
+EnterCriticalSection
+FabricGPU
+Failed to upgrade reference of class %s to version %u
+FiberRange
+FileDescription
+FileVersion
+First invalid item: 
+ForceArrowsHigh
+ForceArrowsLow
+ForceArrowsNorm
+ForceEmbedded
+ForceFieldDebugRenderParams
+ForceNative
+FractureAttachment
+FractureGlass
+FractureVoronoi
+Framework_Legacy
+G 9Xx|$
+G ;Xx~
+G D;xX
+G(9G<uM
+GRBSettings
+GetApexSDK
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetInternalApexSDK
+GetModuleHandleW
+GetProcAddress
+GetStartupInfoW
+GetSystemTimeAsFileTime
+GlobalPose
+GraphicalVertexBones
+GroupsMask
+H9+t2L
+IGNORE_CONTACT_CALLBACKS
+IGNORE_POSE_UPDATES
+IGNORE_RAYCAST_CALLBACKS
+INCLUDED
+INT16_MAX
+INT16_MIN
+INT32_MAX
+INT32_MIN
+INT8_MAX
+INT8_MIN
+InitializeConditionVariable
+InitializeSListHead
+InstanceInfo
+IntPair
+Internal error while setting enum value %s
+InternalName
+IofxDebugRenderParams
+IsDebuggerPresent
+IsProcessorFeaturePresent
+KERNEL32.dll
+L$ USVWAUH
+L$88L$0
+L$DA9N(
+L$d;|$Hs
+L$pD9gH
+L9s@t1A
+L9sPtvH
+L9spt9A
+LODWeights
+LeaveCriticalSection
+Legacy
+LegalCopyright
+LengthFibers
+LightBlue
+LightGray
+LightGreen
+LightRed
+LodBenefits
+LodDistanceScale
+MassScale
+MaxDistance
+MaxDistanceInwards
+MaxDistanceScale
+MeshCookedCollisionStream
+MeshCookedCollisionStreamsAtScale
+MeshDynamic
+MeshStatic
+Multipliable
+NVIDIA Corporation
+NV_MAX_F32
+NV_MIN_F32
+NX_AF_CONTACT_MODIFICATION
+NX_AF_DISABLE_COLLISION
+NX_AF_DISABLE_RESPONSE
+NX_AF_FLUID_DISABLE_COLLISION
+NX_AF_FORCE_CONE_FRICTION
+NX_AF_LOCK_COM
+NX_AF_USER_ACTOR_PAIR_FILTERING
+NX_BF_DISABLE_GRAVITY
+NX_BF_ENERGY_SLEEP_TEST
+NX_BF_FILTER_SLEEP_VEL
+NX_BF_VISUALIZATION
+NX_IGNORE_PAIR
+NX_NOTIFY_CONTACT_MODIFICATION
+NX_NOTIFY_FORCES
+NX_NOTIFY_ON_END_TOUCH
+NX_NOTIFY_ON_END_TOUCH_FORCE_THRESHOLD
+NX_NOTIFY_ON_IMPACT
+NX_NOTIFY_ON_ROLL
+NX_NOTIFY_ON_SLIDE
+NX_NOTIFY_ON_START_TOUCH
+NX_NOTIFY_ON_START_TOUCH_FORCE_THRESHOLD
+NX_NOTIFY_ON_TOUCH
+NX_NOTIFY_ON_TOUCH_FORCE_THRESHOLD
+NX_SF_CLOTH_DISABLE_COLLISION
+NX_SF_CLOTH_DRAIN
+NX_SF_CLOTH_TWOWAY
+NX_SF_DISABLE_COLLISION
+NX_SF_DISABLE_RAYCASTING
+NX_SF_DISABLE_RESPONSE
+NX_SF_DISABLE_SCENE_QUERIES
+NX_SF_DYNAMIC_DYNAMIC_CCD
+NX_SF_FEATURE_INDICES
+NX_SF_FLUID_DISABLE_COLLISION
+NX_SF_FLUID_DRAIN
+NX_SF_FLUID_TWOWAY
+NX_SF_POINT_CONTACT_FORCE
+NX_SF_SOFTBODY_DISABLE_COLLISION
+NX_SF_SOFTBODY_DRAIN
+NX_SF_SOFTBODY_TWOWAY
+NX_SF_VISUALIZATION
+NX_TRIGGER_ON_ENTER
+NX_TRIGGER_ON_LEAVE
+NX_TRIGGER_ON_STAY
+NiApexRenderMeshAsset
+NonTrackedAlloc
+NxClothMesh or NxSoftBodyMesh
+OVERRIDE_IMPACT_DAMAGE
+OVERRIDE_IMPACT_DAMAGE_VALUE
+Orange
+OriginalFilename
+P3ActorDescTemplate
+P3ActorFlags
+P3BodyDescFlags
+P3BodyDescTemplate
+P3FilterData
+P3PairFlag
+P3ShapeDescTemplate
+P3ShapeFlags
+PA_A^A\_^
+PX_MAX_F32
+PX_MAX_F64
+PX_MAX_I16
+PX_MAX_I32
+PX_MAX_I8
+PX_MAX_U16
+PX_MIN_F32
+PX_MIN_F364
+PX_MIN_F64
+PX_MIN_I16
+PX_MIN_I32
+PX_MIN_I8
+PX_U32_MAX
+ParallelCpuSkinning
+ParallelMeshMeshSkinning
+ParallelPhysXMeshSkinning
+ParticleIosDebugRenderParams
+ParticlesDebugRenderParams
+PhaseDesc
+PhysicalLod
+PhysicalMesh
+PhysicalSubmesh
+PhysicalVertexBones
+PhysicsMeshIndices
+PhysicsMeshNormals
+PhysicsMeshSolid
+PhysicsMeshWire
+PhysicsSubmeshPartitioning
+Pointer
+PoseArrows
+ProductName
+ProductVersion
+Purple
+PxFoundationPROFILE_x64.dll
+PxGetFoundation
+QueryPerformanceCounter
+READONLY
+RTFractureBehaviorGroup
+RecomputeNormals
+RecomputeSubmeshes
+RecomputeTangents
+RecomputeVertices
+RelativeLodBenefitsScreenPos
+RelativeLodBenefitsThickness
+RenderBitangents
+RenderMeshAssetParameters
+RenderNormals
+RenderTangents
+ResetEvent
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+RuntimeFracture
+RuntimeFractureType
+STRUCT
+SUVAVAWH
+SUVWAWH
+SelfCollision
+SelfCollisionAttenuation
+SelfCollisionWire
+SetDesc
+SetEvent
+SetUnhandledExceptionFilter
+ShapeDescFlags
+ShapeDescTemplate
+ShearingFibers
+ShowInLocalSpace
+SimulationParams
+Skeleton
+SkinClothMapB
+SkinClothMapC
+SkinClothMapD
+SkinMapActual
+SkinMapAll
+SkinMapBad
+SkinMapInvalidBary
+SkinnedPositions
+SleepConditionVariableCS
+SolverMode
+StiffnessScaling
+StretchingLimit
+String
+StringFileInfo
+Struct
+StructureSettings
+SubmeshParameters
+SurfaceBufferParameters
+SurfaceTraceParameters
+SurfaceTraceSetParameters
+T$xH9|$`t
+TAKE_IMPACT_DAMAGE
+THRESHOLD_DISTANCE_DESTRUCTIBLE_ACTOR_NAME
+THRESHOLD_DISTANCE_DESTRUCTIBLE_ACTOR_POSE
+THRESHOLD_DISTANCE_DESTRUCTIBLE_FRAGMENT_POSE
+TerminateProcess
+TethersActive
+TethersInactive
+TetraLink
+The asset contains more than 32 planes for collision convexes, some of them will not be simulated with 3.x cloth.
+Transform
+Translation
+TurbulenceFSDebugRenderParams
+UATAUAVAWH
+UATAUH
+UAUAWI
+UAVAWI
+UINT16_MAX
+UINT32_MAX
+USER_FLAG_0
+USER_FLAG_1
+USER_FLAG_2
+USER_FLAG_3
+USE_VALID_BOUNDS
+USVAUI
+USVWATAUAVAWH
+USVWATAUAVH
+USVWATAVAWH
+UVATAUAVAWH
+UVWATAUAVAWH
+UVWAVAWH
+Unable to upgrade included reference of class %s, actual version (%u) is higher than preferred version (%u), your conversion may not work properly
+Unaligned memory allocation for class BufferF32x4_0p0
+Unaligned memory allocation for class CachedOverlaps_0p0
+Unaligned memory allocation for class ClothingActorParam_0p0
+Unaligned memory allocation for class ClothingActorParam_0p1
+Unaligned memory allocation for class ClothingActorParam_0p10
+Unaligned memory allocation for class ClothingActorParam_0p11
+Unaligned memory allocation for class ClothingActorParam_0p12
+Unaligned memory allocation for class ClothingActorParam_0p13
+Unaligned memory allocation for class ClothingActorParam_0p14
+Unaligned memory allocation for class ClothingActorParam_0p15
+Unaligned memory allocation for class ClothingActorParam_0p16
+Unaligned memory allocation for class ClothingActorParam_0p17
+Unaligned memory allocation for class ClothingActorParam_0p2
+Unaligned memory allocation for class ClothingActorParam_0p3
+Unaligned memory allocation for class ClothingActorParam_0p4
+Unaligned memory allocation for class ClothingActorParam_0p5
+Unaligned memory allocation for class ClothingActorParam_0p6
+Unaligned memory allocation for class ClothingActorParam_0p7
+Unaligned memory allocation for class ClothingActorParam_0p8
+Unaligned memory allocation for class ClothingActorParam_0p9
+Unaligned memory allocation for class ClothingAssetParameters_0p0
+Unaligned memory allocation for class ClothingAssetParameters_0p1
+Unaligned memory allocation for class ClothingAssetParameters_0p10
+Unaligned memory allocation for class ClothingAssetParameters_0p11
+Unaligned memory allocation for class ClothingAssetParameters_0p12
+Unaligned memory allocation for class ClothingAssetParameters_0p13
+Unaligned memory allocation for class ClothingAssetParameters_0p2
+Unaligned memory allocation for class ClothingAssetParameters_0p3
+Unaligned memory allocation for class ClothingAssetParameters_0p4
+Unaligned memory allocation for class ClothingAssetParameters_0p5
+Unaligned memory allocation for class ClothingAssetParameters_0p6
+Unaligned memory allocation for class ClothingAssetParameters_0p7
+Unaligned memory allocation for class ClothingAssetParameters_0p8
+Unaligned memory allocation for class ClothingAssetParameters_0p9
+Unaligned memory allocation for class ClothingCookedParam_0p0
+Unaligned memory allocation for class ClothingCookedParam_0p1
+Unaligned memory allocation for class ClothingCookedParam_0p2
+Unaligned memory allocation for class ClothingCookedPhysX3Param_0p0
+Unaligned memory allocation for class ClothingCookedPhysX3Param_0p1
+Unaligned memory allocation for class ClothingCookedPhysX3Param_0p2
+Unaligned memory allocation for class ClothingCookedPhysX3Param_0p3
+Unaligned memory allocation for class ClothingCookedPhysX3Param_0p4
+Unaligned memory allocation for class ClothingGraphicalLodParameters_0p0
+Unaligned memory allocation for class ClothingGraphicalLodParameters_0p1
+Unaligned memory allocation for class ClothingGraphicalLodParameters_0p2
+Unaligned memory allocation for class ClothingGraphicalLodParameters_0p3
+Unaligned memory allocation for class ClothingGraphicalLodParameters_0p4
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p0
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p1
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p10
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p11
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p12
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p13
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p2
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p3
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p4
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p5
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p6
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p7
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p8
+Unaligned memory allocation for class ClothingMaterialLibraryParameters_0p9
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p0
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p1
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p10
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p2
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p3
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p4
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p5
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p6
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p7
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p8
+Unaligned memory allocation for class ClothingPhysicalMeshParameters_0p9
+Unaligned memory allocation for class ConvexHullParameters_0p0
+Unaligned memory allocation for class DestructibleActorParam_0p0
+Unaligned memory allocation for class DestructibleActorParam_0p1
+Unaligned memory allocation for class DestructibleActorParam_0p10
+Unaligned memory allocation for class DestructibleActorParam_0p11
+Unaligned memory allocation for class DestructibleActorParam_0p12
+Unaligned memory allocation for class DestructibleActorParam_0p13
+Unaligned memory allocation for class DestructibleActorParam_0p14
+Unaligned memory allocation for class DestructibleActorParam_0p15
+Unaligned memory allocation for class DestructibleActorParam_0p16
+Unaligned memory allocation for class DestructibleActorParam_0p17
+Unaligned memory allocation for class DestructibleActorParam_0p18
+Unaligned memory allocation for class DestructibleActorParam_0p19
+Unaligned memory allocation for class DestructibleActorParam_0p2
+Unaligned memory allocation for class DestructibleActorParam_0p20
+Unaligned memory allocation for class DestructibleActorParam_0p21
+Unaligned memory allocation for class DestructibleActorParam_0p22
+Unaligned memory allocation for class DestructibleActorParam_0p23
+Unaligned memory allocation for class DestructibleActorParam_0p24
+Unaligned memory allocation for class DestructibleActorParam_0p25
+Unaligned memory allocation for class DestructibleActorParam_0p26
+Unaligned memory allocation for class DestructibleActorParam_0p27
+Unaligned memory allocation for class DestructibleActorParam_0p28
+Unaligned memory allocation for class DestructibleActorParam_0p29
+Unaligned memory allocation for class DestructibleActorParam_0p3
+Unaligned memory allocation for class DestructibleActorParam_0p30
+Unaligned memory allocation for class DestructibleActorParam_0p31
+Unaligned memory allocation for class DestructibleActorParam_0p4
+Unaligned memory allocation for class DestructibleActorParam_0p5
+Unaligned memory allocation for class DestructibleActorParam_0p6
+Unaligned memory allocation for class DestructibleActorParam_0p7
+Unaligned memory allocation for class DestructibleActorParam_0p8
+Unaligned memory allocation for class DestructibleActorParam_0p9
+Unaligned memory allocation for class DestructibleActorState_0p0
+Unaligned memory allocation for class DestructibleActorState_0p1
+Unaligned memory allocation for class DestructibleActorState_0p2
+Unaligned memory allocation for class DestructibleActorState_0p3
+Unaligned memory allocation for class DestructibleAssetParameters_0p0
+Unaligned memory allocation for class DestructibleAssetParameters_0p1
+Unaligned memory allocation for class DestructibleAssetParameters_0p10
+Unaligned memory allocation for class DestructibleAssetParameters_0p11
+Unaligned memory allocation for class DestructibleAssetParameters_0p12
+Unaligned memory allocation for class DestructibleAssetParameters_0p13
+Unaligned memory allocation for class DestructibleAssetParameters_0p14
+Unaligned memory allocation for class DestructibleAssetParameters_0p15
+Unaligned memory allocation for class DestructibleAssetParameters_0p16
+Unaligned memory allocation for class DestructibleAssetParameters_0p17
+Unaligned memory allocation for class DestructibleAssetParameters_0p18
+Unaligned memory allocation for class DestructibleAssetParameters_0p19
+Unaligned memory allocation for class DestructibleAssetParameters_0p2
+Unaligned memory allocation for class DestructibleAssetParameters_0p20
+Unaligned memory allocation for class DestructibleAssetParameters_0p21
+Unaligned memory allocation for class DestructibleAssetParameters_0p22
+Unaligned memory allocation for class DestructibleAssetParameters_0p23
+Unaligned memory allocation for class DestructibleAssetParameters_0p24
+Unaligned memory allocation for class DestructibleAssetParameters_0p25
+Unaligned memory allocation for class DestructibleAssetParameters_0p3
+Unaligned memory allocation for class DestructibleAssetParameters_0p4
+Unaligned memory allocation for class DestructibleAssetParameters_0p5
+Unaligned memory allocation for class DestructibleAssetParameters_0p6
+Unaligned memory allocation for class DestructibleAssetParameters_0p7
+Unaligned memory allocation for class DestructibleAssetParameters_0p8
+Unaligned memory allocation for class DestructibleAssetParameters_0p9
+Unaligned memory allocation for class DestructibleModuleParameters_0p0
+Unaligned memory allocation for class DestructibleModuleParameters_0p1
+Unaligned memory allocation for class DestructibleModuleParameters_0p2
+Unaligned memory allocation for class SubmeshParameters_0p0
+Unaligned memory allocation for class SurfaceTraceSetParameters_0p0
+Unaligned memory allocation for class SurfaceTraceSetParameters_0p1
+Unaligned memory allocation for class VertexBufferParameters_0p0
+UnhandledExceptionFilter
+Unknown exception
+VCRUNTIME140.dll
+VISUALIZE_DESTRUCTIBLE_ACTOR
+VISUALIZE_DESTRUCTIBLE_ACTOR_NAME
+VISUALIZE_DESTRUCTIBLE_ACTOR_POSE
+VISUALIZE_DESTRUCTIBLE_BOUNDS
+VISUALIZE_DESTRUCTIBLE_FRAGMENT_POSE
+VISUALIZE_DESTRUCTIBLE_SUPPORT
+VORONOI
+VS_VERSION_INFO
+VWATAVAWH
+VarFileInfo
+Velocities
+Velocity
+VertexBufferParameters
+VertexFormatParameters
+VirtualCollision
+Visualize
+WATAUAVAWH
+WAVAWH
+WORLD_SUPPORT
+WYvqU9
+WaitForSingleObjectEx
+WakeAllConditionVariable
+WindParameters
+Yellow
+ZerostretchFibers
+\$ AVH
+\$ UVWAVAWH
+\$ UVWH
+\$ VWAVH
+_CxxThrowException
+__C_specific_handler
+__std_exception_copy
+__std_exception_destroy
+__std_type_info_destroy_list
+__std_type_info_name
+__vcrt_InitializeCriticalSectionEx
+_callnewh
+_cexit
+_configure_narrow_argv
+_crt_at_quick_exit
+_crt_atexit
+_dummyForAlignment
+_execute_onexit_table
+_fpclass
+_initialize_narrow_environment
+_initialize_onexit_table
+_initterm
+_initterm_e
+_purecall
+_register_onexit_function
+_seh_filter_dll
+_strtoi64
+_strtoui64
+`.rdata
+`A_A]]
+a@A_A^A\
+access
+actorChunks
+actorCollisionGroup
+actorDescTemplate
+actorParameters
+actorScale
+actorTransforms
+adjacentFaces
+ageWeight
+allowAdaptiveTargetFrequency
+allowApexWorkBetweenSubsteps
+allowAsyncCooking
+angularDamping
+angularVelocity
+apex.dll
+api-ms-win-crt-convert-l1-1-0.dll
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-string-l1-1-0.dll
+api-ms-win-crt-utility-l1-1-0.dll
+assetName
+asyncFetchResults
+attachment
+averageEdgeLength
+avgEdgeLength
+avgFiberLength
+avgSimFrequencyWindow
+bad allocation
+bad array new length
+behaviorGroupIndex
+behaviorGroups
+bendingLimit
+bendingStiffness
+bendingStiffnessScaling
+benefitsBias
+biasExp
+bindPose
+bodyDescTemplate
+boneActors
+boneCount
+boneIndex
+boneIndices
+boneMatrices
+bonePlanes
+boneSphereConnections
+boneSpheres
+boneVertices
+boneWeights
+bonesReferenced
+bonesReferencedByMesh
+boundingBox
+bounds
+buffer
+bufferFormats
+buffers
+cO)cS$
+capsuleHeight
+capsuleRadius
+capsuleSlices
+capsuleStacks
+chunkConvexHullStartIndices
+chunkConvexHulls
+chunkDepth
+chunkInstanceInfo
+chunkPositionOffset
+chunkUVOffset
+chunks
+clientBehaviorBits
+clothDescTemplate
+clothingMaterialIndex
+collisionConvexes
+collisionData
+collisionGroup
+collisionResponseCoefficient
+collisionSphereDistance
+collisionSphereRadius
+comDamping
+comments
+compartment
+compression
+compressionRange
+constrainCoefficients
+contactOffset
+contactReportFlags
+contactReportThreshold
+convexCookedData
+convexMeshPointers
+convexVerticesCount
+convexVerticesStart
+convexesCookedData
+cookedData
+cookedDataLength
+cookedDataOffset
+cookedDataVersion
+cookedPhysicalSubmeshes
+cookingPlatform
+cookingVersionNum
+costWithoutIterations
+createChunkEvents
+createModule
+crumbleEmitterName
+crumbleParticleSpacing
+d$XD9`p
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsHashInternals.h
+damage
+damageCap
+damageColorChange
+damageColorSpread
+damageDepthLimit
+damageFalloffExponent
+damageRadiusMultiplier
+damageSpread
+damageThreshold
+damageToPercentDeformation
+damageToRadius
+damping
+debrisDepth
+debrisDestructionProbability
+debrisLifetimeMax
+debrisLifetimeMin
+debrisMaxSeparationMax
+debrisMaxSeparationMin
+defaultBehaviorGroup
+defaultNormal
+defaultValueConsoles
+defaultValueWindows
+deformableCookedData
+deformableCookedDataVersion
+deformableFibers
+deformableIndices
+deformableInvParticleWeights
+deformableInvParticleWeightsOffset
+deformableInvVertexWeights
+deformableMeshPointer
+deformablePhaseDescs
+deformableRestLengths
+deformableSets
+deformationPercentLimit
+deleteChunksEnteringUserDefinedBB
+deleteChunksLeavingUserDefinedBB
+deleteStaticBuffersAfterUse
+density
+depthCount
+depthLimit
+depthParameters
+destroyIfAtDepthLimit
+destructibleParameters
+dimensions
+disableCCD
+distanceWeight
+doNotCreateRenderable
+dominanceGroup
+dustEmitterName
+dustParticleSpacing
+dynamic
+dynamicChunkDominanceGroup
+dynamicChunksGroupsMask
+eCCD_LINEAR
+eCONTACT_DEFAULT
+eDEFORMABLE_DRAIN
+eDETECT_CCD_CONTACT
+eDISABLE_GRAVITY
+eENABLE_CCD
+eKINEMATIC
+eMODIFY_CONTACTS
+eNOTIFY_CONTACT_FEATURE_INDICES_PER_POINT
+eNOTIFY_CONTACT_FORCES
+eNOTIFY_CONTACT_FORCE_PER_POINT
+eNOTIFY_CONTACT_POINTS
+eNOTIFY_THRESHOLD_FORCE_FOUND
+eNOTIFY_THRESHOLD_FORCE_LOST
+eNOTIFY_THRESHOLD_FORCE_PERSISTS
+eNOTIFY_TOUCH_FOUND
+eNOTIFY_TOUCH_LOST
+eNOTIFY_TOUCH_PERSISTS
+ePARTICLE_DRAIN
+eRESOLVE_CONTACTS
+eSCENE_QUERY_SHAPE
+eSEND_SLEEP_NOTIFIES
+eSIMULATION_SHAPE
+eSOLVE_CONTACT
+eSWEPT_CONTACT_GENERATION
+eSWEPT_INTEGRATION_FULL
+eSWEPT_INTEGRATION_LINEAR
+eTRIGGER_DEFAULT
+eTRIGGER_SHAPE
+eUSE_SWEPT_BOUNDS
+eVISUALIZATION
+editorDisplay
+enableCrumbleEmitter
+enableDustEmitter
+essentialDepth
+explodeAmount
+externalIndex
+fabricCPU
+fabricGPU
+faceIndex0
+factory
+fadeOut
+fallbackSkinning
+falloffExponent
+fiberEnd
+firstChildIndex
+firstChunkAtDepth
+firstScatterMesh
+firstSegmentSize
+flipNormals
+forceFieldMaterial
+forceLod
+forceToDamage
+formExtendedStructures
+format
+fractureImpulseScale
+freezeByLOD
+friction
+frictionSolverPosIterCount
+frictionSolverVelIterCount
+globalPose
+gpuDeviceOrdinal
+gpuMemSceneSize
+gpuMemTempDataSize
+gpuRigidBodySettings
+graphicalLods
+graphicalLods[]
+graphicalSubmesh
+gravityDirection
+gravityScale
+grbParticleSpacing
+grbVolumeLimit
+groupsMask
+hA_A^A]A\_^[]
+hardStretchLimitation
+hasNegativeBackstop
+hasSeparateBoneBuffer
+height
+hierarchicalLevels
+hierarchicalSolverIterations
+horizontalStiffnessScaling
+horizontalStretchingStiffness
+iRichJ
+immediateClothMap
+impactDamageDefaultDepth
+impactVelocityThreshold
+impulseScale
+indexBuffer
+indexPartition
+indices
+inertiaScale
+initialDestructibleActorAllowanceForInstancing
+instancedRenderMeshAssets
+interCollisionChannels
+interCollisionDistance
+interCollisionIterations
+interCollisionStiffness
+interiorSubmeshIndex
+internalDamping
+internalIndex
+internalLODWeights
+isCached
+isClosed
+isReferenced
+isTetrahedralMesh
+isdigit
+islandID
+keepPreviousFrameBoneBuffer
+keepVisibleBonesPacked
+kernel32.dll
+l$ VWAVH
+l$09{X~(H
+l$0L9s`t/A
+legacyChunkBoundsTestSetting
+legacyDamageRadiusSpreadSetting
+linearDamping
+linearVelocity
+localOffset
+localPos
+localPose
+localSpaceSim
+localSphere
+lodWeights
+longestFiber
+malloc
+massScale
+massScaleExponent
+material
+materialIndex
+materialLibrary
+materialName
+materialNames
+materialStrength
+materials
+matrix
+maxActorCreatesPerFrame
+maxAge
+maxAngularVelocity
+maxChunkDepthOffset
+maxChunkSeparationLOD
+maxChunkSpeed
+maxDepenetrationVelocity
+maxDist
+maxDistance
+maxDistanceBias
+maxDistanceBlendTime
+maxDistanceReduction
+maxDistanceScale
+maxDynamicChunkIslandCount
+maxLinAcceleration
+maxNumCompartments
+maxTimeRenderProxyInPool
+maxUnusedPhysXResources
+maximumMaxDistance
+memcmp
+memcpy
+memmove
+memset
+meshCellSize
+meshCookedCollisionStreams
+meshCookedCollisionStreamsAtScale
+meshPartIndex
+minConvexSize
+minimumDamageRadius
+minimumFractureDepth
+minimumRadius
+moduleName
+morphDisplacements
+morphGraphicalMeshNewPositions
+morphPhysicalMeshNewPositions
+multipleOf
+multiplyGlobalPoseIntoBones
+neighborPadding
+nextCookedData
+nonPenSolverPosIterCount
+normal
+normalBary
+normals
+nrmTetraBary
+numBonesPerVertex
+numCells
+numChildren
+numEdges
+numIndices
+numMaxDistance0Vertices
+numMeshReferenced
+numRigidBodiesReferenced
+numSectors
+numSimulatedIndices
+numSimulatedVertices
+numSimulatedVerticesAdditional
+numVertices
+nvidia::apex::legacy::ConversionClothingAssetParameters_0p10_0p11::convert
+nvidia::apex::legacy::ConversionClothingAssetParameters_0p11_0p12::convert
+nxDeformableMesh
+optimizationData
+originalDepthCount
+orthoBending
+overlaps
+overlapsAtDepth
+overrideMaterialNames
+overrideSkinnedMaterialNames
+overrideStaticMaterialNames
+ownerClient
+p WATAUAVAWH
+p WAVAWH
+p3ActorDescTemplate
+p3BodyDescTemplate
+p3ShapeDescTemplate
+parentIndex
+partBounds
+partIndex
+performDetailedOverlapTestForExtendedStructures
+phaseType
+physicalLods
+physicalMesh
+physicalMesh.optimizationData
+physicalMeshId
+physicalMeshSorting
+physicalMeshes
+physicalMeshes[]
+physicalSubMeshId
+physicalSubmesh
+physicsMeshPartitioning
+physicsSubmeshPartitioning
+planeCount
+platforms
+positionOffset
+powerOf
+pressure
+queryFilterData
+radius
+radiusMultiplier
+realloc
+referenceCount
+renderMeshAsset
+renderMeshAssetPointer
+renderMeshAssetSorting
+renderStaticChunksSeparately
+renderUnexplodedChunksStatically
+restLengthScale
+restOffset
+restValueOffset
+rootBoneIndex
+runtimeCooked
+runtimeFracture
+scaledMassExponent
+scales
+scatterMeshAssets
+scatterMeshCount
+scatterMeshIndices
+scatterMeshTransforms
+sectorRand
+segmentRand
+segmentScale
+selfCollisionIndices
+selfCollisionNormalIndices
+selfCollisionNormalSetSizes
+selfcollision
+selfcollisionSquashScale
+selfcollisionStiffness
+selfcollisionThickness
+semantic
+serialize
+setIndex
+shapeDescTemplate
+shapesCount
+shearingLimit
+shearingStiffness
+shearingStiffnessScaling
+sheetFracture
+shortestEdgeLength
+shortestFiber
+simulation
+simulationBackend
+simulationDisableCCD
+simulationFilterData
+simulationHierarchicalLevels
+simulationSelfcollision
+simulationSelfcollisionThickness
+simulationSleepLinearVelocity
+simulationTargetFrequency
+simulationThickness
+simulationTwowayInteraction
+simulationUntangling
+skinClothMap
+skinClothMapB
+skinClothMapC
+skinClothMapOffset
+skinClothMapThickness
+skinWidth
+skinningNormals
+sleepAngularVelocity
+sleepDamping
+sleepEnergyThreshold
+sleepLinearVelocity
+sleepThreshold
+sleepVelocityFrameDecayConstant
+sleepVelocitySmoothingFactor
+slowStart
+smoothingGroups
+solverFrequency
+solverIterationCount
+solverIterationScale
+solverIterations
+sortFIFOByBenefit
+sparseSelfCollision
+sphereSlices
+sphereStacks
+staticMaterialNames
+stiffness
+stiffnessFrequency
+strchr
+strcmp
+stressSolverMassThreshold
+stressSolverTimeDelay
+stretchRange
+stretchingLimit
+stretchingStiffness
+strncmp
+strtod
+strtol
+strtoul
+structureSettings
+submeshId
+submeshIndex
+submeshIndices
+submeshes
+supportDepth
+supportStrength
+surfaceFormat
+surfaceNormal
+surfaceTraceSets
+t"@81t
+t$ 9yX~*D
+t$ 9{p~&H
+t$ A97}o3
+t$ AVH
+t$ AWH
+t$ L9t$Pt
+t$ WATAUAVAWH
+t$ WAVAWH
+t$(A;v
+t$0L;IHv
+t$8|%H
+tX9D$P~R3
+tangentBary
+teleportMode
+terminate
+tetherAnchors
+tetherLengths
+tetherLimit
+tetherStiffness
+tetraIndex
+tetraIndex0
+tetraMap
+textureUVOrigin
+thickness
+toolString
+traces
+transitionDown
+transitionDownB
+transitionDownC
+transitionDownOffset
+transitionDownThickness
+transitionUp
+transitionUpB
+transitionUpC
+transitionUpOffset
+transitionUpThickness
+twowayInteraction
+uQ8D$ tGL
+u`HcD$8H
+uniqueEdgeDirectionCount
+uniquePlanes
+untangling
+updateStateWithGlobalMatrices
+useAssetDefinedSupport
+useGroupsMask
+useHardSleeping
+useHardwareCloth
+useInternalBoneOrder
+useStiffSolver
+useStressSolver
+useVelocityClamping
+useWorldSupport
+userData
+uvChannelForTangentUpdate
+validBounds
+validBoundsPadding
+vector
+velocityIterationCount
+vertexBary
+vertexBuffer
+vertexCount
+vertexFlags
+vertexFormat
+vertexIndex0
+vertexIndex1
+vertexIndex2
+vertexIndexPlusOffset
+vertexIndices
+vertexPartition
+vertexVelocityClamp
+verticalStiffnessScaling
+verticalStretchingStiffness
+vertices
+virtualParticleDensity
+virtualParticleIndices
+virtualParticleIndicesLength
+virtualParticleIndicesOffset
+virtualParticleWeights
+visibleAncestorIndex
+volume
+voronoi
+vtxTetraBary
+wakeUpCounter
+widths
+windParams
+winding
+xA_A^A]A\_^[]
+xD;@X|
+yPA88u
+zeroStretchStiffness
+{ UATAUAVAWI
+|$ ATAVAW
+|$ ATAVAWH
+|$ AVH
+|$ UAVAWH
+|$89^8~0
+|$8@8kPt
+|$8@8k`t
+|$8@8kht
+|$8@8kxt
+|$p+|$`

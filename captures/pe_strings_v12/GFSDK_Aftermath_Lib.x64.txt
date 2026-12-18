@@ -1,0 +1,742 @@
+                          
+         (((((                  H
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      (                          
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ A^A]A\_^
+ A_A^A\
+ A_A^A]A\_
+ A_A^_
+ Base Class Array'
+ Base Class Descriptor at (
+ Class Hierarchy Descriptor'
+ Complete Object Locator'
+ H3E H3E
+ Type Descriptor'
+ delete
+ delete[]
+ new[]
+!This program cannot be run in DOS mode.
+)>6{1n
+*StO9>T
++f)>0'
+.00cfg
+.?AVbad_alloc@std@@
+.?AVbad_array_new_length@std@@
+.?AVexception@std@@
+.?AVtype_info@@
+.CRT$XCA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIC
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPX
+.CRT$XPXA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.data$r
+.edata
+.gfids$x
+.gfids$y
+.idata$2
+.idata$3
+.idata$4
+.idata$5
+.idata$6
+.pdata
+.rdata
+.rdata$r
+.rdata$zzzdbg
+.rsrc$01
+.rsrc$02
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.text$mn
+.text$mn$00
+.text$x
+.xJ>Hf
+.xdata
+.xdata$x
+/>58d%
+040904b0
+0A]A\_
+0A_A\_
+0A_A^A\
+0A_A^_
+0A_A^_^]
+1.0.0.0
+1.3.0.0
+3>N;kU
+;H9>&X
+</assembly>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+=imb;D
+>jtm}S
+?7zQ6$
+?UUUUUU
+@.data
+@.gfids
+@.reloc
+@.rsrc
+@8l$8t
+@8|$^t
+@A]A\^
+@A^A]A\_^
+@A_A^A]A\_
+@A_A^A]A\_^]
+@A_A^_
+@SUVWATAUH
+@SUWATH
+@SVATH
+@UATAUAVAWH
+@UATAVH
+@UAVAWH
+@VWATAUH
+@WATAWH
+A81t@@8r
+A86taH
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+A]A\_^
+A]A\_^][
+A^_^[]
+A_A^A\_^
+A_A^A]A\]
+A_A^A]A\_
+A_A^A]A\_^]
+A_A^_^]
+Advapi32.dll
+April
+August
+BC?>6t9^
+CONOUT$
+CloseHandle
+CloseServiceHandle
+CompanyName
+Copyright (C) 2018 NVIDIA Corporation.  All rights reserved.
+CorExitProcess
+CreateFileW
+CurrentBuildNumber
+D82u&H
+D8t$8t
+D8t$Ht
+D:\P4\p4sw\sw\devrel\libdev\Aftermath\dev\x64\Release\GFSDK_Aftermath_Lib.x64.pdb
+December
+DeleteCriticalSection
+DriverSupportModules
+DriverSupportModulesWow
+EnterCriticalSection
+ExitProcess
+February
+FileDescription
+FileVersion
+FindClose
+FindFirstFileExA
+FindNextFileA
+FlsAlloc
+FlsFree
+FlsGetValue
+FlsSetValue
+FlushFileBuffers
+FreeEnvironmentStringsW
+FreeLibrary
+Friday
+GFSDK_Aftermath_DX11_CreateContextHandle
+GFSDK_Aftermath_DX11_Initialize
+GFSDK_Aftermath_DX12_CreateContextHandle
+GFSDK_Aftermath_DX12_Initialize
+GFSDK_Aftermath_GetData
+GFSDK_Aftermath_GetDeviceStatus
+GFSDK_Aftermath_GetPageFaultInformation
+GFSDK_Aftermath_Lib.x64.dll
+GFSDK_Aftermath_ReleaseContextHandle
+GFSDK_Aftermath_SetEventMarker
+GetACP
+GetCPInfo
+GetCommandLineA
+GetCommandLineW
+GetConsoleCP
+GetConsoleMode
+GetCurrentPackageId
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetEnvironmentStringsW
+GetFileAttributesW
+GetFileType
+GetFullPathNameW
+GetLastError
+GetModuleFileNameA
+GetModuleHandleExW
+GetModuleHandleW
+GetOEMCP
+GetProcAddress
+GetProcessHeap
+GetStartupInfoW
+GetStdHandle
+GetStringTypeW
+GetSystemDirectoryW
+GetSystemTimeAsFileTime
+H!D$ E
+H!T$0D
+HA_A]A\_^[
+HH:mm:ss
+HeapAlloc
+HeapFree
+HeapReAlloc
+HeapSize
+InitializeCriticalSectionAndSpinCount
+InitializeCriticalSectionEx
+InitializeSListHead
+InterlockedFlushSList
+InternalName
+IsDebuggerPresent
+IsProcessorFeaturePresent
+IsValidCodePage
+January
+K&>.yC
+KERNEL32.dll
+KfD;;u
+K~Je#>!
+L$ WATAUAVAWH
+L$&@8t$&t0@8q
+LCMapStringEx
+LCMapStringW
+LcA<E3
+LeaveCriticalSection
+LegalCopyright
+Library aimed at Microsoft Windows based developers, enabling post-mortem GPU crash analysis on NVIDIA GeForce based GPUs
+LoadLibraryExW
+LocalAlloc
+LocalFree
+LocaleNameToLCID
+MM/dd/yy
+March
+Monday
+MultiByteToWideChar
+NVIDIA Aftermath
+NVIDIA Corporation
+November
+October
+OpenGLDriverName
+OpenGLDriverNameWow
+OpenSCManagerW
+OpenServiceW
+OriginalFilename
+PADPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDING
+ProductName
+ProductVersion
+QueryPerformanceCounter
+QueryServiceConfigW
+RaiseException
+RegCloseKey
+RegEnumValueW
+RegOpenKeyExW
+RegQueryValueExW
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlPcToFileHeader
+RtlUnwindEx
+RtlVirtualUnwind
+SHGetFolderPathW
+SOFTWARE\Khronos\OpenCL\Vendors
+SOFTWARE\Khronos\Vulkan\Drivers
+SOFTWARE\Microsoft\Windows NT\CurrentVersion
+SVWATAUAWH
+SYSTEM\CurrentControlSet\Control\Class\
+Saturday
+September
+SetFilePointerEx
+SetLastError
+SetStdHandle
+SetUnhandledExceptionFilter
+SetupDiDestroyDeviceInfoList
+SetupDiEnumDeviceInterfaces
+SetupDiGetClassDevsW
+SetupDiGetDeviceInterfaceDetailW
+SetupDiGetDevicePropertyW
+SetupDiGetDeviceRegistryPropertyW
+SetupGetInfDriverStoreLocationW
+Setupapi.dll
+SfD;>t(I
+Shell32.dll
+StringFileInfo
+Sunday
+TerminateProcess
+Thursday
+TlsAlloc
+TlsFree
+TlsGetValue
+TlsSetValue
+Translation
+Tuesday
+USVWAVH
+UUUUUU
+UVWATAUAVAWH
+UVWAVAWH
+UnhandledExceptionFilter
+Unknown exception
+UserModeDListDriverName
+UserModeDListDriverNameWow
+UserModeDriverName
+UserModeDriverNameWow
+V6E>`"(5
+VEN_10DE
+VS_VERSION_INFO
+VWATAUAVH
+VWATAVAW
+VarFileInfo
+VerSetConditionMask
+VerifyVersionInfoW
+WATAUAVAWH
+WATAUH
+WAVAWH
+Wednesday
+WideCharToMultiByte
+WriteConsoleW
+WriteFile
+[ UVWATAUAVAWH
+\$ UVWATAUAVAWH
+\$ UVWAVAWH
+\$ VWATAUAVH
+\SystemRoot\system32\
+__based(
+__cdecl
+__clrcall
+__eabi
+__fastcall
+__pascal
+__ptr64
+__restrict
+__stdcall
+__thiscall
+__unaligned
+__vectorcall
+`.rdata
+`A_A^A]A\_^]
+`copy constructor closure'
+`default constructor closure'
+`dynamic atexit destructor for '
+`dynamic initializer for '
+`eh vector constructor iterator'
+`eh vector copy constructor iterator'
+`eh vector destructor iterator'
+`eh vector vbase constructor iterator'
+`eh vector vbase copy constructor iterator'
+`local static guard'
+`local static thread guard'
+`local vftable constructor closure'
+`local vftable'
+`managed vector constructor iterator'
+`managed vector copy constructor iterator'
+`managed vector destructor iterator'
+`omni callsig'
+`placement delete closure'
+`placement delete[] closure'
+`scalar deleting destructor'
+`string'
+`typeof'
+`udt returning'
+`vbase destructor'
+`vbtable'
+`vcall'
+`vector constructor iterator'
+`vector copy constructor iterator'
+`vector deleting destructor'
+`vector destructor iterator'
+`vector vbase constructor iterator'
+`vector vbase copy constructor iterator'
+`vftable'
+`virtual displacement map'
+abcdefghijklmnopqrstuvwxyz
+advapi32
+af-ZA
+af-za
+api-ms-win-appmodel-runtime-l1-1-1
+api-ms-win-core-datetime-l1-1-1
+api-ms-win-core-fibers-l1-1-1
+api-ms-win-core-localization-l1-2-1
+api-ms-win-core-localization-obsolete-l1-2-0
+api-ms-win-core-processthreads-l1-1-2
+api-ms-win-core-string-l1-1-0
+api-ms-win-core-synch-l1-2-0
+api-ms-win-core-sysinfo-l1-2-1
+api-ms-win-core-winrt-l1-1-0
+api-ms-win-core-xstate-l2-1-0
+api-ms-win-rtcore-ntuser-window-l1-1-0
+api-ms-win-security-systemfunctions-l1-1-0
+ar-AE
+ar-BH
+ar-DZ
+ar-EG
+ar-IQ
+ar-JO
+ar-KW
+ar-LB
+ar-LY
+ar-MA
+ar-OM
+ar-QA
+ar-SA
+ar-SY
+ar-TN
+ar-YE
+ar-ae
+ar-bh
+ar-dz
+ar-eg
+ar-iq
+ar-jo
+ar-kw
+ar-lb
+ar-ly
+ar-ma
+ar-om
+ar-qa
+ar-sa
+ar-sy
+ar-tn
+ar-ye
+az-AZ-Cyrl
+az-AZ-Latn
+az-az-cyrl
+az-az-latn
+bad allocation
+bad array new length
+be-BY
+be-by
+bg-BG
+bg-bg
+bn-IN
+bn-in
+bp(=>?g
+bs-BA-Latn
+bs-ba-latn
+c [1>H'
+ca-ES
+ca-es
+cs-CZ
+cs-cz
+cy-GB
+cy-gb
+da-DK
+da-dk
+dddd, MMMM dd, yyyy
+de-AT
+de-CH
+de-DE
+de-LI
+de-LU
+de-at
+de-ch
+de-de
+de-li
+de-lu
+div-MV
+div-mv
+e0A_A^A]A\]
+el-GR
+el-gr
+en-AU
+en-BZ
+en-CA
+en-CB
+en-GB
+en-IE
+en-JM
+en-NZ
+en-PH
+en-TT
+en-US
+en-ZA
+en-ZW
+en-au
+en-bz
+en-ca
+en-cb
+en-gb
+en-ie
+en-jm
+en-nz
+en-ph
+en-tt
+en-us
+en-za
+en-zw
+es-AR
+es-BO
+es-CL
+es-CO
+es-CR
+es-DO
+es-EC
+es-ES
+es-GT
+es-HN
+es-MX
+es-NI
+es-PA
+es-PE
+es-PR
+es-PY
+es-SV
+es-UY
+es-VE
+es-ar
+es-bo
+es-cl
+es-co
+es-cr
+es-do
+es-ec
+es-es
+es-gt
+es-hn
+es-mx
+es-ni
+es-pa
+es-pe
+es-pr
+es-py
+es-sv
+es-uy
+es-ve
+et-EE
+et-ee
+eu-ES
+eu-es
+ext-ms-win-kernel32-package-current-l1-1-0
+ext-ms-win-ntuser-dialogbox-l1-1-0
+ext-ms-win-ntuser-windowstation-l1-1-0
+f98tZH
+f98t\H
+fA;0t)fA98t
+fA;8utI
+fD94Fu
+fD9t$b
+fa-IR
+fa-ir
+ffffff
+fffffff
+fi-FI
+fi-fi
+fo-FO
+fo-fo
+fr-BE
+fr-CA
+fr-CH
+fr-FR
+fr-LU
+fr-MC
+fr-be
+fr-ca
+fr-ch
+fr-fr
+fr-lu
+fr-mc
+gl-ES
+gl-es
+gu-IN
+gu-in
+he-IL
+he-il
+hi-IN
+hi-in
+hr-BA
+hr-HR
+hr-ba
+hr-hr
+hu-HU
+hu-hu
+hy-AM
+hy-am
+id-ID
+id-id
+is-IS
+is-is
+it-CH
+it-IT
+it-ch
+it-it
+ja-JP
+ja-jp
+kE>fvw
+ka-GE
+ka-ge
+kernel32
+kk-KZ
+kk-kz
+kn-IN
+kn-in
+ko-KR
+ko-kr
+kok-IN
+kok-in
+ky-KG
+ky-kg
+l$ VATAUH
+l$ VWATAVAWH
+l$ WAVAWH
+lt-LT
+lt-lt
+lv-LV
+lv-lv
+mi-NZ
+mi-nz
+mk-MK
+mk-mk
+ml-IN
+ml-in
+mn-MN
+mn-mn
+mr-IN
+mr-in
+ms-BN
+ms-MY
+ms-bn
+ms-my
+mscoree.dll
+mt-MT
+mt-mt
+n03>Pu
+nb-NO
+nb-no
+nl-BE
+nl-NL
+nl-be
+nl-nl
+nn-NO
+nn-no
+ns-ZA
+ns-za
+nvapi64.dll
+nvapi_QueryInterface
+nvapi_pepQueryInterface
+nvpowerapi.dll
+operator
+operator "" 
+pa-IN
+pa-in
+pl-PL
+pl-pl
+pt-BR
+pt-PT
+pt-br
+pt-pt
+quz-BO
+quz-EC
+quz-PE
+quz-bo
+quz-ec
+quz-pe
+restrict(
+ro-RO
+ro-ro
+ru-RU
+ru-ru
+sa-IN
+sa-in
+se-FI
+se-NO
+se-SE
+se-fi
+se-no
+se-se
+sk-SK
+sk-sk
+sl-SI
+sl-si
+sma-NO
+sma-SE
+sma-no
+sma-se
+smj-NO
+smj-SE
+smj-no
+smj-se
+smn-FI
+smn-fi
+sms-FI
+sms-fi
+sq-AL
+sq-al
+sr-BA-Cyrl
+sr-BA-Latn
+sr-SP-Cyrl
+sr-SP-Latn
+sr-ba-cyrl
+sr-ba-latn
+sr-sp-cyrl
+sr-sp-latn
+sv-FI
+sv-SE
+sv-fi
+sv-se
+sw-KE
+sw-ke
+syr-SY
+syr-sy
+system32\
+tQH9-i
+ta-IN
+ta-in
+te-IN
+te-in
+th-TH
+th-th
+tn-ZA
+tn-za
+tr-TR
+tr-tr
+tt-RU
+tt-ru
+t}H9==
+u3HcH<H
+uGf;>tB
+uf!T$(H!T$ 
+uk-UA
+uk-ua
+ur-PK
+ur-pk
+user32
+uz-UZ-Cyrl
+uz-UZ-Latn
+uz-uz-cyrl
+uz-uz-latn
+uzKs@>
+vi-VN
+vi-vn
+x ATAVAWH
+xh-ZA
+xh-za
+y\PD>!
+zh-CHS
+zh-CHT
+zh-CN
+zh-HK
+zh-MO
+zh-SG
+zh-TW
+zh-chs
+zh-cht
+zh-cn
+zh-hk
+zh-mo
+zh-sg
+zh-tw
+zu-ZA
+zu-za
+|$ ATH
+|$ AVH
+|b=})>

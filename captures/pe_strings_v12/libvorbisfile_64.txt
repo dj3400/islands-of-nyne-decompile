@@ -1,0 +1,193 @@
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ A_A^_
+ H3E H3E
+!This program cannot be run in DOS mode.
+)|$0E3
+.pdata
+040904b0
+0A_A^A\_^
+8A_A^A\_][
+9{@~+ff
+</assembly>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+@.data
+@.reloc
+@.rsrc
+@UATAUAVAWH
+@UVATAWH
+@UVAVH
+A\_^][
+A_A^A]A\_
+A_A^A]_^
+CHHcC@H
+CompanyName
+Copyright 2014-2015 Epic Games, Inc. All Rights Reserved.
+DisableThreadLibraryCalls
+Epic Games, Inc.
+FileDescription
+FxH9nx|
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+H VWAUAVAWH
+HA^A]][
+Hcl$hE3
+Hct$`E3
+Hct$`Hcl$hA;
+InitializeSListHead
+InternalName
+IsDebuggerPresent
+IsProcessorFeaturePresent
+KERNEL32.dll
+L$ UVWATAUAVAWH
+L$PL9K
+LegalCopyright
+OriginalFilename
+PA_A^A]A\_^]
+ProductName
+QueryPerformanceCounter
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SAUAVH
+SUAUAVH
+SUVWATH
+SUWATAVAWH
+SetUnhandledExceptionFilter
+StringFileInfo
+T$(L+F
+T$@L+G
+TerminateProcess
+Translation
+UVAUAVAWH
+UnhandledExceptionFilter
+UnrealEngine4
+VCRUNTIME140.dll
+VS_VERSION_INFO
+VWATAVAWH
+VarFileInfo
+Vorbis Audio Codec
+WAVAWH
+__C_specific_handler
+__std_type_info_destroy_list
+__telemetry_main_invoke_trigger
+__telemetry_main_return_trigger
+_cexit
+_crt_atexit
+_errno
+_execute_onexit_table
+_initialize_narrow_environment
+_initialize_onexit_table
+_initterm
+_initterm_e
+_register_onexit_function
+_seh_filter_dll
+`.rdata
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+calloc
+e A_A^A]A\]
+e0A_A^A]A\]
+fclose
+gxH9_x
+l$H|'9_
+libogg_64.dll
+libvorbis_64.dll
+libvorbisfile_64.dll
+malloc
+memcpy
+memset
+ogg_page_bos
+ogg_page_continued
+ogg_page_eos
+ogg_page_granulepos
+ogg_page_serialno
+ogg_stream_clear
+ogg_stream_init
+ogg_stream_packetout
+ogg_stream_packetpeek
+ogg_stream_pagein
+ogg_stream_reset
+ogg_stream_reset_serialno
+ogg_sync_buffer
+ogg_sync_clear
+ogg_sync_init
+ogg_sync_pageseek
+ogg_sync_reset
+ogg_sync_wrote
+ov_bitrate
+ov_bitrate_instant
+ov_clear
+ov_comment
+ov_crosslap
+ov_fopen
+ov_halfrate
+ov_halfrate_p
+ov_info
+ov_open
+ov_open_callbacks
+ov_pcm_seek
+ov_pcm_seek_lap
+ov_pcm_seek_page
+ov_pcm_seek_page_lap
+ov_pcm_tell
+ov_pcm_total
+ov_raw_seek
+ov_raw_seek_lap
+ov_raw_tell
+ov_raw_total
+ov_read
+ov_read_float
+ov_seekable
+ov_serialnumber
+ov_streams
+ov_test
+ov_test_callbacks
+ov_test_open
+ov_time_seek
+ov_time_seek_lap
+ov_time_seek_page
+ov_time_seek_page_lap
+ov_time_tell
+ov_time_total
+pA_A^A]^]
+realloc
+t$ WATAUAVAWH
+t$PHcq@
+tBL9;tW
+u?L;EW
+u@A9D$
+vorbis_block_clear
+vorbis_block_init
+vorbis_comment_clear
+vorbis_comment_init
+vorbis_dsp_clear
+vorbis_info_blocksize
+vorbis_info_clear
+vorbis_info_init
+vorbis_packet_blocksize
+vorbis_synthesis
+vorbis_synthesis_blockin
+vorbis_synthesis_halfrate
+vorbis_synthesis_halfrate_p
+vorbis_synthesis_headerin
+vorbis_synthesis_idheader
+vorbis_synthesis_init
+vorbis_synthesis_lapout
+vorbis_synthesis_pcmout
+vorbis_synthesis_read
+vorbis_synthesis_restart
+vorbis_synthesis_trackonly
+vorbis_window
+xA_A\^]
+|$ AVH
+|$0~;H

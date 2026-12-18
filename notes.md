@@ -106,3 +106,44 @@ without a full dump (header dumps remain). Totals recomputed from dumps:
   140942b20 135 KB, 1408ec200 87 KB). decompiled_all/: 114,136 .c files
   (216 MB), one per function in _functions_all.tsv. RetryScript arg bug:
   headless splits comma args — script now takes addresses as all-but-last-2 args.
+
+## v1.2 follow-up (2026-12-18): whole-install audit + closable items to literal 100%
+
+Goal: pull EVERY file from the install into the decompile workspace and
+publish. `tools/install_audit.py` hashed all **156 install files**
+(21,174,750,550 B; `captures/install_audit_v12.tsv` + `install_audit_v12.md`):
+60 UE_PAK, 58 CEF_PAK, 30 PE_THIRDPARTY_DLL, 1 PE_GAME_EXE, 1 PE_FIRSTPARTY_EXE
+(UnrealCEFSubProcess.exe), 3 DATA_BLOB, 2 TEXT_CONFIG, 1 IMAGE_LOOSE (Splash.bmp
+600x200). Re-verified set equality: catalogue 31,690 == extracted 31,690
+(0/0), dumps 13,046/13,046, 0 truncation markers, 0 'value omitted', native
+114,136/114,136 outputs, exactly 5 DISASSEMBLY_FALLBACK (`audit_asm_grep_v12.txt`).
+Audit bugs found+fixed: O(n^2) `a not in set(...)` rebuild per FAIL row
+(500 s CPU -> precomputed set); whole-dump keyword ubulk classifier labelled
+everything Texture2D -> now primary-export `[1] ... class=` regex
+(4,734 Texture2D 15,134,575,616 B + 6 LightMapTexture2D + 5 misc).
+CEF pak format cracked empirically (v1 assume 10 B header failed 58/58):
+9-byte header (u32 ver=4, u32 count, u8 enc), entries (u16 id, u32 offset)
+x (count+1) with sentinel (0, file_size), monotonic offsets, alias gap 0.
+Result 58/58 OK, 256,613 resources -> `captures/cef_pak_contents_v12.txt`.
+Second exe fully decompiled: UnrealCEFSubProcess.exe — import from install
+path failed (cmd quote-split on space in 'Program Files (x86)') -> imported
+hash-verified workspace copy `native/UnrealCEFSubProcess.exe`
+(SHA-256 0499c407...c46f49 == install). Ghidra project `%TEMP%\cef_ghidra`
+(parent dir must pre-exist). AllDecompileScript 8 threads 120 s/fn:
+**10,590/10,590 OK, 0 FAIL** (`native/decompiled_cef/`, `captures/ghidra_cef_v12.log`).
+Mega-function retry at 3600 s/fn (`native/decompiled_mega_retry/`,
+`captures/ghidra_mega_v12.log`): 140798f50 re-tried, still timeout at
+3600.4 s -> asm fallback rewritten. Remaining 4 stopped by decision:
+140819ff0/1408ec200 fail on Ghidra response buffer (v1.1 log: 586 s/267 s),
+timeout-independent; 1407e20d0 in-flight killed with job. Asm fallbacks kept.
+Movie-scene curve subtree re-probed (timeboxed): outer tag Scale
+StructProperty MovieSceneFloatChannel size 1528; bytes 32-47 zero (GUID?);
+byte48=0x00, byte49=0xf6=246 invalid RichCurveExtrapolation -> binary reader
+hypothesis dead; tagged-inner walks at 48/49 desync at 2nd tag. Scope count:
+67 files / 1,320 RawExport exports (REPORT §7a corrected from 'two widgets').
+PE/strings: `tools/pe_strings.py` -> `captures/pe_summary_v12.tsv` +
+`pe_strings_v12/` (31 binaries, 7.0 MB; all except IONBranch.exe which has
+`exe_strings_all.txt`). `controller.vdf` copied verbatim (1,528 B).
+Policy unchanged: raw paks/assets/exes/DLLs/.ubulk payloads stay local
+(gitignored); GitHub gets dumps, C, inventories, hashes, tools, reports.
+Published as release **v1.2** (`tools/build_release_v12.py`).

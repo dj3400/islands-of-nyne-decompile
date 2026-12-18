@@ -1,0 +1,1899 @@
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ APEX Dynamic Link Library
+ A^A\_
+ A^A]_^[
+ A^_^][
+ A_A\^H
+ A_A^A\
+ A_A^A]A\_
+ A_A^A]A\_^]
+ A_A^[
+ A_A^_
+ A_A^_H
+ A_A^_^]
+ H3E H3E
+!This program cannot be run in DOS mode.
+# File Created: %s
+# Mesh %d
+# PhysX3 Cooking input mesh
+%d vertices could not be mapped, they will be static!
+%d.%d) 
+%s %s %s
+%s %s %s  %s %s %s 
+%s %s %s  %s %s %s  %s %s %s
+%s %s %s  %s %s %s  %s %s %s  %s %s %s
+%s %s %s %s
+%s %s %s %s  %s %s %s 
+%s %s %s %s  %s %s %s %s  %s %s %s %s  %s %s %s %s
+%s is not a valid descriptor class
+%s: setting non-finite floating point value
+%s[%d]: setting non-finite floating point value
+%s_RMA%.3d
+(%s) Gravity direction is zero. Impossible to extract vertical- and zero-stretch fibers.
+(3.x simulation only)
+(A_A^A]A\_^][
+(Apex 
+(D$0fA
+(D$`9{ 
+(L$`fH
+(PhysX 
+(\$`fA
+(\$`fD
+(d$@fA
+(d$@fD
+(l$@fA
+(or something binary equivalent) and does not have to convert the matrices.
+(t$P9t$@v^f
+(t$Pv&H
+(|$pfA
+)D$ H;
+)D$0fD
+)D$PD9F 
+)D$`u0
+)L$ I;
+)L$ fD
+)L$`fE
+)L$`fH
+)T$@E3
+)T$@fff
+)T$PI;
+)\$ fA
+)\$pfA
+)l$@A;
+)l$@fE
+)l$pfA
+)t$ L+
+)t$0E3
+)t$PfA
+)|$ ff
+)|$@fA
+, CL %d, 
+- PhysX 2.8.4 does not support inertiaScale (it corresponds to inertiaScale=0.0f). So if localSpaceSim is enabled there's no inertia effect when the global pose of the clothing actor changes.
+- With 2.8.4 this only works for clothing on 1 character, without world collision. This is because collision volumes would interfere with the cloth that is simulated at origin.
+.00cfg
+.?AUAbstractMeshDescription@apex@nvidia@@
+.?AUActorEntry_Type@ClothingAssetParametersNS@clothing@nvidia@@
+.?AUBoneEntry_Type@ClothingAssetParametersNS@clothing@nvidia@@
+.?AUClothingGraphicalMeshActor@clothing@nvidia@@
+.?AUClothingTriangle@clothing@nvidia@@
+.?AUConfidentially@clothing@nvidia@@
+.?AUConstrainCoefficient_Type@ClothingPhysicalMeshParametersNS@clothing@nvidia@@
+.?AUConstrainConstants@Simulation@clothing@nvidia@@
+.?AUConstraintGraphColorCount@?A0x9b524565@@
+.?AUContextTrack@ApexActor@apex@nvidia@@
+.?AUEdgeWithFace@apex@nvidia@@
+.?AUHalfedge@HalfedgeMesh@apex@nvidia@@
+.?AUIntPair@apex@nvidia@@
+.?AUInternalInfo@SortGraphicalVerts@clothing@nvidia@@
+.?AUMarker@apex@nvidia@@
+.?AUMeshEdge@?A0x090a520d@@
+.?AUMeshHashEntry@apex@nvidia@@
+.?AUOrderedTriangle@clothing@nvidia@@
+.?AUOrderedTriangleEdge@clothing@nvidia@@
+.?AUPhaseConfig@cloth@nvidia@@
+.?AUPhysicalMesh@CookingAbstract@clothing@nvidia@@
+.?AUPxClothFabricPhase@nvidia@@
+.?AUQuadricEdge@ApexQuadricSimplifier@apex@nvidia@@
+.?AUQuadricTriangle@ApexQuadricSimplifier@apex@nvidia@@
+.?AUQuadricVertex@ApexQuadricSimplifier@apex@nvidia@@
+.?AUQuadricVertexRef@ApexQuadricSimplifier@apex@nvidia@@
+.?AUSkinClothMapB_Type@ClothingGraphicalLodParametersNS@clothing@nvidia@@
+.?AUSkinClothMapD_Type@ClothingGraphicalLodParametersNS@clothing@nvidia@@
+.?AUSkinClothMapD_Type@ClothingPhysicalMeshParametersNS@clothing@nvidia@@
+.?AUSortedEdge@clothing@nvidia@@
+.?AUSubdividerEdge@ApexSubdivider@apex@nvidia@@
+.?AUSubdividerTriangle@ApexSubdivider@apex@nvidia@@
+.?AUSubdividerVertex@ApexSubdivider@apex@nvidia@@
+.?AUSubdividerVertexRef@ApexSubdivider@apex@nvidia@@
+.?AUSwInterCollisionData@cloth@nvidia@@
+.?AUTriangleInfo@SortGraphicalIndices@clothing@nvidia@@
+.?AUTriangleList@ApexSubdivider@apex@nvidia@@
+.?AUTriangleWithNormals@clothing@nvidia@@
+.?AUUniqueEdge@?A0xe996690f@@
+.?AUVertTriangle@?A0x090a520d@@
+.?AUVertexDistanceCount@?A0x090a520d@@
+.?AUVirtualParticle@Cooking@clothing@nvidia@@
+.?AUuint32_t_3@clothing@nvidia@@
+.?AUuint32_t_4@clothing@nvidia@@
+.?AV?$ApexAuthorableObject@VModuleClothingImpl@clothing@nvidia@@VClothingAssetImpl@23@VClothingAssetAuthoringImpl@23@@apex@nvidia@@
+.?AV?$Array@IV?$ReflectionAllocator@I@shdfnd@physx@@@shdfnd@physx@@
+.?AV?$Array@UMarker@apex@nvidia@@V?$ReflectionAllocator@UMarker@apex@nvidia@@@shdfnd@physx@@@shdfnd@physx@@
+.?AV?$Pair@V?$Pair@II@shdfnd@physx@@W4Enum@PxClothFabricPhaseType@nvidia@@@shdfnd@physx@@
+.?AVApexQuadricSimplifier@apex@nvidia@@
+.?AVApexRenderableIterator@apex@nvidia@@
+.?AVClothingActorProxy@clothing@nvidia@@
+.?AVClothingAssetAuthoringImpl@clothing@nvidia@@
+.?AVClothingAssetImpl@clothing@nvidia@@
+.?AVClothingCapsuleImpl@clothing@nvidia@@
+.?AVClothingConvexImpl@clothing@nvidia@@
+.?AVClothingCookingTask@clothing@nvidia@@
+.?AVClothingPhysicalMeshImpl@clothing@nvidia@@
+.?AVClothingPlaneImpl@clothing@nvidia@@
+.?AVClothingRenderProxyImpl@clothing@nvidia@@
+.?AVClothingScene@clothing@nvidia@@
+.?AVClothingSceneSimulateTask@clothing@nvidia@@
+.?AVClothingSphereImpl@clothing@nvidia@@
+.?AVClothingTriangleMeshImpl@clothing@nvidia@@
+.?AVCooking@clothing@nvidia@@
+.?AVDummyActor@clothing@nvidia@@
+.?AVDummyAsset@clothing@nvidia@@
+.?AVModuleClothingImpl@clothing@nvidia@@
+.?AVMutexImpl@shdfnd@physx@@
+.?AVPxMat44@physx@@
+.?AVPxPlane@physx@@
+.?AVPxVec3@physx@@
+.?AVPxVec4@physx@@
+.?AVSimulation@clothing@nvidia@@
+.?AVSyncImpl@shdfnd@physx@@
+.?AVWaitForSolverTask@clothing@nvidia@@
+.?AVbad_alloc@std@@
+.?AVbad_array_new_length@std@@
+.?AVexception@std@@
+.?AVtype_info@@
+.CRT$XCA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIC
+.CRT$XIZ
+.CRT$XLA
+.CRT$XLZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.PEAUCpuClothSimulationTask@SwSolver@cloth@nvidia@@
+.PEAUQuadricEdge@ApexQuadricSimplifier@apex@nvidia@@
+.PEAUQuadricVertex@ApexQuadricSimplifier@apex@nvidia@@
+.PEAVApexActor@apex@nvidia@@
+.PEAVApexResourceInterface@apex@nvidia@@
+.PEAVBackendFactory@clothing@nvidia@@
+.PEAVClothingAssetImpl@clothing@nvidia@@
+.PEAVClothingConvexImpl@clothing@nvidia@@
+.PEAVClothingPhysicalMeshImpl@clothing@nvidia@@
+.PEAVClothingPhysicalMeshParameters@clothing@nvidia@@
+.PEAVClothingPlaneImpl@clothing@nvidia@@
+.PEAVClothingRenderProxyImpl@clothing@nvidia@@
+.PEAVSimulationAbstract@clothing@nvidia@@
+.data$r
+.edata
+.gfids$y
+.idata$2
+.idata$3
+.idata$4
+.idata$5
+.idata$6
+.pdata
+.rdata
+.rdata$T
+.rdata$r
+.rdata$zzzdbg
+.rsrc$01
+.rsrc$02
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.tls$ZZZ
+.v\tLH
+.xdata
+.xdata$x
+/CdwXH
+0 = ClothingTeleportMode::Continuous
+0 will create no virtual particles. 1 will create 3 virtual particles for every triangle. Everything else is in between.
+0.0f disables the visualization, 1.0f shows all attenuated pairs.
+040904b0
+0A]A\^[]
+0A^A]A\_^
+0A_A\^
+0A_A]A\_^][
+0A_A^A\
+0A_A^A\_^
+0A_A^A]A\_
+0A_A^A]A\_^]
+0A_A^A]_^
+0A_A^A]_^][
+0A_A^^
+0A_A^_
+0H9iht
+1 = ClothingTeleportMode::Teleport
+1.4.0
+1.4.0.0
+14:04:28, Thu Aug 6, 2015
+2 = ClothingTeleportMode::TeleportAndReset
+79D$ }
+8A]A\^]
+8A_A^A]A\_^][
+8D$Ht\
+8\$`uwH
+9L$$t"H
+9S vEL
+9YX~=H
+9YX~@H
+9\$Pv0
+9\$Tv=f
+9i$vpH
+9i$vrH
+9iX~8H
+9l$H~Bf
+9s@vDD
+9s@vGD
+9t$ v 
+9t$ v'H
+9x vhH
+9yX~?H
+9yX~BH
+9yX~EH
+9{p~)L
+;C s-I
+;D$`v%
+;D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\src\SimulationAbstract.cpp
+;\$0s H
+;\$0s%H
+;\$0sMH
+;\$@s H
+;\$@s$H
+;\$@ss
+;\$Hs=H
+;] s"H
+;] s#H
+;] s%H
+;] s)H
+;] s4H
+;l$HsxH
+;t$XsBH
+;u s8H
+;|$0s H
+;|$@s#H9
+;|$@s=
+</assembly>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<allocation names disabled>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+<o sQD
+>9D$ }
+?333?fff?
+??0MutexImpl@shdfnd@physx@@QEAA@XZ
+??0ReadWriteLock@shdfnd@physx@@QEAA@XZ
+??0SyncImpl@shdfnd@physx@@QEAA@XZ
+??0Time@shdfnd@physx@@QEAA@XZ
+??1MutexImpl@shdfnd@physx@@QEAA@XZ
+??1ReadWriteLock@shdfnd@physx@@QEAA@XZ
+??1SyncImpl@shdfnd@physx@@QEAA@XZ
+?D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsMutex.h
+?allocate@TempAllocator@shdfnd@physx@@QEAAPEAX_KPEBDH@Z
+?atomicCompareExchange@shdfnd@physx@@YAHPECHHH@Z
+?atomicDecrement@shdfnd@physx@@YAHPECH@Z
+?atomicExchange@shdfnd@physx@@YAHPECHH@Z
+?atomicIncrement@shdfnd@physx@@YAHPECH@Z
+?deallocate@TempAllocator@shdfnd@physx@@QEAAXPEAX@Z
+?getAllocator@shdfnd@physx@@YAAEAVPxAllocatorCallback@2@XZ
+?getElapsedSeconds@Time@shdfnd@physx@@QEAANXZ
+?getId@ThreadImpl@shdfnd@physx@@SA_KXZ
+?getInstance@Foundation@shdfnd@physx@@SAAEAV123@XZ
+?getSize@MutexImpl@shdfnd@physx@@SAAEBIXZ
+?getSize@SyncImpl@shdfnd@physx@@SAAEBIXZ
+?lock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?lockReader@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?lockWriter@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?reset@SyncImpl@shdfnd@physx@@QEAAXXZ
+?set@SyncImpl@shdfnd@physx@@QEAAXXZ
+?sleep@ThreadImpl@shdfnd@physx@@SAXI@Z
+?slerp@shdfnd@physx@@YA?AVPxQuat@2@MAEBV32@0@Z
+?snprintf@shdfnd@physx@@YAHPEAD_KPEBDZZ
+?strcmp@shdfnd@physx@@YAHPEBD0@Z
+?stricmp@shdfnd@physx@@YAHPEBD0@Z
+?strlcat@shdfnd@physx@@YA_KPEAD_KPEBD@Z
+?strlcpy@shdfnd@physx@@YA_KPEAD_KPEBD@Z
+?strnicmp@shdfnd@physx@@YAHPEBD0_K@Z
+?trylock@MutexImpl@shdfnd@physx@@QEAA_NXZ
+?unlock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?unlockReader@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?unlockWriter@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?vsnprintf@shdfnd@physx@@YAHPEAD_KPEBD0@Z
+?wait@SyncImpl@shdfnd@physx@@QEAA_NI@Z
+@.data
+@.gfids
+@.reloc
+@8l$!u
+@8t$PuvH
+@8yZt/I
+@8y[t_I
+@8y\t_I
+@8y]tcI
+@A_A\_
+@A_A]A\_^][
+@A_A^A\
+@A_A^A]A\_
+@A_A^A]A\_^]
+@A_A^[
+@A_A^]
+@A_A^_^]
+@NonTrackedAlloc
+@SATAWH
+@SAUAVH
+@SAVAWH
+@SUAUAWH
+@SUVWATAUAVAWH
+@SUVWATAUAVH
+@SUVWATAUAWH
+@SUVWATAVH
+@SUVWAVH
+@SUWAUAVH
+@SVATH
+@SVAUAWH
+@SVWATAUAVAWH
+@SVWAUAVH
+@SVWAVAWH
+@SWAUH
+@SWAVH
+@SWAWH
+@UATAUAVAWH
+@UAUAVH
+@UAUAWH
+@UAVAWH
+@USATAUAVAWH
+@USVATAUAVH
+@USVATAUH
+@USVAUAWH
+@USVAUH
+@USVWATAUAVAWH
+@USVWATAUAVH
+@USVWATAVAWH
+@USVWAUAVAWH
+@USVWAVAWH
+@USVWAVH
+@USVWH
+@USWATAVAWH
+@USWATAVH
+@USWATAWH
+@USWAVH
+@UVAUAVAWH
+@UVAUAVH
+@UVAUH
+@UVWATAUAVAWH
+@UVWAVAWH
+@UWATH
+@UWAVAWH
+@UWAVH
+@VATAWH
+@VAVAWH
+A A9@ 
+A clothing actor with morph displacements was specified, but the Asset <%s> was not prepared for morph displacements
+A normal resemblance of %f not allowed, must be positive.
+A physicalNormal resemblance of %f is very small, it might discard too many values
+A selection of flags, can be updated at runtime.
+A value bigger than 0 will turn the sphere into a disc.
+A value of 0 will make the cloth ignore gravity, a value of 10 will apply 10 times the gravity.
+A value of 0 will make the cloth move in global space without inertia, a value of 1 will keep all inertia.
+A value smaller than 0 will turn the sphere into a capsule and eventually a line (at value -1) along the normal of the vertex.
+A9PX~)I
+A9~ v(
+APEX Dynamic Link Library
+APEX_1.4
+APEX_Clothing_x64.dll
+A\_^[]
+A]A\_^[
+A]_^[]
+A^A\^]
+A^A\_[]
+A^A\_[]I
+A^A\_^][
+A^A]A\^[]
+A^A]A\_^[]
+A^A]A\_^][
+A^A]^]
+A^A]_][
+A^A]_^[
+A^_^[]
+A^_^][
+A_A\_[]
+A_A\_^[]
+A_A]A\]
+A_A][I
+A_A]^[I
+A_A]^[]
+A_A]^]
+A_A^A\
+A_A^A\^]
+A_A^A\_[]
+A_A^A\_][
+A_A^A\_^
+A_A^A\_^[
+A_A^A\_^[]
+A_A^A\_^][
+A_A^A]A\[]
+A_A^A]A\]
+A_A^A]A\^
+A_A^A]A\^]
+A_A^A]A\^][
+A_A^A]A\_
+A_A^A]A\_[
+A_A^A]A\_^[
+A_A^A]A\_^[]
+A_A^A]A\_^]
+A_A^A]A\_^]H
+A_A^A]A\_^][
+A_A^A]][
+A_A^A]^]
+A_A^A]^][
+A_A^A]^][H
+A_A^A]_^[]
+A_A^[]
+A_A^^[
+A_A^^][
+A_A^_]
+A_A^_^[
+A_A^_^[]
+A_A^_^]
+A__^[]
+A__^][
+Actor (%s) cooked data version (%d/0x%08x) does not match the current sdk version. Recooking.
+Actor Scale wasn't set properly, it doesn't equal to the Global Pose scale: %f != %f
+Actor scale
+ActorDescTemplate
+ActorEntry
+ActorParams
+Actors
+Adaption
+All connections are drawn that have an attenuation smaller than the given value.
+All convexes are checked into the same buffer, one after the other.
+All convexes use the same array but different parts of it.
+All graphical vertices without correspondence to physical vertices or
+Allow APEX SDK to interpolate clothing matrices between the substeps.
+Amount of gravity that is applied to the cloth.
+Amount of inertia that is kept when using local space simulation.
+Amount of thickness scaling along surface normal.
+An Array of matrices with the full transform for each bone
+An Array of physical meshes
+An array of graphical Lods.
+Any bone in the bones array beyond this number is completely useless.
+Apex Build Time: 
+ApexAssetHelper::getAssetFromName: Could not create resource ID asset: %s
+ApexRenderMesh
+ApexScene::DuringTickComplete
+ApexScene::FetchResults
+ApexScene::PhysXSimulate
+Are we storing triangles or tetrahedrons in this mesh.
+Array of Bones
+Array of collision volumes
+Array of indices into the boneSpheres array to describe pairs of spheres that form a capsule.
+Array of materials that are part of this library.
+Array of normals
+Array of planes used for collision convexes.
+Array of skinning normals
+Array of spheres that describe the tapered capsules for clothing collision in PhysX3.
+Array of vertices
+Array of vertices that belong to one or more convex collision volumes
+Asset (%s) cooked data type (%s) does not match the current backend (%s). Recooking.
+Asset (%s) cooked data version (%d/0x%08x) does not match the current sdk version. Recooking.
+Asset (%s) has no cooked data and will be re-cooked every time it's loaded, asset needs to be resaved!
+Asset contains data that is not supported for external skinning, graphical data cannot be released. Reexport the asset with a newer APEX version.
+Asset contains immediate map data, graphical data cannot be released. Call getMeshSkinningMap first.
+AssetParams
+Authorable Asset needs a parameterized name
+Average Simulation Frequency is estimated with the last n frames
+Average edge length
+Average fiber length
+Ax9PHu
+B 9A vBH
+B(/iC(/iC(/iC(/iC
+B;|$HsAH
+Backstop
+BackstopPrecise
+Bending is modeled via an angular spring between adjacent triangles. This mode is slower but independent of stretching resistance.
+Bending stiffness of the cloth in the range [0, 1].
+Bending stiffness scaling
+BendingFibers
+Bone '%s' not found, setting to root
+BoneEntry
+BoneFrames
+BoneNames
+BonePlane
+BoneSphere
+Bones beyond this index can be used for collision volumes or not at all. This number is smaller or
+Bounds3
+Buffered teleport state for the next simulate call, gets set in updateState, is reset to Continuous during simulate().
+Bytestride is too small (%d, but must be >= %d)
+C 9C4uR
+C 9C4uy
+C0;{4t
+C@+C8H
+CL3GL%
+COLLISION_SPHERE_DISTANCE
+COLLISION_SPHERE_RADIUS
+CP9sXvGD
+CP9sXvXD
+CPD+CpA
+Can be increased to prevent penetration artifacts.
+Cannot be called while the scene is running
+Cannot change the physics scene while the simulation is running
+Cannot create ClothingActor while simulation is running
+Cannot release ClothingActorImpl while simulation is still running
+Cannot release ClothingPlane that is referenced by a ClothingConvex. Release convex first.
+Cannot release ClothingSphere that is referenced by an ClothingCapsule. Release capsule first.
+Cannot simplif a triangle mesh with additional bone data
+Cannot simplify a tetrahedral mesh
+CloseHandle
+Closing holes
+Cloth complexity in scene is too high to be simulated in real time for 10 consecutive frames. (Average Delta Time: %f ms, Average Simulation Time: %f ms)
+Cloth has not stayed static. Something must have woken it up.
+Cloth state frozen when LoD turns off simulation of the actor, instead of returning to the animated state.
+ClothDescTemplate
+Clothing
+Clothing will fall asleep if every vertex is slower than this velocity
+ClothingActor
+ClothingActorDesc is invalid
+ClothingActorFlags
+ClothingActorImpl is not 16 byte aligned
+ClothingActorImpl::BeforeTickTask
+ClothingActorImpl::DuringTickTask
+ClothingActorImpl::FetchResultsTask
+ClothingActorParam
+ClothingActorParam::actorScale must be bigger than 0 (is %f)
+ClothingActors
+ClothingActors that have at least one channel in common will collide, if inter-collision is enabled in the module.
+ClothingActors will cook in a background thread to speed up creation time.
+ClothingAsset
+ClothingAssetParameters
+ClothingAssets
+ClothingAuthoring
+ClothingCookedParam
+ClothingCookedPhysX3Param
+ClothingCookingTask
+ClothingDebugRenderParams
+ClothingGraphicalLodParameters
+ClothingMaterial
+ClothingMaterialLibraryParameters
+ClothingModuleParameters
+ClothingPhysicalMeshParameters
+ClothingPreviewParam
+ClothingScene::ClothingBeforeTickStartTask
+CollisionShapes
+CollisionShapesWire
+Combined with fiber debug rendering this visualizes the range where the stiffness of the chosen fiber type is scaled down. It shows how much the cloth is allowed to compress/stretch.
+CompanyName
+ComputePhysicsMeshNormals
+ComputeRenderData
+ConstrainCoefficient
+Contains the parameters the application can override on any actor shapes created
+Contains the parameters the application can override on any actors created
+Contains the parameters the application can override on the NxClothDesc when created
+Controls the amount of mass scaling during collision [0, 100]
+Convex mesh pointers
+ConvexHullParameters
+Cooked data length
+Cooked data offset
+Cooked data version
+Cooked physical meshes
+CookedEntry
+CookedPhysicalMesh
+Copyright (C) 2015 NVIDIA Corporation
+CorrectSimulationNormals
+Corresponds to NxClothMeshDesc::numHierarchyLevels.
+Create Heap
+CreateEventW
+Creating single layered mesh
+CrossSectionFibers
+Currently only spheres and capsules impose friction on the colliding particles.
+D$ E9h
+D$ E9i
+D$ E9n
+D$ E9o
+D$ E9|$
+D$08D$8
+D$09D$8
+D$0;D$8
+D$0f9D$8
+D$0fff
+D$@u-C
+D$DA;F(
+D$H9D$ s"
+D$HD8myu
+D$PA94
+D$Pt H
+D$X98s
+D$X;\$@|
+D$\9D$T
+D$\AiG<
+D$`AiG<
+D$`t H
+D$pA;F@
+D8t$Au
+D8t$Iu
+D9A v@D
+D9F vrL
+D9G vfH
+D9d$`uyH
+D9d$ptSA
+D9sH~YI
+D9sh~&I
+D9t$@t
+D9uwt>H
+D9uwt`H
+D9uwtsH
+D9xLvZ
+D9zTviH
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\APEX_Clothing_x64.pdb
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\include\ApexAuthorableObject.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\src\ApexAssetAuthoring.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\src\ApexContext.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\src\ApexMeshHash.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\src\ApexQuadricSimplifier.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\src\ApexSDKHelpers.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\common\src\ApexSubdivider.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\embedded\Cooking.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\embedded\ExtClothFabricCooker.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\embedded\LowLevelCloth\src\Allocator.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\embedded\LowLevelCloth\src\SwSolver.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\embedded\Simulation.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\src\ClothingActorImpl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\src\ClothingAssetAuthoringImpl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\src\ClothingAssetImpl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\src\ClothingPhysicalMeshImpl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\src\ClothingRenderProxyImpl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\src\ClothingScene.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\APEX_1.4\module\clothing\src\ModuleClothingImpl.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\filebuf\include\PsMemoryBuffer.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsArray.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsSort.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsSync.h
+D;D$Ps
+D;D$Tr
+D;t$@s
+D;t$PsXH
+D;t$PsyH
+D;|$@ssH
+DONOTSERIALIZE
+Daisy-chain together multiple cooked data objects
+Data cooked at runtime
+Default
+Default group is 0. Maximum possible group is 31. Collision groups are sets
+Default index for the material in the library
+Defines a factor for the impulse transfer from cloth to colliding rigid bodies.
+Defines the volume outside of which cloth particle are automatically removed from the simulation. 
+Deform the max distance sphere into a capsule or a disc.
+Deformable cooked data
+Deformable index out of bounds
+Deformable indices
+Deformable inverse particle weights
+Deformable inverse particle weights offset
+Deformable inverse vertex weights
+Deformable mesh pointer
+Deformable phase descriptions
+Deformable rest lengths
+Deformable sets
+DeleteCriticalSection
+Depending on what matrices are present, the state can be updated using
+Describes the authoring tool.
+Determines whether or not to display debug visualization for this clothing actor
+Determines whether or not to perform CPU skinning in parallel
+Direction of gravity for this asset.
+Directly map some of the physically simulated vertices on the graphical mesh
+Disable collision detection for this shape (counterpart of NX_AF_DISABLE_COLLISION)
+Disable participation in ray casts, overlap tests and sweeps.
+Disable raycasting for this shape
+DisableThreadLibraryCalls
+Disabled
+Displacements according to the current morph target.
+Displays the name of each bone. (scalable)
+Displays the normals of the physics mesh (base for mesh-mesh skinning).
+Displays which solver is used (2.x or 3.x), wether it runs on GPU, and if the simulation data fits into shared memory.
+Distance of the Backstop collision sphere.
+Distribution author: 
+DkT$xdM
+Do simulation in local space.
+Does not hold any data, only helps the alignment of the struct.
+Drag coefficient n the range [0, 1]
+Draws a line between vertices where selfcollision is reduced or turned off.
+Draws a line from the skinned position along the skinned normal with the length of the max distance this vertex is allowed to move.  Note that the LoD mechanism can scale down the Max Distance of the asset.
+Draws colored lines from each graphical vertex to the bones it uses for skinning. White to black for decreasing weights.
+Draws colored lines from each simulation vertex to the bones it uses for skinning. White to black for decreasing weights.
+Draws lines for each simulated vertex' velocity change due to wind, velocity callback or pressure. (scalable)
+Draws lines for each simulated vertex' velocity. (scalable)
+Draws lines from parent to child bones. Active bones are displayed in purple, passive in blue.  Only the subset of bones that have a vertex from any of the meshes or a collision volume bound to them will be visible.
+Draws physical triangles and corresponding graphical vertices that have invalid barycentric coordinates in the mesh skinning map. Red: invalid position bary. Purple: invalid normal bary. Blue: invalid tangent bary.
+Draws small segments of the backstop sphere for each simulation vertex. (scalable)
+Draws solid capsules and spheres for the collision shapes.
+Draws the actual support mesh for mesh-mesh skinning (only the parts that are effectively used).
+Draws the frame of each bone. (scalable)
+Draws the full support mesh for mesh-mesh skinning.
+Draws the simulation mesh, only the active region. From yellow to red, the closer a vertex gets to its max distance. (scalable)
+Draws the support mesh for mesh-mesh skinning. But only for vertices that actually lie outside of the support mesh and could cause problems
+Draws wire capsules and spheres for the collision shapes.
+E8"u@A
+EXPERIMENTAL: Untangle Cloth when it's entangled.
+Each LoD contains a graphical mesh and a reference to a physical mesh.
+Each LoD must have a unique render mesh asset.
+Each bone contains a bind pose and reference counters.
+Each byte contains info for 2 vertices.
+Each cloth particle will minimaly have as much distance to any collision volume.
+Each collision volume belongs to a bone and contains a description of its shape.
+Each entry is a bitmap that describes which bonePlanes are used to define a convex.
+Edge count
+Eh9t$(
+EhHcE$
+Embedded
+Enable debug renderer for this shape
+Enable dynamic-dynamic CCD for this shape. Used only when CCD is globally enabled and shape have a CCD skeleton.
+Enable/disable center of mass damping of internal velocities.
+Enable/disable multiplying global pose into bones
+Enable/disable orthogonal bending resistance.
+Enable/disable velocity clamping
+Enables/Disables debug rendering in local space (experts only!)
+Enables/Disables visualization of all clothing actors
+EnterCriticalSection
+Even for a small number of LoDs, the LoD value does not have to be continuous. An Asset
+Expect internally ordered bone arrays in updateState call.
+Experimental. Collision Channels for inter-collision
+Experimental. Each bit of the represents a channel, so there can be a maximum of 32 channels.
+Experimental. Number of Iterations for the collision between different clothing actors. (3.x solver mode)
+Experimental. Only use a subset of particles for self-collision. (3.x solver mode)
+Experimental. Radius of the collision between different clothing actors. (3.x solver mode)
+Experimental. Set the radius to 0.0 to disable inter-collision.
+Experimental. Stiffness of the collision between different clothing actors. (3.x solver mode)
+Experimental. The particle subset is part of the cooked data and depends on the assets selfCollision radius.
+F$9G$s
+Fabric CPU pointer
+Fabric GPU array
+FabricGPU
+Fiber end
+Fiber index out of bounds
+FiberRange
+FileDescription
+FileVersion
+First index of the 3 consecutive indices making the physical triangle.
+First index of the 4 consecutive indices making the physical tetrahedron.
+First part of 128-bit group mask
+For any edge where the simulated length is within the range [restlength, compressionRange*restlength],
+For any edge where the simulated length is within the range [restlength, stretchRange*restlength],
+For clothing this is normally not needed, as clothing should only follow the kinematic shapes. Needed when interacting
+ForceEmbedded
+ForceNative
+Fourth part of 128-bit group mask
+Friction coefficient in the range [0, 1]
+Fully recomputes the normals on the final mesh.
+Fully recomputes the tangents on the final mesh.
+FxD;@Lr
+G$9C$s
+G09C0s
+GL3CL%
+G`A9B`v
+Generate Tetra Map
+Generate immediate mapping
+Generate mesh-mesh skinning
+GetApexSDK
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetInternalApexSDK
+GetModuleHandleW
+GetProcAddress
+GetStartupInfoW
+GetSystemTimeAsFileTime
+Global: Significantly slower than Shared and Mixed. All data is read from global GPU memory. Try to reduce the vertex count and/or split up the asset.
+GlobalPose
+Good values are usually between 1 and 1.1. Any value >= 1 will guarantee that a certain set of edges is not longer
+Graphical data in asset cannot be released while there are actors of this asset.
+Graphical submesh
+GraphicalVertexBones
+GroupsMask
+H AUAVAWH
+H UVWATAUAVAWH
+H VAWH
+H9;t#H
+HcT$@H
+Heap rebuilding
+Horizontal Stretching stiffness of the cloth in the range (0, 1].
+Horizontal stiffness scaling
+I+D$@H
+I+D$@I
+INCLUDED
+INT16_MAX
+INT16_MIN
+INT32_MAX
+INT32_MIN
+INT8_MAX
+INT8_MIN
+If a 3.x physX simulation backend is used, it is possible to add the inertia effects to the simulation, through
+If set to false no skinning is done for this actor. Disable if all skinning is done outside of APEX.
+If set to false the normals on the physics mesh are not computed. Disable skinning and normal calculation is done outside of APEX.
+If set, the global rigid body modes (translation and rotation) are extracted from damping. This way, the cloth
+If some vertices can not be mapped properly, they will use the skinClothMapB to tie to the physical mesh.
+If this flag is enabled the simulation is done at origin, however the cloth is rendered at its global position.
+If this is set to false, the bone buffers can be provided in the order as
+If this is set to true the bone buffers in updateState and the actor
+Index into the boneVertices array where the list of vertices for this shape starts.
+Index into which Physical Submesh/LoD this element of the mapping belongs to.
+Index must be smaller than materials array: %d < %d
+Index of the physical mesh used for this graphical mesh.
+Indices must be a multiple of 3 for physical meshes
+Indices must be a multiple of 4 for physical tetrahedral meshes
+Init Edge List
+Init Edges
+Init simplificator
+InitializeConditionVariable
+InitializeSListHead
+Insert Heap
+Internal bone index with either parent=-1 or one bone with minimal distance to root when root is not inside the used bones
+InternalName
+Invalid cooked data: %s
+IsDebuggerPresent
+IsProcessorFeaturePresent
+Isomesh simplicifaction
+J0A9F@
+JhHcBxH
+KERNEL32.dll
+Known issues:
+L$ SATH
+L$ SVWH
+L$ USVWAUH
+L$ UVATAVAWH
+L$ UVWATAUAVAWH
+L$88L$0
+L$D;L$H
+L$DA9N(
+L$L;L$p
+L$d;|$Hs
+L$dA9}
+L9pht(H
+L9pxu)H
+L9s@t1A
+L9sPtvH
+L9spt9A
+LATCH_TO_NEAREST_MASTER
+LATCH_TO_NEAREST_SLAVE
+LeaveCriticalSection
+LegalCopyright
+LengthFibers
+Let fetch results tasks run longer than the fetchResults call, they will block at the next updateRenderResource call.
+Longest fiber
+MAX_DISTANCE
+Make cloth simulation less stretchy. A value smaller than 1 will turn it off.
+Make use of twoway interaction
+Map each graphical vertex onto a physically simulated tetrahedron.
+Map each graphical vertex onto a physically simulated triangle through barycentric coordinates and implicit tetrahedrons.
+Map each graphical vertex onto a physically simulated triangle through barycentric coordinates.
+Marks each animation position with a small cross as the centers of the spheres in which the simulated vertices are allowed to move. Blue for static vertices, black to white for increasing max distance.
+MassScale
+Material name
+Matrix ClothingActorImpl::mInternalGlobalPose is not 16 byte aligned
+Matrix ClothingActorImpl::mInternalInterpolatedGlobalPose is not 16 byte aligned
+Matrix ClothingActorImpl::mOldInternalGlobalPose is not 16 byte aligned
+Max Distance at vertex %d (submesh %d) must be >= 0.0 (is %f) or equal to invalid (%f)
+MaxDistance
+MaxDistanceInwards
+MaxDistanceScale
+Maximum distance scale
+Maximum distance this vertex is allowed to travel from its skinned position.
+Maximum number of NxCloth/NxSoftBody instances that are not used.
+Maximum number of compartments to distribute the cloths and softbodies of the same type. Works only with PhysX 2.8.4
+Maximum number of frames a RenderProxy object can stay the object pool before the memory is released
+Merge Vertices
+Merging
+Mesh has no active vertices (see Physics on/off channel)
+Mesh statistic, only needed for debug rendering.
+Mesh statistic, useful for selecting the thickness of the mesh-mesh skinning.
+Minimal amount of distance particles will keep of each other.
+Minimal amount of separation between cloth particles and collision volumes.
+Mixed: Only slightly slower than Shared. Current positions fit onto shared memory, previous positions need to be streamed in.
+ModuleParams
+Modules
+Most clothing doesn't need it, but it might be useful for smaller assets like flags and the like.
+Most stable when this value corresponds roughly half the average edge length.
+Multipliable
+Multiplier relative to rest length that defines the range where the stiffness is scaled down to allow stretching.
+Multiplier relative to rest length that defines where the stiffness is scaled down to allow compression.
+Must be either a pointer to an NxCompartment of type NX_SCT_CLOTH or
+Mx8]!u
+Mx8]!u3H
+Mx8]!u7H
+MxD8}!u
+MxD8}!u8H
+MxD8}!u;H
+MxHc|$`D8}!u
+NORMAL
+NVIDIA Corporation
+NV_MAX_F32
+NV_MIN_F32
+NX_SCT_SOFTBODY, or NULL. A NULL compartment means creating NX_CLF_HARDWARE
+NX_SF_DISABLE_COLLISION
+NX_SF_DISABLE_RAYCASTING
+NX_SF_DISABLE_SCENE_QUERIES
+NX_SF_DYNAMIC_DYNAMIC_CCD
+NX_SF_VISUALIZATION
+Name of the shapes; must be set by the application and must be a persistent pointer.
+Native
+New positions for the physical meshes and convex collision volumes.
+New positions of all submeshes of all graphical meshes.
+NiApexRenderMeshAsset
+No Clothing Material Library present in asset
+No simulation data available
+No simulation normals for softbodies
+Normal offset of the mesh implicitly defined around the flat physical (triangle) mesh.
+Not Implemented.
+Not used instances are generated when NxClothingActors are released or their benefit is not high enough to allow simulation. Then they will return the NxCloth/NxSoftBody and the list of NxActors to their asset where it will be cached until another NxClothingActor needs them.
+Note that ApexPostTickTime from the scene stats will not be correct if true. Caution: Do not set this to false when simulate and/or fetchResults is called from a PxTask. fetchResults can block and wait for other tasks in this case, which can cause a deadlock if the dispatcher is using only 1 workerthread.
+Note: If 'updateStateWithGlobalMatrices' is set to true, these must be
+Note: If there are problems which might be caused by bind poses being
+Note: If this flag is set, an inconsistency can arise when calling
+Note: This also influences how quickly different physical LoDs can be switched
+Note: contains numVertices * numBonesPerVertex elements.
+Number of bone weights/indices per vertex
+Number of bones actually used by any of the meshes
+Number of bones actually used by any of the meshes or collision volumes.
+Number of bones per vertex is set to 0. Not allocating memory.
+Number of indices of this mesh
+Number of iterations of the hierarchical cloth solver.
+Number of simulated indices of this mesh
+Number of simulated vertices of this mesh
+Number of solver iterations per second. For 3.x cloth
+Number of solver iterations. For 2.x cloth
+Number of vertices of this mesh
+Number of vertices that have max distance set to 0
+NxClothingActor::updateRenderResource in between NxApexScene::simulate
+NxClothingActor::updateRenderResources _after_ NxApexScene::fetchResults
+NxClothingAsset::getBoneMapping.
+NxClothingAsset::getNumUsedBones and NxClothingAsset::getBoneName or
+ObjectRef
+Only subsequent graphical lods can share a physical mesh.
+Only used for Mesh-Mesh Skinning.
+Only used internally, do not modify
+Only works if the flag NX_CLF_VALIDBOUNDS is set.
+Optional name string for the shape; must be set by the application and must be a persistent pointer.
+Optional user data pointer
+Optional user data pointer associated with the clothing actor
+Optional user data pointer.
+OriginalFilename
+PA^A]]
+PA_A^A\_^
+PA_A^_
+PA_A^_H
+PX_MAX_F32
+PX_MAX_F64
+PX_MAX_I16
+PX_MAX_I32
+PX_MAX_I8
+PX_MAX_U16
+PX_MIN_F32
+PX_MIN_F364
+PX_MIN_F64
+PX_MIN_I16
+PX_MIN_I32
+PX_MIN_I8
+PX_U32_MAX
+ParallelCpuSkinning
+Per Vertex Number of boneweights > 0, bool if it has negative collision distance
+Performance warning. This asset <%s> has to be re-saved to speed up loading
+Performs skinning in software
+Performs the regular boneweighted skinning on the CPU before giving the
+Phase type
+PhaseDesc
+Physical mesh ID
+Physical mesh sorting
+PhysicalMesh
+PhysicalVertexBones
+Physics mesh already created!
+Physics mesh partitioning
+PhysicsMeshIndices
+PhysicsMeshNormals
+PhysicsMeshPartitioning
+PhysicsMeshSolid
+PhysicsMeshWire
+Plane distance from origin.
+Plane normal.
+Platforms on this lod is used.
+Pointer
+Pressure only works on Physics LODs where all vertices are active!
+Pressure requires a closed mesh!
+Prevents from having full max distance right from the start
+Process Edges
+ProductName
+ProductVersion
+PxFabricCookerImpl::cook: desc.isValid() failed!
+PxFoundation_x64.dll
+PxGetFoundation
+QueryPerformanceCounter
+READONLY
+RM+G@L
+Range [0, 1], but should be 0. The higher this value, the more the piece of clothing is allowed to stretch.
+Range [1, 4], but should be 1. This scales the restlength of the tether constraints.
+RecomputeNormals
+RecomputeSubmeshes
+RecomputeTangents
+RecomputeTangents can only be set to false if less than half of the graphics mesh vertices have an exact
+RecomputeVertices
+Render mesh asset does not have either position or normal for submesh %d!
+Render mesh asset pointer
+Render mesh asset sorting
+RenderMeshAssetAuthoring has more than one part (%d)
+RenderMeshAssetParameters
+Replacement material names for the ones provided by the render mesh asset inside the clothing asset.
+Request for asset %s of type %s not registered in asset tracker's list
+ResetEvent
+Rest value offset
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+Runtime pointer to shared fabric.
+Runtime pointer to the factory the fabric has been created with.
+SAUAWH
+STRUCT
+SUAUAVAWH
+SUVATAUAVAWH
+SUVAUAVAWH
+SUVAVAWH
+SUVWATAUAVAWH
+SUVWATAUAWH
+SUVWATAVAWH
+SUVWATAVH
+SUVWAUAVAWH
+SUVWAWH
+SUWATAVAWH
+SUWATAWH
+SVAUAWH
+SVAVAWH
+SVWATAUAVH
+SVWATAUH
+SVWATAVAWH
+SVWAUAVAWH
+SWATAUAVAWH
+Same as MaxDistance but to the other side. Bounded by backstop.  The length of the line is either Max Distance or sphere collision distance, depending on which is smaller and restricts the motion of the vertex.
+Same as PhysicsMeshWire but with solid triangles.
+Scale for cloth rest lengths.
+Scales linearity of behavior for the varous stiffness values in the interval (0, 1)
+Scales the actor relative to the asset.
+Second part of 128-bit group mask
+Select the amount of virtual particles generated.
+Select which backend should be used. 'ForceNative' will only work when running with the 2.8.x PhysX SDK
+Selects which of the 6 implicit tetrahedrons is used for the mapping.
+Self collision indices
+Self collision normal indices
+Self collision normal set sizes
+SelfCollision
+SelfCollisionAttenuation
+SelfCollisionWire
+Set index
+Set pressure of cloth, only works on closed meshes.
+Set without fibers
+SetDesc
+SetEvent
+SetUnhandledExceptionFilter
+Sets the 128-bit mask used for collision filtering.
+Sets which collision group this cloth is part of.
+Sets which collision group this shape is part of.
+Setting globalPose doesn't change the actor scale, actorScale should be set separately.
+Setting this to true will make the non-compartment CPU cloth not work.
+Shape description flags
+ShapeDescFlags
+ShapeDescTemplate
+Shared: Fastest path. It means previous and current positions fit onto shared memory on the GPU.
+Shearing stiffness of the cloth in the range [0, 1].
+Shearing stiffness scaling
+ShearingFibers
+Shortest fiber
+Show the bending fibers.
+Show the horizontal stretching fibers.
+Show the shearing fibers.
+Show the tether constraints, only inactive ones (less than 0.99 their length).
+Show the tether constraitns, only active ones (0.99 their length and longer).
+Show the vertical stretching fibers.
+Show the virtual particles. Each has 3 lines to the vertices it connects to.
+Show the zero-stretch phases.
+ShowInLocalSpace
+Shows red crosses for particles where the mass is scaled for collision purpose
+Shows spheres that represent the self collision thickness
+Shows the indices of the physics mesh
+Shows the internal reordering of the render mesh asset into physical submeshes and non-simulated parts in shades of gray. This is used to split the cpu skinned part from the skinned part that is skinned the physics mesh.
+Shows the internally stored global pose transform
+Shows the position of the reordered render vertices that are being skinned to the physics mesh. Vertices attached to simulated triangles are rendered orange. Additional vertices along the border are rendered purple, they are needed to prevent visible seams from normal and tangent calculations.
+Simplification steps
+Simulate
+Simulated additional vertex count
+Simulated index count
+Simulated vertex count
+SimulationParams
+Size of the Backstop collision sphere.
+Skeleton
+Skew on matrices is not allowed, aborting
+SkinClothMapB
+SkinClothMapD
+SkinMapActual
+SkinMapAll
+SkinMapBad
+SkinMapInvalidBary
+SkinnedPositions
+SleepConditionVariableCS
+Sleeping: Does NOT wake the associated actor up automatically.
+Slightly modifies gravity to avoid high frequency jittering due to variable time steps.
+Small numbers make the simulation faster while the cloth gets less stiff.
+SolverMode
+Sort Edges
+Sphere radius must be bigger than 0.0 (sphere %d has radius %f)
+Spring damping of the cloth in the range [0, 1]
+Stiffness of self collision solver.
+Stiffness scale [0, 1] applied when inside the scaling range.
+StiffnessScaling
+String
+StringFileInfo
+Struct
+Subdividing
+T$,D;L$0
+T$0A9<
+T$HA9U
+T$xH9|$`t
+Tangent update is done based on one UV channel. This allows selection of what
+TerminateProcess
+Tether anchors
+Tether lengths
+TethersActive
+TethersInactive
+TetraLink
+Tetrahedral meshes are not (yet) supported with the 3.x solver
+The (internal) index of the parent bone
+The (internal) index this collision volume is attached to
+The ApexRenderMesh has Tangent and Binormal semantic (both FLOAT3), but clothing needs only Tangent (with FLOAT4). Converted internally
+The Bounding-Box of the Asset
+The Clothing Asset <%s> has %d vertices with non-normalized bone weights. This may lead to wrongly displayed meshes.
+The Clothing Asset <%s> has %d vertices with non-sorted bone weights. This can decrease performance of the skinning. Resave the asset!
+The Material Library for this asset
+The MaxDistance=0 vertices can have a perturbed simulation normal. This usually
+The NvParameterized::Interface object is of the wrong type
+The PhysX SDK Version this data was cooked from
+The actual LoD value
+The asset contains %i bones with name %s. All occurences were mapped.
+The asset does not contain a bone with name %s
+The asset is trying to use more than 32 planes for convexes. The collision convex will not be simulated with 3.x cloth.
+The assets can be prepared for different platforms. This string specifies for which
+The assignment of graphics and physics mesh in the asset does not allow ordering of the physical meshes. Reuse of physical mesh is only allowed on subsequend graphical lods.
+The barycentric coordinate into the implicit tetrahedron.
+The barycentric coordinate into the tetrahedron.
+The barycentric coordinate into the triangle.
+The barycentric coordinate of (position+tangent). When position is subtracted this will result in the tangent again.
+The barycentric coordinate of (vertex+normal). When vertex is subtracted this will result in the normal again.
+The bone indices per vertex
+The bone weights per vertex
+The clothing constrain coefficients for this mesh.
+The clothing module can interpolate matrices between substeps. However, for this APEX needs to call simulate/fetchResults several times per frame. This causes problems if physX particles are handled by the application in the same scene. The application needs to be able to read particle buffers with deletion IDs after each fetchResults, which is not possible in that case. Use allowApexWorkBetweenSubsteps to enable matrix interpolation between substeps.
+The compartment to place the cloth in.
+The cooked data for all the convex meshes.
+The drag coefficient is the portion of local frame velocity that is applied to each particle.
+The first time a NxClothingActor starts to be simulated is with full max
+The height of the capsule that describes this collision volume.
+The index buffer
+The index that was given by the application
+The index used internally for this bone.
+The length of the normals when added to the vertex to generate the barycentric coordinates.
+The material index of the shape.
+The matrix this bone has in the default pose
+The maximum max-distance value for all the vertices.
+The name of this bone
+The normal offset of the transition map
+The number of cloth hierarhies. Only used to prevent stretching
+The number of collision volumes attached to this bone
+The number of mesh vertices that have a non-zero weight to this bone.
+The number vertices that make up this convex.
+The parameterized interface is of type <%s> instead of <%s>.  An empty ClothingPhhsicalMesh has been created instead.
+The parameterized interface is of type <%s> instead of <%s>.  This object will be initialized by an empty one instead!
+The part of the mesh with backstop is solidly rendered. Red for front faces, blue for back faces.
+The per-actor wind parameters
+The physical mesh data.
+The physical mesh is expanded to both directions with this thickness, resulting in the doubled thickness.
+The pose this collision volume has relative to the bone.
+The pose where the clothing asset will be put into the scene
+The position this collision volume has relative to the bone.
+The radius of the capsule that describes this collision volume.
+The radius of the sphere that describes this collision volume.
+The rate of adaption. The higher this value, the faster the cloth reaches the wind velocity. Set to 0 to turn off wind.
+The reason for the creation of the distribution: 
+The render mesh asset used for this LoD level
+The scene is running while the scene write lock is being acquired!
+The simulation of the actor is transformed such that the root bone ends up at origin. The scale of the actor is maintained during the simulation.
+The spheres are connected to tapered capsules by the boneSphereConnections array.
+The target velocity each vertex tries to achieve.
+The thickness of the transition map
+The vertex index in the graphical mesh (the target index).
+These are not provided but computed by copying values from the graphical mesh to the physical mesh.
+These are the normals of the original mesh. They reflect what should come out of physics but the output
+These are the normals provided by the user. The mesh-mesh skinning will try to restore them as good
+These are used for multiple graphical LoDs.
+These matrices are sometimes referred to as composite matrices. They are the
+They are needed for the flags.CorrectSimulationNormals actorflag.
+Thickness of the mesh implicitly defined around the flat physical (triangle) mesh.
+Third part of 128-bit group mask
+This UV channel is used for updating tangent space
+This asset contains regular collision volumes and new ones. Having both is not supported, ignoring the regular ones
+This asset has %d collision volumes, but only 32 are supported. %d will be ignored!
+This can be turned off if unexpected bugs/crashes occur.
+This class is used for initializing the NxModuleClothing.
+This contains the simulated as well as the animated vertices.
+This feature is highly experimental and still rather slow. Only use when self-collision could not
+This feature prevents meshes from self-intersecting. Only works properly when configured properly.
+This feature prevents self collision thickness becoming too high for low resolution cloth.
+This indexes a physical mesh from the physicalMesh Array in the ClothingAsset. Different
+This is an array of pairs, so the size must be dividible by 2.
+This is can be used to allow the cloth to compress more easily up to a certain limit.
+This is can be used to allow the cloth to stretch more easily up to a certain limit.
+This is not a problem in 3.x because there collision only happens with the collision volumes specifically defined for the clothing actor.
+This is only needed during the authoring stage and thus does not need to be serialized.
+This is only needed if the twoway interaction flag is set in the clothing asset.
+This is orthogonal to the Hard Stretch Limitation in the Clothing Material.
+This is roughly the inverse of the time in seconds it takes to adapt to the wind velocity.
+This map is only used when the physical mesh is based on tetrahedrons.
+This parameterized object has not been prepared before serialization.  It will not be able to work and has been replaced by an empty one instead.  See NvParameterized::Interface::callPreSerializeCallback()
+This solution will use the normals from the original simulation mesh and skin
+This usually corresponds to the array position this element is at.
+This usually leads to better looking results, but is more expensive to
+Time in seconds how long it takes to go from zero maxDistance to full maxDistance
+To parallelize work hw cloth, sw cloth, hw softbodies and sw softbodies are distributed into different compartments. For each type maximally maxNumCompartments compartments are created in a scene.
+Transform
+Transition between this and the next graphical LoD.
+Transition between this and the previous graphical LoD.
+Translation
+True if all edges have two adjacent triangles
+True if at least 1 has negative collision distance
+True when the model has been transformed to left-handed space.
+Trying to operate add a physical mesh to an authoring object that has been deserialized. This is not suppored.
+Turn off CCD when colliding cloth particles with collision volumes
+Turns on hardware acceleration for the cloth simulation
+U0D;U8
+UATAUAVAWH
+UATAUAWH
+UATAUH
+UATAWH
+UAUAVH
+UAUAVI
+UAUAWH
+UAUAWI
+UAVAWH
+UAVAWI
+UINT16_MAX
+UINT32_MAX
+USAVAWH
+USED_FOR_PHYSICS
+USVAUI
+USVWATAUAVAWH
+USVWATAUAVH
+USVWATAVAWH
+USVWATAWH
+USVWATH
+USVWAUH
+USVWAWI
+UV channel is being used.
+UVATAUAVAWH
+UVATAUH
+UVATAVI
+UVAUAWI
+UVWATAUAVAWH
+UVWAUH
+UVWAVAWH
+UVWAWH
+UWAVAWH
+Unaligned memory allocation for class ClothingActorParam
+Unaligned memory allocation for class ClothingAssetParameters
+Unaligned memory allocation for class ClothingCookedParam
+Unaligned memory allocation for class ClothingCookedPhysX3Param
+Unaligned memory allocation for class ClothingDebugRenderParams
+Unaligned memory allocation for class ClothingGraphicalLodParameters
+Unaligned memory allocation for class ClothingMaterialLibraryParameters
+Unaligned memory allocation for class ClothingModuleParameters
+Unaligned memory allocation for class ClothingPhysicalMeshParameters
+Unaligned memory allocation for class ClothingPreviewParam
+UnhandledExceptionFilter
+Unknown authorable type: %s, please load all required modules.
+Unknown exception
+Update Painting
+Use this material from the assets material library
+Use world space matrices instead of composite (relative to bind pose) in NxClothingActor::updateState().
+Usually maps only a subset of all vertices to the physical mesh. The others can be done through the immediateClothMap.
+VATAUAVAWH
+VATAUH
+VCRUNTIME140.dll
+VS_VERSION_INFO
+VWATAUAVH
+VWATAVAWH
+VarFileInfo
+Various versions of cooked data
+Velocities
+Velocity
+Vertex count
+Vertex index of the physics triangle.
+Vertex velocity clamping values
+Vertical stiffness scaling
+Vertical stretching stiffness of the cloth in the range (0, 1]. This parameter is ignored by the PhysX 2.8.4 solver.
+Virtual particle indices
+Virtual particle indices length
+Virtual particle indices offset
+Virtual particle weights
+VirtualCollision
+Visualize
+WATAUAVAWH
+WAVAWH
+WaitForSingleObjectEx
+WaitForSolverTask
+WakeAllConditionVariable
+When loading into a different PhysX version, it will cook again on loading.
+When turning off CCD, cloth particles can tunnel through fast moving collision volumes. But sometimes
+Win64 
+WindParameters
+XA^A]A\_^[
+XA_A]][
+XA_A]^[
+Yw`E9o
+ZerostretchFibers
+[PD+[pA
+\$ AVH
+\$ A]^]
+\$ UVWATAUAVAWH
+\$ UVWAVAWH
+\$ UVWH
+\$ VATAWH
+\$ VWAVH
+\$`D8myu
+\$`H9]pt H
+\$`t)H
+\$hD+\$`H
+\$p;\$|
+]gD9[8
+]gD;[8
+]t$ fA
+_CxxThrowException
+__C_specific_handler
+__std_exception_copy
+__std_exception_destroy
+__std_type_info_destroy_list
+__std_type_info_name
+__stdio_common_vfprintf
+__stdio_common_vsprintf_s
+__vcrt_InitializeCriticalSectionEx
+_callnewh
+_cexit
+_configure_narrow_argv
+_crt_at_quick_exit
+_crt_atexit
+_dummyForAlignment
+_execute_onexit_table
+_fpclass
+_initialize_narrow_environment
+_initialize_onexit_table
+_initterm
+_initterm_e
+_localtime64
+_purecall
+_register_onexit_function
+_seh_filter_dll
+_strtoi64
+_strtoui64
+_time64
+`.rdata
+`A]A\^
+`A_A\_][H
+`A_A]]
+`A_A^A\
+`A_A^A]
+`A_A^A]A\_^]
+`A_A^_^]
+a@A_A^A\
+actorDescTemplate
+actorScale
+adjacentFaces
+allowAdaptiveTargetFrequency
+allowApexWorkBetweenSubsteps
+allowAsyncCooking
+and NxApexScene::fetchResults. As a workaround, you should only call
+apex.dll
+api-ms-win-crt-convert-l1-1-0.dll
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-string-l1-1-0.dll
+api-ms-win-crt-time-l1-1-0.dll
+api-ms-win-crt-utility-l1-1-0.dll
+applyTransformation will not work with old assets, re-export from DCC tools
+as possible throughout simulation. Note, they can differ from the skinningNormals quite drastically.
+asctime
+asyncFetchResults
+authoring time, or NxClothingAsset::remapBoneIndex can be called for each
+averageEdgeLength
+avgEdgeLength
+avgFiberLength
+avgSimFrequencyWindow
+bad allocation
+bad array new length
+bendingStiffness
+bendingStiffnessScaling
+bindPose
+bit 4: set if that vertex has a negative backstop
+bits 0-3: number of actual bones for that vertex (with boneWeight > 0)
+bits 5-7: same data for next vertex
+bone map is empty, this is a error condition
+bone to let APEX know about the current ordering in the game. Note that
+boneActors
+boneIndex
+boneIndices
+boneMatrices
+boneMatrices[%d] is not finite!
+bonePlanes
+boneSphereConnections
+boneSpheres
+boneVertices
+boneWeights
+bonesReferenced
+bonesReferencedByMesh
+boundingBox
+byte stride is too small (%d)
+bytestride too small (%d)
+can be distorted because parts of the simulation mesh are turned off, resulting in wrong normal computation.
+can freely move and rotate even under high damping.
+can have 3 LoDs at leve 0, 3 and 6.
+capsuleHeight
+capsuleRadius
+children
+cloth in the first available cloth compartment (a default cloth compartment
+cloth.SwSolver.cpuClothSimulation
+cloth.SwSolver.endSimulation
+cloth.SwSolver.startSimulation
+cloth::SwSolver::simulate
+clothDescTemplate
+clothingMaterialIndex
+collisionConvexes
+collisionGroup
+collisionResponseCoefficient
+collisionSphereDistance
+collisionSphereRadius
+comDamping
+compartment
+composite matrix can be generated by multiplying the world or object space
+compressionRange
+compute. Default is off.
+constrainCoefficients
+convexCookedData
+convexMeshPointers
+convexVerticesCount
+convexVerticesStart
+cookedData
+cookedDataLength
+cookedDataOffset
+cookedDataVersion
+cookedPhysicalMeshes
+createModule
+created in the scene proper.
+d$ L;D$(tPK
+d$ht I
+d$pM9&tsI
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\apex_1.4\module\clothing\include\ClothingCollisionImpl.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsArray.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsHashInternals.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsSortInternals.h
+damping
+data out through the rendering API.
+defaultValueConsoles
+defaultValueWindows
+deformableCookedData
+deformableIndices
+deformableInvParticleWeights
+deformableInvParticleWeightsOffset
+deformableInvVertexWeights
+deformableMeshPointer
+deformablePhaseDescs
+deformableRestLengths
+deformableSets
+descriptor have to be given in the same order as the bones are stored
+difference between local space and global space simulation.
+different in the ClothingAsset and in the game's animation system, changing
+disableCCD
+distance. This prevents starting with full max distance and instead blending
+during Physics scene simulation, or after.
+e0A_A^A]A\]
+editorDisplay
+equal the 'bonesReferenced' number.
+externalIndex
+f %d %d %d
+fC94Bt
+fD94Bt
+fD9<Zu
+fabricCPU
+fabricGPU
+faceIndex0
+factory
+fallbackSkinning
+fclose
+fiberEnd
+flipNormals
+fopen_s
+freezeByLOD
+friction
+gfffffffH
+gfffffffH+
+global poses instead.
+global world or object space bone matrices or composite matrices. The
+globalPose
+globalPose is not finite!
+graphical LoDs can share a physical mesh.
+graphicalLods
+graphicalSubmesh
+gravityDirection
+gravityScale
+groupsMask
+hA_A^A]A\_^[]
+happens only for meshes where the MaxDistance=0 vertices are somewhere in the
+hardStretchLimitation
+has terminated.
+hasNegativeBackstop
+help adequately.
+hierarchicalLevels
+hierarchicalSolverIterations
+horizontalStiffnessScaling
+horizontalStretchingStiffness
+ill turning collision volumes can excert large velocities on particles. This can help prevent it.
+immediateClothMap
+in as it will do the second time.
+index pointer is NULL
+indexByteStride is too small (%d)
+indices
+inertiaScale
+interCollisionChannels
+interCollisionDistance
+interCollisionIterations
+interCollisionStiffness
+internalIndex
+internally in the asset. This can be queried using
+is created if none exists). Software cloth with a NULL compartment is
+isClosed
+isReferenced
+isTetrahedralMesh
+isdigit
+k VATAUAVAWH
+k VWATAVAWH
+kernel32.dll
+l$ ATAVAWH
+l$ AVH
+l$ UAVAWH
+l$ VWAUAVAWH
+l$ VWAVH
+l$(toH
+l$0L9s`t/A
+l$HL9Ept!H
+l$Pfff
+l$xE9l$
+localPos
+localPose
+localSpaceSim
+lod %i not a valid lod level. There are only %i graphical lods.
+longDescription
+longestFiber
+malloc
+massScale
+match in the physics mesh. Otherwise it's always on.
+materialIndex
+materialLibrary
+materialName
+materials
+matrix by the inverse bone bine pose.
+maxDistance
+maxDistanceBias
+maxDistanceBlendTime
+maxDistanceBlendTime must be positive
+maxDistanceScale
+maxDistanceScale.Scale must be in the [0.0, 1.0] interval (is %f)
+maxNumCompartments
+maxTimeRenderProxyInPool
+maxUnusedPhysXResources
+maximumMaxDistance
+memcmp
+memcpy
+memmove
+memset
+middle separating a simulated and non-simulated region. The normal for those
+moduleName
+morphDisplacements
+morphGraphicalMeshNewPositions
+morphPhysicalMeshNewPositions
+multipleOf
+multiplication of the current world space bone pose with the inverse bind
+multiplyGlobalPoseIntoBones
+newBindPosesCount must be bigger than %d (is %d)
+nextCookedData
+no vertices available
+normalBary
+normals
+nrmTetraBary
+numBonesPerVertex
+numEdges
+numIndices
+numMatrices too big.
+numMaxDistance0Vertices
+numMeshReferenced
+numPairs must be a multiple of 2
+numRigidBodiesReferenced
+numSimulatedIndices
+numSimulatedVertices
+numSimulatedVerticesAdditional
+numVertices
+nvidia::apex::ApexAssetAuthoring::setToolString
+nvidia::apex::ApexAssetHelper::getAssetFromName
+nvidia::apex::ApexAssetHelper::getAssetFromNameList
+nvidia::apex::ApexAuthorableObject<class nvidia::clothing::ModuleClothingImpl,class nvidia::clothing::ClothingAssetImpl,class nvidia::clothing::ClothingAssetAuthoringImpl>::createAsset
+nvidia::apex::ApexSubdivider::mergeVertices
+nvidia::clothing::ClothingActorImpl::ClothingActorImpl
+nvidia::clothing::ClothingActorImpl::applyVelocityChanges_LocksPhysX
+nvidia::clothing::ClothingActorImpl::createPhysX_LocksPhysX
+nvidia::clothing::ClothingActorImpl::getCurrentClothingMaterial
+nvidia::clothing::ClothingActorImpl::getPhysicalMeshNormals
+nvidia::clothing::ClothingActorImpl::getPhysicalMeshPositions
+nvidia::clothing::ClothingActorImpl::isValidDesc
+nvidia::clothing::ClothingActorImpl::release
+nvidia::clothing::ClothingActorImpl::setPhysXScene
+nvidia::clothing::ClothingActorImpl::setWind
+nvidia::clothing::ClothingActorImpl::updateState
+nvidia::clothing::ClothingAssetAuthoringImpl::addBoneConvexInternal
+nvidia::clothing::ClothingAssetAuthoringImpl::addGraphicalMesh
+nvidia::clothing::ClothingAssetAuthoringImpl::checkSetMeshesInput
+nvidia::clothing::ClothingAssetAuthoringImpl::generateImmediateClothMap
+nvidia::clothing::ClothingAssetAuthoringImpl::generateSkinClothMap
+nvidia::clothing::ClothingAssetAuthoringImpl::generateTetraMap
+nvidia::clothing::ClothingAssetAuthoringImpl::setCollision
+nvidia::clothing::ClothingAssetAuthoringImpl::sortPhysicalMeshes
+nvidia::clothing::ClothingAssetAuthoringImpl::updateBindPoses
+nvidia::clothing::ClothingAssetAuthoringImpl::updateMappingAuthoring
+nvidia::clothing::ClothingAssetImpl::ClothingAssetImpl
+nvidia::clothing::ClothingAssetImpl::getMeshSkinningMap
+nvidia::clothing::ClothingAssetImpl::getMeshSkinningMapSize
+nvidia::clothing::ClothingAssetImpl::getMorphMapping
+nvidia::clothing::ClothingAssetImpl::initializeCompressedNumBonesPerVertex
+nvidia::clothing::ClothingAssetImpl::isValidForActorCreation
+nvidia::clothing::ClothingAssetImpl::prepareCookingJob
+nvidia::clothing::ClothingAssetImpl::releaseGraphicalData
+nvidia::clothing::ClothingAssetImpl::remapBoneIndex
+nvidia::clothing::ClothingAssetImpl::reorderGraphicsVertices
+nvidia::clothing::ClothingAssetImpl::writeBoneMatrices
+nvidia::clothing::ClothingPhysicalMeshImpl::ClothingPhysicalMeshImpl
+nvidia::clothing::ClothingPhysicalMeshImpl::allocateBoneIndexAndWeightBuffers
+nvidia::clothing::ClothingPhysicalMeshImpl::applyTransformation
+nvidia::clothing::ClothingPhysicalMeshImpl::getBoneIndices
+nvidia::clothing::ClothingPhysicalMeshImpl::getBoneWeights
+nvidia::clothing::ClothingPhysicalMeshImpl::getConstrainCoefficients
+nvidia::clothing::ClothingPhysicalMeshImpl::getIndices
+nvidia::clothing::ClothingPhysicalMeshImpl::getNormals
+nvidia::clothing::ClothingPhysicalMeshImpl::getVertices
+nvidia::clothing::ClothingPhysicalMeshImpl::setGeometry
+nvidia::clothing::ClothingPhysicalMeshImpl::simplify
+nvidia::clothing::ClothingPlaneImpl::release
+nvidia::clothing::ClothingScene::lockScene
+nvidia::clothing::ClothingScene::setSceneRunning
+nvidia::clothing::ClothingSphereImpl::release
+nvidia::clothing::Cooking::execute
+nvidia::clothing::Cooking::verifyValidity
+nvidia::clothing::ModuleClothingImpl::createSingleLayeredMeshInternal
+nvidia::clothing::ModuleClothingImpl::init
+nvidia::clothing::Simulation::initCollision
+nvidia::clothing::Simulation::setStatic
+of shapes which may or may not be set to collision detect with each other;
+optimizationData
+orthoBending
+overrideMaterialNames
+p WATAUAVAWH
+p WAVAWH
+pA^A][
+pA_A\[
+pA_A^A]A\_^]
+pairs[%d] = %d and pairs[%d] = %d are a duplicate, skipping
+pairs[%d] = %d and pairs[%d] = %d are overflowing bone spheres, skipping
+pairs[%d] and pairs[%d] are identical (%d), skipping
+parentIndex
+phaseType
+physicalMesh
+physicalMesh.boneIndices
+physicalMesh.boneWeights
+physicalMesh.constrainCoefficients
+physicalMesh.indices
+physicalMesh.normals
+physicalMesh.optimizationData
+physicalMesh.skinningNormals
+physicalMesh.vertices
+physicalMeshId
+physicalMeshSorting
+physicalMeshes
+physicsMeshPartitioning
+physx3
+platforms
+platforms this LOD is kept in the asset.
+pose in world space.
+powerOf
+pressure
+radius
+realloc
+referenceCount
+renderMeshAsset
+renderMeshAssetPointer
+renderMeshAssetSorting
+restLengthScale
+restValueOffset
+rootBoneIndex
+runtimeCooked
+scene running state was not tracked properly!: on = %s, prevValue = %d
+selfCollisionIndices
+selfCollisionNormalIndices
+selfCollisionNormalSetSizes
+selfcollisionSquashScale
+selfcollisionStiffness
+selfcollisionThickness
+setIndex
+shapeDescTemplate
+shearingStiffness
+shearingStiffnessScaling
+shortDescription
+shortestEdgeLength
+shortestFiber
+simulation
+simulationBackend
+skinClothMap
+skinClothMapB
+skinClothMapOffset
+skinClothMapThickness
+skinningNormals
+sleepLinearVelocity
+slowStart
+solverFrequency
+solverIterations
+sparseSelfCollision
+stiffnessFrequency
+strchr
+strcmp
+stretchRange
+strncmp
+strtod
+strtol
+strtoul
+subdivisionSize must be smaller or equal to 200 and has been clamped (was %d).
+submesh %d has no vertices at all!
+submeshIndex
+t"@81t
+t"O9,>t
+t$ 9yX~*D
+t$ A97}o3
+t$ AVH
+t$ AWH
+t$ H9t$0t"H
+t$ L9t$0t;H
+t$ WATAUAVAWH
+t$ WATAVH
+t$ WATAWH
+t$ WAVAWH
+t$ WE3
+t$(A;v
+t$0L;IHv
+t$0t!H
+t$8|%H
+t$H|%H
+t$TD9K
+t$d@8t$v
+t$p;|$xr
+tX9D$P~R3
+tangentBary
+teA98tTA
+teleportMode
+terminate
+tetherAnchors
+tetherLengths
+tetherLimit
+tetherStiffness
+tetraIndex
+tetraIndex0
+tetraMap
+than that value times the initial rest length.
+the inertiaScale parameter of the clothing material. So with an inertiaScale of 1.0 there should be no visible
+the scale will be multiplied on top of the regular stiffness.
+them with respect to the local pose.
+they are stored in the application. This is either the bone order at
+thickness
+this can be set using NxScene::setGroupCollisionFlag()
+this is only recommended if the application already uses physx::PxMat44
+this to true (and thus providing global pose matrices) might fix the problem.
+toolString
+transitionDown
+transitionDownB
+transitionDownOffset
+transitionDownThickness
+transitionUp
+transitionUpB
+transitionUpOffset
+transitionUpThickness
+triangles are skinned normally. This flag specifies whether this happens
+twowayInteraction
+u`HcD$8H
+ugA91t
+uniquePlanes
+untangling
+updateStateWithGlobalMatrices
+useHardwareCloth
+useInternalBoneOrder
+useVelocityClamping
+userData
+uvChannelForTangentUpdate
+v %f %f %f
+validBounds
+vertex pointer is NULL
+vertexBary
+vertexByteStride is too small (%d)
+vertexIndex0
+vertexIndex1
+vertexIndex2
+vertexIndexPlusOffset
+vertexVelocityClamp
+verticalStiffnessScaling
+verticalStretchingStiffness
+vertices
+vertices will be computed only by the simulated triangles which can lead to
+virtualParticleDensity
+virtualParticleIndices
+virtualParticleIndicesLength
+virtualParticleIndicesOffset
+virtualParticleWeights
+vtxTetraBary
+widths
+windAdaption must be bigger or equal than 0.0 (is %f)
+windParams
+windParams.Adaption must be positive or zero
+with dynamic rigid bodies that need to be influenced by clothing.
+wrong results.
+x ATAVAWH
+xA]_^]
+xA_A^A]A\_^[]
+xA_A^A]_^[
+yP+ypD
+yPA88u
+{ ATAVAWH
+|$ ATAVAW
+|$ ATAVAWH
+|$ AVAWA
+|$ AVE
+|$ AVH
+|$ UATAUAVAWH
+|$ t@H
+|$$H9|$`t6H
+|$(A9X 
+|$0A_A^
+|$0t+H
+|$89^8~0
+|$8H9;t
+|$@t?I
+|$Pt/H
+|$Pt{H
+|$XE9~
+|$`t$H
+|$hE9f
+|$p+|$`
+|$pD;l$H

@@ -25,8 +25,10 @@ install was not patched. Game copyright: Define Human Studios.
 
 - 60 Unreal `.pak` files (Engine.pak + 59 game paks) under
   `IONBranch/Content/Paks/...` and `Engine/Content/Paks/Engine.pak`.
-  The 61 Chromium CEF `.pak` files under `Engine/Binaries/ThirdParty/CEF3` are
-  not Unreal paks and were excluded.
+  The 58 Chromium CEF `.pak` files under `Engine/Binaries/ThirdParty/CEF3` are
+  not Unreal paks; v1.2 structurally parses them
+  (`captures/cef_pak_contents_v12.txt`: 58/58 OK, 256,613 resources; pak v4:
+  9-byte header, (u16 id, u32 offset) entries + sentinel).
 - Every game pak: **format V5, index not encrypted, no AES key, no GUID**
   (`repak info`, 60/60). Index/mount strings are plaintext, e.g.
   `../../../IONBranch/Content/ION/UI/`, `../../../Engine/`.
@@ -143,7 +145,10 @@ and `Stack`. Results in `native/decompiled/` (ION subset, 37 MB) and
   `decompiled_all/`: 114,131 Ghidra C decompilations (12-thread parallel run
   `AllDecompileScript`, 60 s/function; the 7 timeouts retried at 600 s via
   `RetryScript`, 2 more succeeded) and 5 disassembly-listing fallbacks for
-  mega-functions (135–299 KB) that exceed the decompiler's response buffer:
+  mega-functions (87–299 KB) that exceed the decompiler's limits. Re-retried
+  in the v1.2 follow-up at 3600 s/function: `140798f50` still timed out
+  (3600.4 s, `captures/ghidra_mega_v12.log`); `140819ff0`/`1408ec200` fail on
+  the decompiler response buffer regardless of timeout; fallbacks retained:
   `140798f50`, `1407e20d0`, `140819ff0`, `140942b20`, `1408ec200`.
 - ION-focused subset (also in `native/decompiled/`): 5,775 functions
   referencing ION strings (2,325 seeds) ±1 caller/callee level — i.e. the
@@ -156,6 +161,12 @@ UE4.20 engine / PhysX / CRT / Steamworks functions are decompiled alongside
 the ION code. Big level/async analyzers were disabled, so decompiled
 signatures are unprototyped (`undefined FUN_x(void)`); bodies, strings and
 call graphs are intact.
+**Second first-party binary (v1.2):** `Engine/Binaries/Win64/UnrealCEFSubProcess.exe`
+(3,693,568 bytes, SHA-256 `0499c407…c46f49`, hash-verified workspace copy)
+imported into a fresh Ghidra project (`%TEMP%\cef_ghidra`) and decompiled
+with the same `AllDecompileScript` (8 threads, 120 s/function):
+**10,590/10,590 functions OK, 0 failures** (`native/decompiled_cef/` +
+`_manifest_all.tsv`; log `captures/ghidra_cef_v12.log`).
 Static inventory in `captures/`:
 - `exe_strings_all.txt` — 101,071 unique strings (ASCII + UTF-16)
 - `exe_native_classes.txt` — **149 `ION*` native classes** (`AIONCharacter`,
@@ -198,16 +209,34 @@ Verified complete:
   45,533 truncation markers → **0** (decompiled/ is now 1.7 GB), and
   RawExport payloads (1,334 exports in 67 files) now include their full
   bytes as hex.
+Whole-install audit (v1.2, `tools/install_audit.py`): every one of the
+**156 files** in the Steam install (21,174,750,550 bytes) is inventoried with
+size + SHA-256 in `captures/install_inventory_v12.tsv` and categorised in
+`captures/install_audit_v12.md` — 60 UE paks (31,690 entries; extracted set
+matches the catalogue exactly, 0 missing / 0 extra), 58 CEF paks (parsed,
+256,613 resources), 2 first-party exes (both fully Ghidra-decompiled, §5),
+30 stock third-party DLLs (PE + strings inventories:
+`captures/pe_summary_v12.tsv`, `captures/pe_strings_v12/`), 3 Chromium data
+blobs, 2 text configs (verbatim in `captures/controller_vdf_v12.txt`;
+`steam_appid.txt`=728540), 1 loose BMP (600×200 splash, header only).
+Re-verified: 13,046/13,046 dumps, 0 truncation markers, 0 omitted values,
+114,136/114,136 native outputs.
 Documented exceptions (all verified present in some form):
-- (a) `WBP_MatchReport_Rank/Result`: movie-scene channel subtrees in the
-  RawExport section exports are preserved as hex rather than decoded curve
-  structs (UE4.20 float-channel framing desyncs the parser; all other
-  exports/properties/bytecode in those files decode normally).
+- (a) Movie-scene section exports in **67 UMG widget files (1,320 exports)**
+  — including `WBP_MatchReport_Rank/Result` — are preserved as lossless hex
+  RawExports rather than decoded curve structs (UE4.20 float-channel framing
+  desyncs the parser even after the FrameNumber/binary-channel patches; all
+  other exports/properties/bytecode in those files decode normally).
 - (b) Five mega-functions (87–299 KB): disassembly listings instead of C
   (decompiler response-buffer/timeout limits, retried at 600 s).
-- (c) `.ubulk` payloads are extracted raw (DXT texture mips / vertex buffers);
-  they are not transcoded to PNG/GLTF — the describing headers/models are in
-  the decompiled dumps. Raw audio `.wem/.bnk` are extracted as-is.
+- (c) `.ubulk` payloads are extracted raw and classified by parent-package
+  class (`captures/ubulk_classification_v12.tsv`: 4,734 Texture2D (15.1 GB) +
+  6 LightMapTexture2D + a handful of physics/other); they are not transcoded
+  to PNG/GLTF — the describing headers/models are in the decompiled dumps.
+  Raw audio `.wem/.bnk` are extracted as-is.
+- (d) Stock third-party DLLs (CEF/PhysX/Steamworks/Vorbis/…) are inventoried
+  (hashes, PE headers, strings), not decompiled — they are unmodified vendor
+  libraries, not game code. The two first-party binaries are fully covered.
 To rerun anything (resume/skip logic skips existing dumps; timeout runner for big umaps):
 
 ```bash
@@ -253,6 +282,11 @@ native/IONBranch.exe       copy of the game exe used for Ghidra (hash-verified)
 native/decompiled/         Ghidra subsets: 5,775 ION functions + _functions_all.tsv
                            (114,136 functions indexed) + manifests
 native/decompiled_all/     Ghidra C for ALL 114,136 functions (sharded) + manifest
+native/decompiled_cef/     Ghidra C for UnrealCEFSubProcess.exe: 10,590 functions
+captures/install_*_v12.*   whole-install audit: 156-file hash inventory + report
+captures/cef_pak_contents_v12.txt  CEF pak tables: 58 paks, 256,613 resources
+captures/pe_summary_v12.tsv, pe_strings_v12/   31 PE inventories + strings
+captures/ubulk_classification_v12.tsv          .ubulk class census (4,745)
 tools/uadump/              Rust full-dump tool (source + rebuilt exe)
 tools/vendor/unreal_asset/ vendored parser (FName-Debug, length-clamp,
                            FrameNumber reader, float-channel gate patches)
@@ -262,4 +296,7 @@ tools/header_dump.py       stdlib UE4.20 header parser (validated)
 tools/resolve_dump.py      inlines name/import/export refs in dumps
 tools/uadump_timeout.py    per-file-timeout runner for uadump (Maps batch)
 tools/probe_header.py, exe_analysis.py, exe_classes.py, summaries.py
+tools/install_audit.py     v1.2: 156-file inventory/audit + CEF pak parser
+tools/pe_strings.py        v1.2: PE header + strings inventories
+tools/build_release_v12.py v1.2: release-zip builder (mirrors v1.1 layout)
 ```

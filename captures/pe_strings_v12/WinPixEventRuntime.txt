@@ -1,0 +1,289 @@
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ A_A^_
+ H3E H3E
+!This program cannot be run in DOS mode.
+"Microsoft Time Source Master Clock0
+$Microsoft Root Certificate Authority
+$Microsoft Root Certificate Authority0
+$`2X`F
+%s\%d%d%d-%I64X.pix3
+%s\%s
+)Microsoft Root Certificate Authority 20100
+)Microsoft Root Certificate Authority 20110
+*31642+49e8c3f3-2359-47f6-a3be-6c8c4751c4b60
+*?*kXIc
++229803+f785b1c0-5d9f-4316-8d6a-74ae642dde1c0
+.00cfg
+.?AVbad_alloc@std@@
+.?AVbad_array_new_length@std@@
+.?AVexception@std@@
+.?AVtype_info@@
+.CRT$XCA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIC
+.CRT$XIZ
+.CRT$XLA
+.CRT$XLZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.cfguard
+.data$r
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$5
+.idata$6
+.pdata
+.rdata
+.rdata$T
+.rdata$r
+.rdata$zzzdbg
+.rsrc$01
+.rsrc$02
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.tls$ZZZ
+.xdata
+.xdata$x
+040904b0
+070403125309Z
+0A_A^A]A\_^]
+0A_A^_H
+1.0.1608.30001
+1.0.160830001
+100701213655Z
+100831221932Z
+110708205909Z
+151028203146Z
+160330192130Z
+160427170618Z
+160818201717Z
+160830101251Z0#
+170128203146Z0
+170630192130Z0
+170727170618Z0
+171102201717Z0
+1Jv1=+r
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+200831222932Z0y1
+20160830002332Z
+20160830101253.883Z0
+20160831002332Z0t0:
+210403130309Z0w1
+250701214655Z0|1
+260708210909Z0~1
+3http://www.microsoft.com/pkiops/docs/primarycps.htm0@
+5.(J{<
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+</assembly>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+<http://edweb/sites/ISSEngineering/EngFun/SitePages/Home.aspx0
+<http://www.microsoft.com/pki/certs/MicrosoftTimeStampPCA.crt0
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_08-31-2010.crt0
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+>http://www.microsoft.com/pki/certs/MicTimStaPCA_2010-07-01.crt0
+?_Xbad_alloc@std@@YAXXZ
+?_Xlength_error@std@@YAXPEBD@Z
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+@.data
+@.reloc
+@A_A^A]A\_^]
+A_A^A]A\_
+AcquireSRWLockExclusive
+AdjustTokenPrivileges
+Bhttp://www.microsoft.com/pki/certs/MicRooCerAut2011_2011_03_22.crt0
+C:\BA\_work\1\b\Release\x64\bin\WinPixEventRuntime.pdb
+Chttp://crl.microsoft.com/pki/crl/products/MicrosoftTimeStampPCA.crl0X
+Chttp://www.microsoft.com/pkiops/crl/MicCodSigPCA2011_2011-07-08.crl0a
+CloseHandle
+CompanyName
+CreateEventW
+D$ TVEPI
+D$0TVEP
+D:\%d%d%d-%I64X.pix3
+D:\%s
+DeleteCriticalSection
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_08-31-2010.crl0Z
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+Ehttp://crl.microsoft.com/pki/crl/products/MicTimStaPCA_2010-07-01.crl0Z
+Ehttp://www.microsoft.com/pkiops/certs/MicCodSigPCA2011_2011-07-08.crt0
+EnterCriticalSection
+EventRegister
+EventUnregister
+EventWrite
+FileDescription
+FileVersion
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThread
+GetCurrentThreadId
+GetSystemTime
+GetSystemTimeAsFileTime
+Ihttp://crl.microsoft.com/pki/crl/products/MicRooCerAut2011_2011_03_22.crl0^
+InitializeCriticalSection
+InitializeSListHead
+InternalName
+IsDebuggerPresent
+IsProcessorFeaturePresent
+KERNEL32.dll
+L$ SUVWH
+L$ UVWATAUAVAWH
+L&*H$_Z
+L;j(s;L;b r5
+LeaveCriticalSection
+LegalCopyright
+Legal_Policy_Statement
+Legal_policy_statement
+LookupPrivilegeValueW
+MOPR1'0%
+MOPR1301
+MOPR1402
+MSVCP140.dll
+Microsoft Code Signing PCA
+Microsoft Code Signing PCA 2011
+Microsoft Code Signing PCA 20110
+Microsoft Code Signing PCA0
+Microsoft Corporation
+Microsoft Corporation.  All rights reserved.
+Microsoft Corporation0
+Microsoft Corporation1
+Microsoft Corporation1!0
+Microsoft Corporation1#0!
+Microsoft Corporation1&0$
+Microsoft Corporation1(0&
+Microsoft Corporation1200
+Microsoft Time-Stamp PCA
+Microsoft Time-Stamp PCA 2010
+Microsoft Time-Stamp PCA 20100
+Microsoft Time-Stamp PCA0
+Microsoft Time-Stamp Service
+Microsoft Time-Stamp Service0
+OpenProcessToken
+OriginalFilename
+PEvtGetTimeRange
+PEvtGetTimeRangeEvent
+PEvtResetService
+PEvtSetState
+PEvtStartService
+PEvtStartServiceEx
+PEvtStopService
+PEvtSweepBlks
+PEvtSweepBlksRange
+PIXBeginCapture
+PIXEndCapture
+PIXEventsReplaceBlock
+PIXGetCaptureState
+PIXGetThreadInfo
+PIXStartEventTrace
+PIXStopEventTrace
+ProductName
+ProductVersion
+QEX82q'
+QueryPerformanceCounter
+R$fA;z*
+Redmond1
+ReleaseSRWLockExclusive
+ResetEvent
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SeSystemProfilePrivilege
+SetEvent
+SetUnhandledExceptionFilter
+StringFileInfo
+TerminateProcess
+Translation
+UVWATAUAVAWH
+UnhandledExceptionFilter
+Unknown exception
+VCRUNTIME140.dll
+VS_VERSION_INFO
+VarFileInfo
+WATAUAVAWH
+WAVAWH
+WS2_32.dll
+WaitForSingleObject
+Washington1
+WinPixEventRuntime
+WinPixEventRuntime.dll
+WqVNHE
+XBOX-PEVT-RANGE-CHANGED-EVENT
+XBOX-PEVT-SCHEDULER-MONITOR-START-EVENT
+XBOX-PEVT-SCHEDULER-MONITOR-STOP-EVENT
+XBOX-PEVT-SCHEDULER-WORK-COMPLETED-EVENT
+^MUR3i
+_CxxThrowException
+__C_specific_handler
+__CxxFrameHandler3
+__std_exception_copy
+__std_exception_destroy
+__std_type_info_destroy_list
+__stdio_common_vswprintf_s
+__telemetry_main_invoke_trigger
+__telemetry_main_return_trigger
+_callnewh
+_cexit
+_crt_atexit
+_execute_onexit_table
+_initialize_narrow_environment
+_initialize_onexit_table
+_initterm
+_initterm_e
+_invalid_parameter_noinfo_noreturn
+_purecall
+_register_onexit_function
+_seh_filter_dll
+`.rdata
+`Ge`@N
+api-ms-win-core-handle-l1-1-0.dll
+api-ms-win-core-processthreads-l1-1-2.dll
+api-ms-win-core-profile-l1-1-0.dll
+api-ms-win-core-synch-l1-2-0.dll
+api-ms-win-core-sysinfo-l1-2-1.dll
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-string-l1-1-0.dll
+api-ms-win-eventing-provider-l1-1-0.dll
+api-ms-win-security-base-l1-2-0.dll
+api-ms-win-security-lsalookup-l2-1-1.dll
+b_.m70
+bad allocation
+bad array new length
+fA9z*v$A
+malloc
+memmove
+memset
+microsoft1-0+
+nCipher DSE ESN:5847-F761-4F701%0#
+nCipher DSE ESN:B8EC-30A4-71441%0#
+nCipher NTS ESN:57F6-C1E0-554C1+0)
+oK0D$"<
+oX}r=K
+r~akow
+s WAVAWH
+t$ UWAVH
+vector<T> too long
+wcscpy_s
+wcsstr
+|$ AVH
+}*U{LM

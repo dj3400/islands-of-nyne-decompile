@@ -1,0 +1,298 @@
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ A_A^A\
+ A_A^A\_^
+ A_A^A]A\_
+ A_A^A]A\_^]
+ A_A^_
+ H3E H3E
+!This program cannot be run in DOS mode.
+(D$0fA
+(L$ fA
+(d$ tKA
+(l$@fA
+(t$ fE
+)D$ H;
+)D$0fD
+)L$ fD
+)L$`I;
+)L$pI;
+)T$PI;
+)\$ fD
+)\$@fD
+)\$PfD
+)l$@fE
+)l$pfE
+)t$@fE
+)t$PfA
+)|$0fA
+)|$@fA
+.00cfg
+.CRT$XCA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.Itt1E3
+.Ixt#H
+.didat$2
+.didat$3
+.didat$4
+.didat$5
+.didat$6
+.didat$7
+.edata
+.gfids$y
+.idata$2
+.idata$3
+.idata$4
+.idata$5
+.idata$6
+.pdata
+.rdata
+.rdata$zzzdbg
+.rsrc$01
+.rsrc$02
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.xdata
+0A]A\^[]
+0A^A]A\_^][
+0A_A\^
+0A_A^A\
+0A_A^A]A\_
+0A_A^A]A\_^]
+0A_A^A]_^
+0A_A^A]_^][
+8A^A]][
+9GHsEH
+9sXvDD
+9sXvGD
+</assembly>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<TypeName Unknown>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+??0ClothFabricCooker@cloth@nv@@QEAA@AEBV012@@Z
+??0ClothFabricCooker@cloth@nv@@QEAA@XZ
+??1ClothFabricCooker@cloth@nv@@UEAA@XZ
+??4ClothFabricCooker@cloth@nv@@QEAAAEAV012@AEBV012@@Z
+??_7ClothFabricCooker@cloth@nv@@6B@
+?allocate@TempAllocator@shdfnd@physx@@QEAAPEAX_KPEBDH@Z
+?atomicDecrement@shdfnd@physx@@YAHPECH@Z
+?atomicIncrement@shdfnd@physx@@YAHPECH@Z
+?deallocate@TempAllocator@shdfnd@physx@@QEAAXPEAX@Z
+@.data
+@.gfids
+@.reloc
+@.rsrc
+@A_A^A]A\_^]
+@A_A^_
+@SUVWATAUAVH
+@SWAVAWH
+@USVATAUH
+@USVWATAUAVAWH
+@UVAVH
+A;_(sK
+ATAUAVH
+A]_^[]
+A^A]A\
+A^A]A\_^][
+A_A\_^[]
+A_A]A\[
+A_A]A\]
+A_A^A\
+A_A^A]A\]
+A_A^A]A\^
+A_A^A]A\_^[]
+A_A^A]A\_^]
+A_A^_[
+AcquireSRWLockExclusive
+B(/iC(/iC(/iC(/iC(/iC(/iC(/iC(/iC
+Ch9spvGD
+Ch9spvXD
+D$ E9h
+D$ E9i
+D$ E9n
+D$ E9o
+D$ E9|$
+D$(D9w
+D$@90s
+D$DDtQH
+D$HA94
+D$pD98s
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\NvClothPROFILE_x64.pdb
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\extensions\src\ClothFabricCooker.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\extensions\src\ClothGeodesicTetherCooker.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\extensions\src\ClothMeshQuadifier.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\extensions\src\ClothSimpleTetherCooker.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\src\Allocator.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\src\Factory.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\src\SwCollision.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\src\SwFactory.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\src\SwInterCollision.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\src\SwSolver.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\NvCloth\src\SwSolverKernel.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsArray.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsSort.h
+DisableThreadLibraryCalls
+FabricCookerImpl::cook: desc.isValid() failed!
+FreeLibrary
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetModuleHandleW
+GetNvClothAllocator
+GetNvClothAssertHandler
+GetProcAddress
+GetStartupInfoW
+GetSystemInfo
+GetSystemTimeAsFileTime
+H AUAVH
+H AUAWH
+H;|80u
+HA_A][]
+HcD$(H
+InitializeNvCloth
+InitializeSListHead
+Inter collision will not work unless an inter collision filter is set using Solver::setInterCollisionFilter.
+IsDebuggerPresent
+IsProcessorFeaturePresent
+K ATAVH
+KERNEL32.DLL
+KERNEL32.dll
+L$ ATAVH
+L$ SATH
+L$ SUVWATAUAVH
+LoadLibraryExA
+MovingAverage
+NonTrackedAlloc
+NvClothCompiledWithCudaSupport
+NvClothCompiledWithDxSupport
+NvClothCookFabricFromMesh
+NvClothCreateFabricCooker
+NvClothCreateFactoryCPU
+NvClothCreateFactoryCUDA
+NvClothCreateFactoryDX11
+NvClothCreateGeodesicTetherCooker
+NvClothCreateMeshQuadifier
+NvClothCreateSimpleTetherCooker
+NvClothDestroyFactory
+NvClothPROFILE_x64.dll
+PxFoundationPROFILE_x64.dll
+QueryPerformanceCounter
+RaiseException
+ReleaseSRWLockExclusive
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SATAUAWH
+SUAUAVH
+SUVWATAUAVAWH
+SUVWAUAVAWH
+SetUnhandledExceptionFilter
+T$0A9<
+UATAUAVAWH
+UATAUAWH
+UAUAVI
+USAUAWH
+USVAWH
+USVWATAWH
+USVWAUH
+UVWATAUAVAWH
+UVWAUH
+UnhandledExceptionFilter
+VAVAWH
+VCRUNTIME140.dll
+VWATAVAWH
+VirtualProtect
+VirtualQuery
+WATAUAVAWH
+WAVAWH
+\$ UVWATAUAVAWH
+\$ VATAWH
+\$PD9[\
+__C_specific_handler
+__std_type_info_destroy_list
+__stdio_common_vsnprintf_s
+_cexit
+_configure_narrow_argv
+_crt_at_quick_exit
+_crt_atexit
+_execute_onexit_table
+_initialize_narrow_environment
+_initialize_onexit_table
+_initterm
+_initterm_e
+_l$pfA
+_purecall
+_register_onexit_function
+_seh_filter_dll
+`.rdata
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+cloth::SwInterCollision::BroadPhase
+cloth::SwInterCollision::Collide
+cloth::SwInterCollision::PostTransform
+cloth::SwSolver::mInterCollisionScratchMem
+cloth::SwSolver::mScratchMemory
+cloth::SwSolver::simulate
+cloth::SwSolverKernel::applyWind
+cloth::SwSolverKernel::collideParticles
+cloth::SwSolverKernel::computeBounds
+cloth::SwSolverKernel::constrainMotion
+cloth::SwSolverKernel::constrainSeparation
+cloth::SwSolverKernel::integrateParticles
+cloth::SwSolverKernel::selfCollideParticles
+cloth::SwSolverKernel::solveFabric
+cloth::SwSolverKernel::solveTethers
+cloth::SwSolverKernel::updateSleepState
+d$HL;|$h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\nvcloth\src\MovingAverage.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsHashInternals.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsSortInternals.h
+gfffffffC
+gfffffffH
+k VATAUAVAWH
+l$ VWAUAVAWH
+l$Pfff
+l$pE9l$
+memcmp
+memcpy
+memset
+oD$ fA
+t$ AVH
+t$ AWH
+t$ UWAWH
+t$ WATAUAVAWH
+t$ WE3
+t$lE9u
+t*HcG<
+teA98tTA
+terminate
+x ATAVAWH
+xA_A^A]A\_^][
+|$ ATAVAWH
+|$ AVE
+|$ AVH
+|$@E9|$
+|$PD;{\
+|$XE9~
+|$hE9f
+|$hE9o

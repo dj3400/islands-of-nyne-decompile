@@ -1,0 +1,382 @@
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ A_A^A]A\_
+ H3E H3E
+!This program cannot be run in DOS mode.
+%s(%d) : Assertion failed: %s
+(:Q#t(
+.00cfg
+.?AVMutexImpl@shdfnd@physx@@
+.?AVbad_alloc@std@@
+.?AVbad_array_new_length@std@@
+.?AVexception@std@@
+.?AVtype_info@@
+.CRT$XCA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.data$r
+.edata
+.gfids$y
+.idata$2
+.idata$3
+.idata$4
+.idata$5
+.idata$6
+.pdata
+.rdata
+.rdata$r
+.rdata$zzzdbg
+.rsrc$01
+.rsrc$02
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.xdata
+.xdata$x
+040904b0
+0A_A^A\
+0A_A^A]A\_
+0A_A^_
+1.0.0.0
+</assembly>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<allocation names disabled>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+??0Allocator@shdfnd@physx@@QEAA@PEBD@Z
+??0FPUGuard@shdfnd@physx@@QEAA@XZ
+??0Foundation@shdfnd@physx@@AEAA@AEAVPxErrorCallback@2@AEAVPxAllocatorCallback@2@@Z
+??0MutexImpl@shdfnd@physx@@QEAA@XZ
+??0PxFoundation@physx@@QEAA@AEBV01@@Z
+??0PxFoundation@physx@@QEAA@XZ
+??0ReadWriteLock@shdfnd@physx@@QEAA@XZ
+??0SListImpl@shdfnd@physx@@QEAA@XZ
+??0Socket@shdfnd@physx@@QEAA@AEBV012@@Z
+??0Socket@shdfnd@physx@@QEAA@_N0@Z
+??0SyncImpl@shdfnd@physx@@QEAA@XZ
+??0ThreadImpl@shdfnd@physx@@QEAA@P6APEAXPEAX@Z0@Z
+??0ThreadImpl@shdfnd@physx@@QEAA@XZ
+??0Time@shdfnd@physx@@QEAA@XZ
+??1FPUGuard@shdfnd@physx@@QEAA@XZ
+??1Foundation@shdfnd@physx@@EEAA@XZ
+??1MutexImpl@shdfnd@physx@@QEAA@XZ
+??1PxFoundation@physx@@MEAA@XZ
+??1ReadWriteLock@shdfnd@physx@@QEAA@XZ
+??1SListImpl@shdfnd@physx@@QEAA@XZ
+??1Socket@shdfnd@physx@@UEAA@XZ
+??1SyncImpl@shdfnd@physx@@QEAA@XZ
+??1ThreadImpl@shdfnd@physx@@QEAA@XZ
+??4Allocator@shdfnd@physx@@QEAAAEAV012@$$QEAV012@@Z
+??4Allocator@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??4FPUGuard@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??4MutexImpl@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??4PxFoundation@physx@@QEAAAEAV01@AEBV01@@Z
+??4SListImpl@shdfnd@physx@@QEAAAEAU012@AEBU012@@Z
+??4Socket@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??4SyncImpl@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??4ThreadImpl@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??4Time@shdfnd@physx@@QEAAAEAV012@$$QEAV012@@Z
+??4Time@shdfnd@physx@@QEAAAEAV012@AEBV012@@Z
+??_7Foundation@shdfnd@physx@@6B@
+??_7PxFoundation@physx@@6B@
+??_7Socket@shdfnd@physx@@6B@
+??_FAllocator@shdfnd@physx@@QEAAXXZ
+??_FSocket@shdfnd@physx@@QEAAXXZ
+?DEFAULT_BUFFER_SIZE@Socket@shdfnd@physx@@2IB
+?PxDiagonalize@physx@@YA?AVPxVec3@1@AEBVPxMat33@1@AEAVPxQuat@1@@Z
+?PxGetAssertHandler@physx@@YAAEAVPxAssertHandler@1@XZ
+?PxSetAssertHandler@physx@@YAXAEAVPxAssertHandler@1@@Z
+?PxShortestRotation@physx@@YA?AVPxQuat@1@AEBVPxVec3@1@0@Z
+?TlsAlloc@shdfnd@physx@@YAIXZ
+?TlsFree@shdfnd@physx@@YAXI@Z
+?TlsGet@shdfnd@physx@@YAPEAXI@Z
+?TlsSet@shdfnd@physx@@YAIIPEAX@Z
+?accept@Socket@shdfnd@physx@@QEAA_N_N@Z
+?allocate@Allocator@shdfnd@physx@@QEAAPEAX_KPEBDH@Z
+?allocate@TempAllocator@shdfnd@physx@@QEAAPEAX_KPEBDH@Z
+?atomicAdd@shdfnd@physx@@YAHPECHH@Z
+?atomicCompareExchange@shdfnd@physx@@YAHPECHHH@Z
+?atomicCompareExchangePointer@shdfnd@physx@@YAPEAXPEAPECXPEAX1@Z
+?atomicDecrement@shdfnd@physx@@YAHPECH@Z
+?atomicExchange@shdfnd@physx@@YAHPECHH@Z
+?atomicIncrement@shdfnd@physx@@YAHPECH@Z
+?atomicMax@shdfnd@physx@@YAHPECHH@Z
+?connect@Socket@shdfnd@physx@@QEAA_NPEBDGI@Z
+?createInstance@Foundation@shdfnd@physx@@SAPEAV123@IAEAVPxErrorCallback@3@AEAVPxAllocatorCallback@3@@Z
+?deallocate@Allocator@shdfnd@physx@@QEAAXPEAX@Z
+?deallocate@TempAllocator@shdfnd@physx@@QEAAXPEAX@Z
+?decRefCount@Foundation@shdfnd@physx@@SAXXZ
+?deregisterAllocationListener@Foundation@shdfnd@physx@@QEAAXAEAVAllocationListener@23@@Z
+?deregisterErrorCallback@Foundation@shdfnd@physx@@QEAAXAEAVPxErrorCallback@3@@Z
+?destroyInstance@Foundation@shdfnd@physx@@CAXXZ
+?disableFPExceptions@shdfnd@physx@@YAXXZ
+?disconnect@Socket@shdfnd@physx@@QEAAXXZ
+?enableFPExceptions@shdfnd@physx@@YAXXZ
+?error@Foundation@shdfnd@physx@@QEAAXW4Enum@PxErrorCode@3@PEBDH1ZZ
+?errorImpl@Foundation@shdfnd@physx@@QEAAXW4Enum@PxErrorCode@3@PEBDH1PEAD@Z
+?flush@SListImpl@shdfnd@physx@@QEAAPEAVSListEntry@23@XZ
+?flush@Socket@shdfnd@physx@@QEAA_NXZ
+?getAllocator@Foundation@shdfnd@physx@@QEAAAEAVPxAllocatorCallback@3@XZ
+?getAllocator@shdfnd@physx@@YAAEAVPxAllocatorCallback@2@XZ
+?getAllocatorCallback@Foundation@shdfnd@physx@@UEAAAEAVPxAllocatorCallback@3@XZ
+?getBootCounterFrequency@Time@shdfnd@physx@@SAAEBUCounterFrequencyToTensOfNanos@23@XZ
+?getCounterFrequency@Time@shdfnd@physx@@SA?AUCounterFrequencyToTensOfNanos@23@XZ
+?getCurrentCounterValue@Time@shdfnd@physx@@SA_KXZ
+?getCurrentTimeInTensOfNanoSeconds@Time@shdfnd@physx@@SA_KXZ
+?getDefaultStackSize@ThreadImpl@shdfnd@physx@@SAIXZ
+?getElapsedSeconds@Time@shdfnd@physx@@QEAANXZ
+?getErrorCallback@Foundation@shdfnd@physx@@UEAAAEAVPxErrorCallback@3@XZ
+?getErrorLevel@Foundation@shdfnd@physx@@UEBA?AW4Enum@PxErrorCode@3@XZ
+?getHost@Socket@shdfnd@physx@@QEBAPEBDXZ
+?getId@ThreadImpl@shdfnd@physx@@SA_KXZ
+?getInstance@Foundation@shdfnd@physx@@SAAEAV123@XZ
+?getInternalErrorCallback@Foundation@shdfnd@physx@@QEAAAEAVPxErrorCallback@3@XZ
+?getLastTime@Time@shdfnd@physx@@QEBANXZ
+?getNamedAllocMap@Foundation@shdfnd@physx@@QEAAAEAV?$HashMap@PEBVNamedAllocator@shdfnd@physx@@PEBDU?$Hash@PEBVNamedAllocator@shdfnd@physx@@@23@VNonTrackingAllocator@23@@23@XZ
+?getNamedAllocMutex@Foundation@shdfnd@physx@@QEAAAEAV?$MutexT@VAllocator@shdfnd@physx@@@23@XZ
+?getNbPhysicalCores@ThreadImpl@shdfnd@physx@@SAIXZ
+?getPort@Socket@shdfnd@physx@@QEBAGXZ
+?getPriority@ThreadImpl@shdfnd@physx@@SA?AW4Enum@ThreadPriority@23@_K@Z
+?getReportAllocationNames@Foundation@shdfnd@physx@@UEBA_NXZ
+?getSize@MutexImpl@shdfnd@physx@@SAAEBIXZ
+?getSize@SListImpl@shdfnd@physx@@SAAEBIXZ
+?getSize@SyncImpl@shdfnd@physx@@SAAEBIXZ
+?getSize@ThreadImpl@shdfnd@physx@@SAAEBIXZ
+?getTempAllocFreeTable@Foundation@shdfnd@physx@@QEAAAEAV?$Array@PEATTempAllocatorChunk@shdfnd@physx@@VAllocator@23@@23@XZ
+?getTempAllocMutex@Foundation@shdfnd@physx@@QEAAAEAV?$MutexT@VAllocator@shdfnd@physx@@@23@XZ
+?getWarnOnceTimestamp@Foundation@shdfnd@physx@@SAIXZ
+?incRefCount@Foundation@shdfnd@physx@@SAXXZ
+?integrateTransform@shdfnd@physx@@YAXAEBVPxTransform@2@AEBVPxVec3@2@1MAEAV32@@Z
+?isBlocking@Socket@shdfnd@physx@@QEBA_NXZ
+?isConnected@Socket@shdfnd@physx@@QEBA_NXZ
+?kill@ThreadImpl@shdfnd@physx@@QEAAXXZ
+?listen@Socket@shdfnd@physx@@QEAA_NG@Z
+?lock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?lockReader@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?lockWriter@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?mInstance@Foundation@shdfnd@physx@@0PEAV123@EA
+?mRefCount@Foundation@shdfnd@physx@@0IA
+?mWarnOnceTimestap@Foundation@shdfnd@physx@@0IA
+?optimizeBoundingBox@shdfnd@physx@@YA?AVPxVec3@2@AEAVPxMat33@2@@Z
+?peekElapsedSeconds@Time@shdfnd@physx@@QEAANXZ
+?pop@SListImpl@shdfnd@physx@@QEAAPEAVSListEntry@23@XZ
+?printFormatted@shdfnd@physx@@YAXPEBDZZ
+?printString@shdfnd@physx@@YAXPEBD@Z
+?push@SListImpl@shdfnd@physx@@QEAAXPEAVSListEntry@23@@Z
+?quit@ThreadImpl@shdfnd@physx@@QEAAXXZ
+?quitIsSignalled@ThreadImpl@shdfnd@physx@@QEAA_NXZ
+?read@Socket@shdfnd@physx@@QEAAIPEAEI@Z
+?registerAllocationListener@Foundation@shdfnd@physx@@QEAAXAEAVAllocationListener@23@@Z
+?registerErrorCallback@Foundation@shdfnd@physx@@QEAAXAEAVPxErrorCallback@3@@Z
+?release@Foundation@shdfnd@physx@@UEAAXXZ
+?reset@SyncImpl@shdfnd@physx@@QEAAXXZ
+?sNumTensOfNanoSecondsInASecond@Time@shdfnd@physx@@2_KB
+?set@SyncImpl@shdfnd@physx@@QEAAXXZ
+?setAffinityMask@ThreadImpl@shdfnd@physx@@QEAAII@Z
+?setBlocking@Socket@shdfnd@physx@@QEAAX_N@Z
+?setErrorLevel@Foundation@shdfnd@physx@@UEAAXW4Enum@PxErrorCode@3@@Z
+?setName@ThreadImpl@shdfnd@physx@@QEAAXPEBD@Z
+?setPriority@ThreadImpl@shdfnd@physx@@QEAAXW4Enum@ThreadPriority@23@@Z
+?setReportAllocationNames@Foundation@shdfnd@physx@@UEAAX_N@Z
+?signalQuit@ThreadImpl@shdfnd@physx@@QEAAXXZ
+?sleep@ThreadImpl@shdfnd@physx@@SAXI@Z
+?slerp@shdfnd@physx@@YA?AVPxQuat@2@MAEBV32@0@Z
+?snprintf@shdfnd@physx@@YAHPEAD_KPEBDZZ
+?sscanf@shdfnd@physx@@YAHPEBD0ZZ
+?start@ThreadImpl@shdfnd@physx@@QEAAXIPEAVRunnable@23@@Z
+?strcmp@shdfnd@physx@@YAHPEBD0@Z
+?stricmp@shdfnd@physx@@YAHPEBD0@Z
+?strlcat@shdfnd@physx@@YA_KPEAD_KPEBD@Z
+?strlcpy@shdfnd@physx@@YA_KPEAD_KPEBD@Z
+?strlwr@shdfnd@physx@@YAXPEAD@Z
+?strncmp@shdfnd@physx@@YAHPEBD0_K@Z
+?strnicmp@shdfnd@physx@@YAHPEBD0_K@Z
+?strupr@shdfnd@physx@@YAXPEAD@Z
+?trylock@MutexImpl@shdfnd@physx@@QEAA_NXZ
+?unlock@MutexImpl@shdfnd@physx@@QEAAXXZ
+?unlockReader@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?unlockWriter@ReadWriteLock@shdfnd@physx@@QEAAXXZ
+?vsnprintf@shdfnd@physx@@YAHPEAD_KPEBD0@Z
+?wait@SyncImpl@shdfnd@physx@@QEAA_NI@Z
+?waitForQuit@ThreadImpl@shdfnd@physx@@QEAA_NXZ
+?waitForever@SyncImpl@shdfnd@physx@@2IB
+?write@Socket@shdfnd@physx@@QEAAIPEBEI@Z
+?yield@ThreadImpl@shdfnd@physx@@SAXXZ
+@.data
+@.gfids
+@.reloc
+@.rsrc
+@UWAVH
+Allocations must be 16-byte aligned.
+CloseHandle
+CompanyName
+Copyright (C) 2016 NVIDIA Corporation
+CreateEventA
+CreateThread
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\PxFoundation_x64.pdb
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\src\PsFoundation.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\src\windows\PsWindowsMutex.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\src\windows\PsWindowsSocket.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\src\windows\PsWindowsThread.cpp
+DeleteCriticalSection
+DisableThreadLibraryCalls
+EnterCriticalSection
+Error querying buffer size for number of physical processors
+Error querying number of physical processors
+ExitThread
+FileDescription
+FileVersion
+Foundation
+Foundation destruction failed due to pending module references. Close/release all depending modules first.
+Foundation object exists already. Only one instance per process can be created.
+Foundation: Invalid deregistration detected.
+Foundation: Invalid registration detected.
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetLogicalProcessorInformation
+GetModuleHandleA
+GetModuleHandleW
+GetProcAddress
+GetStartupInfoW
+GetSystemTimeAsFileTime
+GetThreadPriority
+H SVWH
+InitializeCriticalSection
+InitializeSListHead
+InterlockedFlushSList
+InterlockedPopEntrySList
+InterlockedPushEntrySList
+InternalName
+IsDebuggerPresent
+IsProcessorFeaturePresent
+KERNEL32.dll
+L$ SVWH
+LeaveCriticalSection
+LegalCopyright
+Memory allocation for foundation object failed.
+NVIDIA Corporation
+NonTrackedAlloc
+OriginalFilename
+OutputDebugStringA
+ProductName
+ProductVersion
+PsWindowsThread::setPriority: Failed to set thread priority.
+PsWindowsThread::start: Failed to create thread.
+PsWindowsThread::start: Failed to resume thread.
+PxCreateFoundation
+PxFoundation
+PxFoundation 64bit Dynamic Link Library
+PxFoundation_x64
+PxFoundation_x64.dll
+PxGetFoundation
+PxGetProfilerCallback
+PxSetProfilerCallback
+QueryPerformanceCounter
+QueryPerformanceFrequency
+RSDS.V
+RaiseException
+ResetEvent
+ResumeThread
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetEvent
+SetThreadAffinityMask
+SetThreadPriority
+SetUnhandledExceptionFilter
+StringFileInfo
+SwitchToThread
+TerminateThread
+TlsAlloc
+TlsFree
+TlsGetValue
+TlsSetValue
+Translation
+TryEnterCriticalSection
+UnhandledExceptionFilter
+Unknown exception
+User allocator returned NULL.
+VCRUNTIME140.dll
+VS_VERSION_INFO
+VarFileInfo
+WATAUAVAWH
+WAVAWH
+WS2_32.dll
+WSASendDisconnect
+WaitForSingleObject
+Wrong version: foundation version is 0x%08x, tried to create 0x%08x
+_@8k#u
+_CxxThrowException
+__C_specific_handler
+__std_exception_copy
+__std_exception_destroy
+__std_type_info_destroy_list
+__std_type_info_name
+__stdio_common_vsprintf
+__stdio_common_vsprintf_s
+__stdio_common_vsscanf
+_callnewh
+_cexit
+_clearfp
+_configure_narrow_argv
+_controlfp_s
+_crt_at_quick_exit
+_crt_atexit
+_execute_onexit_table
+_fpclass
+_initialize_narrow_environment
+_initialize_onexit_table
+_initterm
+_initterm_e
+_purecall
+_register_onexit_function
+_seh_filter_dll
+_stricmp
+_strnicmp
+`.rdata
+`D8k#u
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-string-l1-1-0.dll
+atan2f
+bad allocation
+bad array new length
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsArray.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsBroadcast.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsHashInternals.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsMutex.h
+kernel32
+l$ AVH
+malloc
+memcpy
+memmove
+memset
+strncmp
+strnlen
+t$ WATAUAVAWH
+t$0;{(
+t$0@8k"
+terminate
+|$ ATAVAWH
+|$ AVH
+|$ AWH

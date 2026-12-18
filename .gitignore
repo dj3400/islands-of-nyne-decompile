@@ -9,6 +9,9 @@ decompiled_header/
 native/decompiled/
 native/decompiled_all/
 native/IONBranch.exe
+native/UnrealCEFSubProcess.exe
+native/decompiled_cef/
+native/decompiled_mega_retry/
 native/ghidra_project/
 
 # Build artifacts / scratch

@@ -1,0 +1,447 @@
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ >(knN
+ A_A^A]A\_
+ H3E H3E
+!This program cannot be run in DOS mode.
+"E;F@r
+(D$PA8X'
+(D$pA;
+(L$Pv2
+(|$@v"
+)D$0fH
+)L$ L;r(t
+)|$`A8P'
+.00cfg
+.?AUEdgeData@Gu@physx@@
+.?AUEdgeDescData@Gu@physx@@
+.?AUEdgeTriLookup@physx@@
+.?AUEdgeTriangleData@Gu@physx@@
+.?AUExpandPlane@local@@
+.?AUExpandPoint@local@@
+.?AUHullTriangleData@physx@@
+.?AUInterval@physx@@
+.?AUPxBounds3V@physx@@
+.?AUPxHullPolygon@physx@@
+.?AURTreeNodeNQ@physx@@
+.?AURTreeNodeQ@Gu@physx@@
+.?AUSharpEdgeRange@GrbTrimeshCookerHelper@physx@@
+.?AUSortedNeighbor@GrbTrimeshCookerHelper@physx@@
+.?AUValency@Gu@physx@@
+.?AVAdjEdge@@
+.?AVAdjTriangle@physx@@
+.?AVBV32Tree@Gu@physx@@
+.?AVBigConvexData@physx@@
+.?AVConvexHull@physx@@
+.?AVCooking@physx@@
+.?AVEdgeListBuilder@Gu@physx@@
+.?AVHalfEdge@ConvexHull@physx@@
+.?AVHeightField@Gu@physx@@
+.?AVInflationConvexHullLib@physx@@
+.?AVPair@@
+.?AVPxPlane@physx@@
+.?AVPxVec3@physx@@
+.?AVQuantizerImpl@@
+.?AVQuickHull@local@@
+.?AVQuickHullConvexHullLib@physx@@
+.?AVTri@local@@
+.?AVbad_alloc@std@@
+.?AVbad_array_new_length@std@@
+.?AVexception@std@@
+.?AVtype_info@@
+.CRT$XCA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.PEAUQuickHullFace@local@@
+.PEAUQuickHullHalfEdge@local@@
+.PEAUQuickHullVertex@local@@
+.PEAVTri@local@@
+.data$r
+.didat$2
+.didat$3
+.didat$4
+.didat$5
+.didat$6
+.didat$7
+.edata
+.gfids$y
+.idata$2
+.idata$3
+.idata$4
+.idata$5
+.idata$6
+.pdata
+.rdata
+.rdata$r
+.rdata$zzzdbg
+.rsrc$01
+.rsrc$02
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.xdata
+.xdata$x
+040904b0
+0A^A]A\][
+0A_A^A\_]
+0A_A^A]A\_
+3.4.0.0
+8A_A^A]A\_^][
+9](vGf
+</assembly>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<D9L90u
+<allocation names disabled>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+??0BV32Tree@Gu@physx@@QEAA@XZ
+??0BV4Tree@Gu@physx@@QEAA@XZ
+??0BigConvexData@physx@@QEAA@XZ
+??0FPUGuard@shdfnd@physx@@QEAA@XZ
+??0HeightField@Gu@physx@@QEAA@PEAVGuMeshFactory@2@@Z
+??0RadixSortBuffered@Cm@physx@@QEAA@XZ
+??0SourceMesh@Gu@physx@@QEAA@XZ
+??1BV32Tree@Gu@physx@@QEAA@XZ
+??1BV4Tree@Gu@physx@@QEAA@XZ
+??1BigConvexData@physx@@QEAA@XZ
+??1FPUGuard@shdfnd@physx@@QEAA@XZ
+??1HeightField@Gu@physx@@UEAA@XZ
+??1RadixSortBuffered@Cm@physx@@UEAA@XZ
+??1SourceMesh@Gu@physx@@QEAA@XZ
+?BuildBV32Ex@Gu@physx@@YA_NAEAVBV32Tree@12@AEAVSourceMesh@12@MI@Z
+?BuildBV4Ex@Gu@physx@@YA_NAEAVBV4Tree@12@AEAVSourceMesh@12@MI@Z
+?CreateOffsets@BigConvexData@physx@@IEAAXXZ
+?PxDiagonalize@physx@@YA?AVPxVec3@1@AEBVPxMat33@1@AEAVPxQuat@1@@Z
+?ReadHeader@Gu@physx@@YA_NEEEEAEAIAEA_NAEAVPxInputStream@2@@Z
+?Sort@RadixSortBuffered@Cm@physx@@QEAAAEAV123@PEBIIW4RadixHint@23@@Z
+?StoreIndices@Gu@physx@@YAXGIPEBGAEAVPxOutputStream@2@_N@Z
+?UUUUUU
+?WriteHeader@Gu@physx@@YA_NEEEEI_NAEAVPxOutputStream@2@@Z
+?allocate@TempAllocator@shdfnd@physx@@QEAAPEAX_KPEBDH@Z
+?computeBoundsAroundVertices@Gu@physx@@YAXAEAVPxBounds3@2@IPEIBVPxVec3@2@@Z
+?computeMaxIndex@physx@@YAGPEBGI@Z
+?computeMaxIndex@physx@@YAIPEBII@Z
+?computeOBBPoints@Gu@physx@@YAXPEIAVPxVec3@2@AEBV32@1111@Z
+?deallocate@TempAllocator@shdfnd@physx@@QEAAXPEAX@Z
+?decRefCount@Foundation@shdfnd@physx@@SAXXZ
+?error@Foundation@shdfnd@physx@@QEAAXW4Enum@PxErrorCode@3@PEBDH1ZZ
+?getAllocator@shdfnd@physx@@YAAEAVPxAllocatorCallback@2@XZ
+?getInstance@Foundation@shdfnd@physx@@SAAEAV123@XZ
+?incRefCount@Foundation@shdfnd@physx@@SAXXZ
+?loadFromDesc@HeightField@Gu@physx@@QEAA_NAEBVPxHeightFieldDesc@3@@Z
+?readDword@physx@@YAI_NAEAVPxInputStream@1@@Z
+?releaseMemory@HeightField@Gu@physx@@QEAAXXZ
+?storeIndices@physx@@YAXIIPEBIAEAVPxOutputStream@1@_N@Z
+?writeDword@physx@@YAXI_NAEAVPxOutputStream@1@@Z
+?writeFloat@physx@@YAXM_NAEAVPxOutputStream@1@@Z
+?writeFloatBuffer@physx@@YAXPEBMI_NAEAVPxOutputStream@1@@Z
+?writeHeader@physx@@YA_NCCCCI_NAEAVPxOutputStream@1@@Z
+?writeWord@physx@@YAXG_NAEAVPxOutputStream@1@@Z
+?writeWordBuffer@physx@@YAXPEBGI_NAEAVPxOutputStream@1@@Z
+@(H;B(u
+@.data
+@.gfids
+@.reloc
+@.rsrc
+@0H9P8t
+@0H9P8u
+@0H9h8t
+@8H9A8t
+@A]A\_][
+@A^A][
+@A_A\]
+@A_A^^
+@SAUAVH
+@SUATAUAVH
+@SUAUAVAWH
+@SUAVAWH
+@SUVWATAUAVAWH
+@SUVWAVAWH
+@SUVWAVH
+@SVWAUH
+@SWATAUH
+@UATAWH
+@USAWH
+@USVWATAUAVAWH
+@UVAVH
+@UVWAUH
+@UWATAVAWH
+@UWAUH
+@UWAVH
+@VAVAWH
+A0H9P8t
+A0H9P8u
+A9>vRf
+A9nlv]H
+AJ9D$`v
+ATAUAVH
+A^A]A\][
+A^_^][
+A_A^A\
+A_A^A\^]
+A_A^A\_[
+A_A^A\_]
+A_A^A\_^
+A_A^A]A\]
+A_A^A]A\_
+A_A^A]A\_^[]
+A_A^A]A\_^]
+A_A^][
+A_A^_^][
+AcquireSRWLockExclusive
+ActiveEdges::ComputeConvexEdges: no edge data in edge list!
+ActiveEdges::ComputeConvexEdges: no edge-to-triangle in edge list!
+ActiveEdges::ComputeConvexEdges: no edges in edge list!
+ActiveEdges::ComputeConvexEdges: no faces-by-edges in edge list!
+Adjacencies::CreateDatabase: can't work on non-manifold meshes.
+Adjacencies::GetBoundaryVertices: NULL parameter!
+Adjacencies::MakeLastRef: NULL parameter!
+Adjacencies::UpdateLink: invalid edge reference
+B0L9H8
+BV32 tree failed to build.
+BV4 tree failed to build.
+C8@8p&v<
+CHECKED
+CP9kHv^L
+CompanyName
+ConvexHullBuilder: convex hull does not have vertex-to-face info! Some of the vertices have less than 3 neighbor polygons. The vertex is most likely inside a polygon or on an edge between 2 polygons, please remove those vertices.
+ConvexHullBuilder: convex hull does not have vertex-to-face info! Try to use different convex mesh cooking settings.
+ConvexHullBuilder: convex hull has more than 255 polygons!
+ConvexHullBuilder::CreateTrianglesFromPolygons: convex hull has a polygon with less than 3 vertices!
+ConvexHullBuilder::init: convex hull has more than 255 polygons!
+ConvexMeshBuilder::computeHullPolygons: compute convex hull polygons failed. Provided triangles dont form a convex hull.
+Cooking::cookConvexMesh: non-manifold mesh cannot be used, invalid mesh!
+Cooking::cookConvexMesh: provided cooking parameter areaTestEpsilon is invalid!
+Cooking::cookConvexMesh: provided cooking parameter planeTolerance is invalid!
+Cooking::cookConvexMesh: user-provided convex mesh descriptor is invalid!
+Cooking::cookConvexMesh: user-provided hull must have less than 256 vertices!
+Cooking::validateTriangleMesh: user-provided triangle mesh descriptor is invalid!
+Copyright (C) 2016 NVIDIA Corporation
+D$49D$8u
+D$<9D$@
+D$<9D$@tmH
+D$DDtQH
+D$PA9D$(
+D$zA9v
+D9D94u
+D9g<ue
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\PhysX3CookingPROFILE_x64.pdb
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\GeomUtils\src\mesh\GuMeshData.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\Adjacencies.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\Cooking.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\CookingUtils.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\EdgeList.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\MeshCleaner.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\Quantizer.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\convex\BigConvexDataBuilder.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\convex\ConvexHullBuilder.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\convex\ConvexHullLib.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\convex\ConvexHullUtils.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\convex\ConvexMeshBuilder.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\convex\ConvexPolygonsBuilder.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\convex\InflationConvexHullLib.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\convex\QuickHullConvexHullLib.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\mesh\RTreeCooking.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\mesh\TriangleMeshBuilder.cpp
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsArray.h
+D:\Build\++UE4+Release-4.20+PhysX_Compile\Sync\Engine\Source\ThirdParty\PhysX3\PxShared\src\foundation\include\PsSort.h
+D;k`u4E
+D;k`u5E
+DisableThreadLibraryCalls
+E9n(v.A
+EdgeList::ComputeActiveEdges: NULL parameter!
+EdgeList::CreateFacesToEdges: NULL parameter!
+F0H9h8t
+F0H9h8u#
+FileDescription
+FileVersion
+FreeLibrary
+G8@8h'
+G8D8P'vQ
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetModuleHandleW
+GetProcAddress
+GetStartupInfoW
+GetSystemInfo
+GetSystemTimeAsFileTime
+Gu::ConvexMesh: Error computing mesh mass properties!
+Gu::ConvexMesh: Mesh has a negative volume! Is it open or do (some) faces have reversed winding? (Taking absolute value.)
+Gu::ConvexMesh::checkHullPolygons: Hull seems to have opened volume or do (some) faces have reversed winding?
+Gu::ConvexMesh::checkHullPolygons: Some hull vertices seems to be too far from hull planes.
+Gu::ConvexMesh::loadConvexHull: convex hull init failed!
+Gu::ConvexMesh::loadFromDesc: desc.isValid() failed!
+H8H9J8t
+H9h8u#
+H;|80u
+HA]_^]
+HHtOH9~@uI
+I9^@t;H
+InitializeSListHead
+InternalName
+IsDebuggerPresent
+IsProcessorFeaturePresent
+JJ9H$v
+KERNEL32.DLL
+KERNEL32.dll
+L$ SUVWAVH
+L$ UVWATAUAVAWH
+L$Xfff
+L$dD9t
+L?333?
+LegalCopyright
+LoadLibraryA
+LoadLibraryExA
+Meshmerizer::extractHullPolygons: line strip extraction failed
+NVIDIA Corporation
+NonTrackedAlloc
+OriginalFilename
+PA^A]_^]
+PA^_^][
+PA_A^A]A\^
+PA_A^A]A\^][I
+PROFILE
+PhysX
+PhysX3Common
+PhysX3CommonPROFILE_x64.dll
+PhysX3Cooking 64bit Dynamic Link Library
+PhysX3CookingPROFILE_x64.dll
+PhysX3Cooking_x64
+PhysX3Cooking_x64.dll
+ProductName
+ProductVersion
+PxCreateCooking
+PxFoundation
+PxFoundationPROFILE_x64.dll
+PxGetFoundation
+PxHullPolygon
+PxPvdSDK
+PxSetPhysXCookingDelayLoadHook
+PxVec3
+Q E9Q(vJf
+QueryPerformanceCounter
+QuickHullConvexHullLib::findSimplex: Simplex input points appers to be almost at the same place
+QuickHullConvexHullLib::findSimplex: Simplex input points appers to be colinear.
+QuickHullConvexHullLib::findSimplex: Simplex input points appers to be coplanar.
+RSDSBO
+RaiseException
+ReleaseSRWLockExclusive
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SUATAUAVH
+SUVATAUAVAWH
+SUVWATAUAVAWH
+SUVWAVH
+SUWATAUH
+SWATAVAWH
+SetUnhandledExceptionFilter
+StringFileInfo
+T$(fff
+T$X;\$d
+T$dA;T$
+Translation
+TriangleMesh: Enable mesh welding with 0 weld tolerance!
+TriangleMesh: mesh is too big for this algo!
+TriangleMesh: triangles are too big, reduce their size to increase simulation stability!
+TriangleMesh::loadFromDesc: desc.isValid() failed!
+TriangleMesh::loadFromDesc: mParams.midphaseDesc.isValid() failed!
+UATAUAVAWH
+UAVAWH
+USVWATAUAVAWH
+UUUUUU
+UVATAVAWH
+UVWATAUAVAWH
+UVWAUAVH
+UWATAVAWH
+UnhandledExceptionFilter
+Unknown exception
+VATAUAVAWH
+VCRUNTIME140.dll
+VS_VERSION_INFO
+VWATAVAWH
+VarFileInfo
+VirtualProtect
+VirtualQuery
+WATAUAVAWH
+WAVAWH
+X VWAWH
+XA_A^A]A\_^][
+[ UWAWH
+\$PE;\$(
+_CxxThrowException
+__C_specific_handler
+__std_exception_copy
+__std_exception_destroy
+__std_type_info_destroy_list
+__std_type_info_name
+_callnewh
+_cexit
+_configure_narrow_argv
+_crt_at_quick_exit
+_crt_atexit
+_execute_onexit_table
+_fpclass
+_initialize_narrow_environment
+_initialize_onexit_table
+_initterm
+_initterm_e
+_purecall
+_register_onexit_function
+_seh_filter_dll
+`.rdata
+`A_A^A]][
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+atan2f
+bad allocation
+bad array new length
+cleaning the mesh failed
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\physx_3.4\source\physxcooking\src\mesh\GrbTriangleMeshCooking.h
+d:\build\++ue4+release-4.20+physx_compile\sync\engine\source\thirdparty\physx3\pxshared\src\foundation\include\PsSortInternals.h
+exA_A^A]A\_^[]
+hA]A\_[
+hA]_^[
+hA]_^]
+l$ VATAVD
+malloc
+memcpy
+memmove
+memset
+pA^A]A\
+strstr
+t$ AVAW
+t$ AVAWA
+t$0A_A^
+t$8|%H
+t$8|1H
+t*HcG<
+td@8l$@u
+terminate
+tq93vm
+tr9|$0tlD
+|$ ATAUAVAWE
+|$ ATAVAWH
+|$ AVH
+|$ AWH
+|$ UAVAWH
+|$0L9hP
+|$@A_A^A]A\
+|$Pt8L
