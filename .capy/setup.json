@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "scripts": {
+    "initialize": "set -euo pipefail\nexport PATH=\"/usr/local/cargo/bin:$PATH\"\ncargo build --locked --manifest-path revival/Cargo.toml -p ion-backend\n{ test -x revival/target/debug/ion-backend || test -x revival/target/debug/ion-backend.exe; } || { echo \"ion-backend binary missing after build\" >&2; exit 1; }\nPY=python3\n\"$PY\" -c 'import sys' >/dev/null 2>&1 || PY=python\n\"$PY\" - <<'PY'\nimport pathlib\nfiles = sorted(pathlib.Path(\"tools\").rglob(\"*.py\"))\nfor path in files:\n    compile(path.read_text(encoding=\"utf-8\"), str(path), \"exec\")\nprint(f\"python: {len(files)} tool scripts parse\")\nPY\necho \"islands-of-nyne-decompile: ion-backend built; Python tooling parses\"",
+    "refresh": "set -euo pipefail\nexport PATH=\"/usr/local/cargo/bin:$PATH\"\ncargo build --locked --manifest-path revival/Cargo.toml -p ion-backend"
+  },
+  "timeouts": {
+    "initialize": 300,
+    "refresh": 180
+  },
+  "startup": [
+    {
+      "name": "ion-backend stub",
+      "port": 7777,
+      "command": "set -euo pipefail\nrepo=$(git rev-parse --show-toplevel)\nbin=\"$repo/revival/target/debug/ion-backend\"\nif curl -fsS --max-time 2 http://127.0.0.1:7777/health >/dev/null 2>&1; then\n  echo \"ion-backend already listening on 127.0.0.1:7777\"\n  exit 0\nfi\nif [ -x \"$bin\" ]; then exe=\"$bin\"; elif [ -x \"$bin.exe\" ]; then exe=\"$bin.exe\"; else echo \"ion-backend is not built; run the initialize phase\" >&2; exit 1; fi\nmkdir -p \"$HOME/.capy/setup-state\"\nexec \"$exe\" --bind 127.0.0.1:7777 --log \"$HOME/.capy/setup-state/ion-backend-requests.log\"",
+      "timeout": 120
+    }
+  ],
+  "commands": [
+    {
+      "name": "Backend health",
+      "port": 7777,
+      "command": "curl -fsS --max-time 10 http://127.0.0.1:7777/health"
+    },
+    {
+      "name": "Test ion-backend",
+      "command": "export PATH=\"/usr/local/cargo/bin:$PATH\"; cargo test --locked --manifest-path revival/Cargo.toml -p ion-backend"
+    },
+    {
+      "name": "Python tool syntax check",
+      "command": "PY=$( (python3 -c 'import sys' >/dev/null 2>&1 && echo python3) || echo python); \"$PY\" -c \"import pathlib; fs=sorted(pathlib.Path('tools').rglob('*.py')); [compile(p.read_text(encoding='utf-8'), str(p), 'exec') for p in fs]; print(f'{len(fs)} files parse')\""
+    }
+  ]
+}
