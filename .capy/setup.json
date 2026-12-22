@@ -1,8 +1,9 @@
 {
+  "$schema": "https://api.capy.ai/schemas/setup.v1.json",
   "format_version": 1,
   "scripts": {
-    "initialize": "set -euo pipefail\nexport PATH=\"/usr/local/cargo/bin:$PATH\"\ncargo build --locked --manifest-path revival/Cargo.toml -p ion-backend\n{ test -x revival/target/debug/ion-backend || test -x revival/target/debug/ion-backend.exe; } || { echo \"ion-backend binary missing after build\" >&2; exit 1; }\nPY=python3\n\"$PY\" -c 'import sys' >/dev/null 2>&1 || PY=python\n\"$PY\" - <<'PY'\nimport pathlib\nfiles = sorted(pathlib.Path(\"tools\").rglob(\"*.py\"))\nfor path in files:\n    compile(path.read_text(encoding=\"utf-8\"), str(path), \"exec\")\nprint(f\"python: {len(files)} tool scripts parse\")\nPY\necho \"islands-of-nyne-decompile: ion-backend built; Python tooling parses\"",
-    "refresh": "set -euo pipefail\nexport PATH=\"/usr/local/cargo/bin:$PATH\"\ncargo build --locked --manifest-path revival/Cargo.toml -p ion-backend"
+    "initialize": "set -euo pipefail\ncommand -v cargo >/dev/null || { echo \"cargo is not on PATH\" >&2; exit 1; }\ncargo build --locked --manifest-path revival/Cargo.toml -p ion-backend\ncargo build --locked --manifest-path tools/uadump/Cargo.toml\nfor b in revival/target/debug/ion-backend tools/uadump/target/debug/uadump; do\n  test -x \"$b\" || test -x \"$b.exe\" || { echo \"missing built binary: $b\" >&2; exit 1; }\ndone\nPY=python3\n\"$PY\" -c 'import sys' >/dev/null 2>&1 || PY=python\n\"$PY\" - <<'PY'\nimport pathlib\nfiles = sorted(pathlib.Path(\"tools\").rglob(\"*.py\"))\nfor path in files:\n    compile(path.read_text(encoding=\"utf-8\"), str(path), \"exec\")\nprint(f\"python: {len(files)} tool scripts parse\")\nPY\necho \"islands-of-nyne-decompile: ion-backend and uadump built; Python tooling parses\"",
+    "refresh": "set -euo pipefail\ncommand -v cargo >/dev/null || { echo \"cargo is not on PATH\" >&2; exit 1; }\ncargo build --locked --manifest-path revival/Cargo.toml -p ion-backend\ncargo build --locked --manifest-path tools/uadump/Cargo.toml"
   },
   "timeouts": {
     "initialize": 300,
@@ -12,7 +13,7 @@
     {
       "name": "ion-backend stub",
       "port": 7777,
-      "command": "set -euo pipefail\nrepo=$(git rev-parse --show-toplevel)\nbin=\"$repo/revival/target/debug/ion-backend\"\nif curl -fsS --max-time 2 http://127.0.0.1:7777/health >/dev/null 2>&1; then\n  echo \"ion-backend already listening on 127.0.0.1:7777\"\n  exit 0\nfi\nif [ -x \"$bin\" ]; then exe=\"$bin\"; elif [ -x \"$bin.exe\" ]; then exe=\"$bin.exe\"; else echo \"ion-backend is not built; run the initialize phase\" >&2; exit 1; fi\nmkdir -p \"$HOME/.capy/setup-state\"\nexec \"$exe\" --bind 127.0.0.1:7777 --log \"$HOME/.capy/setup-state/ion-backend-requests.log\"",
+      "command": "set -euo pipefail\nrepo=$(git rev-parse --show-toplevel)\nbin=\"$repo/revival/target/debug/ion-backend\"\nprobe=$(curl -sS --max-time 2 http://127.0.0.1:7777/health 2>/dev/null || true)\ncase \"$probe\" in\n  *'\"service\":\"ion-backend\"'*) echo \"ion-backend already listening on 127.0.0.1:7777\"; exit 0 ;;\n  \"\") ;;\n  *) echo \"port 7777 is held by another service: $probe\" >&2; exit 1 ;;\nesac\nif [ -x \"$bin\" ]; then exe=\"$bin\"; elif [ -x \"$bin.exe\" ]; then exe=\"$bin.exe\"; else echo \"ion-backend is not built; run the initialize phase\" >&2; exit 1; fi\nmkdir -p \"$HOME/.capy/setup-state\"\nexec \"$exe\" --bind 127.0.0.1:7777 --log \"$HOME/.capy/setup-state/ion-backend-requests.log\"",
       "timeout": 120
     }
   ],
@@ -24,7 +25,11 @@
     },
     {
       "name": "Test ion-backend",
-      "command": "export PATH=\"/usr/local/cargo/bin:$PATH\"; cargo test --locked --manifest-path revival/Cargo.toml -p ion-backend"
+      "command": "cargo test --locked --manifest-path revival/Cargo.toml -p ion-backend"
+    },
+    {
+      "name": "Build uadump",
+      "command": "cargo build --locked --manifest-path tools/uadump/Cargo.toml"
     },
     {
       "name": "Python tool syntax check",
