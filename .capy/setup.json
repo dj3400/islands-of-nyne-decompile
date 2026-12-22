@@ -2,8 +2,8 @@
   "$schema": "https://api.capy.ai/schemas/setup.v1.json",
   "format_version": 1,
   "scripts": {
-    "initialize": "set -euo pipefail\ncommand -v cargo >/dev/null || { echo \"cargo is not on PATH\" >&2; exit 1; }\ncargo build --locked --manifest-path revival/Cargo.toml -p ion-backend\ncargo build --locked --manifest-path tools/uadump/Cargo.toml\nfor b in revival/target/debug/ion-backend tools/uadump/target/debug/uadump; do\n  if [ ! -x \"$b\" ] && [ ! -x \"$b.exe\" ]; then echo \"missing built binary: $b\" >&2; exit 1; fi\ndone\nPY=python3\n\"$PY\" -c 'import sys' >/dev/null 2>&1 || PY=python\n\"$PY\" - <<'PY'\nimport pathlib\nfiles = sorted(pathlib.Path(\"tools\").rglob(\"*.py\"))\nfor path in files:\n    compile(path.read_text(encoding=\"utf-8\"), str(path), \"exec\")\nprint(f\"python: {len(files)} tool scripts parse\")\nPY\necho \"islands-of-nyne-decompile: ion-backend and uadump built; Python tooling parses\"\n",
-    "refresh": "set -euo pipefail\ncommand -v cargo >/dev/null || { echo \"cargo is not on PATH\" >&2; exit 1; }\ncargo build --locked --manifest-path revival/Cargo.toml -p ion-backend\ncargo build --locked --manifest-path tools/uadump/Cargo.toml\necho \"islands-of-nyne-decompile: checkout current; cargo rebuilt whatever changed\"\n"
+    "initialize": "set -euo pipefail\ncommand -v cargo >/dev/null || { echo \"cargo is not on PATH\" >&2; exit 1; }\ncargo build --locked --manifest-path revival/Cargo.toml --workspace\ncargo test --locked --manifest-path revival/Cargo.toml --workspace --no-run\ncargo build --locked --manifest-path tools/uadump/Cargo.toml\nfor b in revival/target/debug/ion-backend revival/target/debug/ion-launcher tools/uadump/target/debug/uadump; do\n  if [ ! -x \"$b\" ] && [ ! -x \"$b.exe\" ]; then echo \"missing built binary: $b\" >&2; exit 1; fi\ndone\nPY=python3\n\"$PY\" -c 'import sys' >/dev/null 2>&1 || PY=python\n\"$PY\" - <<'PY'\nimport pathlib\nfiles = sorted(pathlib.Path(\"tools\").rglob(\"*.py\"))\nfor path in files:\n    compile(path.read_text(encoding=\"utf-8\"), str(path), \"exec\")\nprint(f\"python: {len(files)} tool scripts parse\")\nPY\necho \"islands-of-nyne-decompile: revival workspace and uadump built, test binaries warmed; Python tooling parses\"\n",
+    "refresh": "set -euo pipefail\ncommand -v cargo >/dev/null || { echo \"cargo is not on PATH\" >&2; exit 1; }\ncargo build --locked --manifest-path revival/Cargo.toml --workspace\ncargo build --locked --manifest-path tools/uadump/Cargo.toml\necho \"islands-of-nyne-decompile: checkout current; cargo rebuilt whatever changed\"\n"
   },
   "timeouts": {
     "initialize": 600,
@@ -24,8 +24,8 @@
       "command": "curl -fsS --max-time 10 http://127.0.0.1:7777/health"
     },
     {
-      "name": "Test ion-backend",
-      "command": "cargo test --locked --manifest-path revival/Cargo.toml -p ion-backend"
+      "name": "Test revival workspace",
+      "command": "cargo test --locked --manifest-path revival/Cargo.toml --workspace"
     },
     {
       "name": "Build uadump",
